@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doçaria · Apps de delivery · Versão 02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--az:#669DCF;--md:#3D739F;--pf:#39688C;--mar:#17324A;--nv:#E3EAF5;--sub:#4A5F73;--ln:#D5DFEB;--rec:#2E8B57;--red:#C8553D;--q:#E9EEF5}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Bahnschrift","Barlow",system-ui,sans-serif;color:var(--mar);background:#fff;line-height:1.45;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(16px,4vw)}
+img{max-width:100%}
+h1,h2,h3{margin:0;line-height:1.1}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--md);margin:0 0 8px}
+.band{padding-block:clamp(40px,7vw,72px)}
+.alt{background:linear-gradient(180deg,#fff,var(--nv))}
+h2{font-size:clamp(1.6rem,4vw,2.5rem);font-weight:800;color:var(--mar)}
+h2 em{font-style:normal;color:var(--md)}
+.lead{color:var(--sub);font-size:1.05rem;margin:10px 0 0;max-width:640px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* topo */
+.top{background:#fff;border-bottom:1px solid var(--ln)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.top .doc{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--md);text-align:right}
+.top img.ob{height:34px;width:auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fff,var(--nv));padding-block:clamp(28px,5vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.hero .logo{width:clamp(120px,18vw,170px);height:auto;display:block;margin-bottom:14px;filter:drop-shadow(0 6px 14px rgba(23,50,74,.18))}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);font-weight:800;letter-spacing:-.01em}
+.hero h1 b{color:var(--rec)}
+.hero .tag{display:inline-block;background:var(--mar);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.donutbox{background:#fff;border-radius:24px;padding:clamp(18px,3vw,28px);box-shadow:0 18px 40px rgba(23,50,74,.12);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+@media(max-width:480px){.donutbox{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.donutbox svg{width:clamp(150px,22vw,190px);height:auto}
+.kv{display:grid;gap:14px}
+.kv div small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.kv div b{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+.kv .g b{color:var(--rec)}
+.kv .r b{color:var(--red);font-size:1.2rem}
+
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:820px){.apps{grid-template-columns:1fr}}
+.app{border:1px solid var(--ln);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:#fff}
+.app svg{width:96px;height:96px}
+.app h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+.app .row{display:flex;justify-content:space-between;gap:8px;font-size:.92rem;color:var(--sub)}
+.app .row b{color:var(--mar)}
+.app .row.g b{color:var(--rec)}
+.app .var{display:inline-block;margin-top:8px;font-size:.82rem;font-weight:700;color:#fff;background:var(--red);padding:3px 9px;border-radius:999px}
+.app.bad{border:2px solid var(--red)}
+
+/* histórico */
+.hist{margin-top:28px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1.6vw,18px);align-items:end;height:300px;border-bottom:2px solid var(--ln);padding-top:36px}
+.hist .m{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.hist .bars{display:flex;gap:4px;align-items:flex-end;width:100%;justify-content:center;height:100%}
+.hist .bf,.hist .br{width:min(40%,34px);border-radius:6px 6px 0 0}
+.hist .bf{background:var(--q);border:1px solid var(--ln)}
+.hist .br{background:var(--md)}
+.hist .m.last .br{background:var(--rec)}
+.hist .pc{position:absolute;top:-30px;font-weight:800;font-size:clamp(.85rem,2vw,1.05rem)}
+.hist .m.low .pc{color:var(--red)}
+.hlab{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1.6vw,18px);margin-top:8px;text-align:center;font-size:.85rem;color:var(--sub);font-weight:600}
+.leg{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:.88rem;color:var(--sub)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* motivos */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:900px){.why{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.card .n{width:34px;height:34px;border-radius:50%;background:var(--mar);color:#fff;font-weight:800;display:grid;place-items:center}
+.card h3{font-size:1.15rem;font-weight:800}
+.card p{margin:0;color:var(--sub);font-size:.92rem}
+.mini{display:flex;align-items:flex-end;gap:16px;height:140px;padding:0 8px;border-bottom:2px solid var(--ln);position:relative}
+.mini .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-weight:800}
+.mini .c span{font-size:.75rem;color:var(--sub);font-weight:600;text-align:center}
+.mini .bar{width:70%;border-radius:6px 6px 0 0}
+.hb{display:grid;gap:12px}
+.hb .l{display:flex;justify-content:space-between;font-size:.88rem;font-weight:700}
+.hb .t{height:22px;background:var(--q);border-radius:999px;overflow:hidden}
+.hb .f{height:100%;background:var(--red);border-radius:999px}
+.ivb{display:flex;align-items:flex-end;gap:3px;height:140px;border-bottom:2px solid var(--ln);position:relative}
+.ivb div{flex:1;background:var(--az);border-radius:3px 3px 0 0;position:relative}
+.ivb div.now{background:var(--red)}
+.ivb .ct{position:absolute;left:0;right:0;border-top:2px dashed var(--mar);background:none}
+.ivb .ct.av{border-top:3px solid #E2A400;z-index:3}
+.ivb .ct.av span{right:auto;left:0;color:#9A6F00;top:-22px;border-radius:4px}
+.ivb .ct span{position:absolute;right:0;top:-20px;font-size:.72rem;font-weight:700;color:var(--mar);background:#fff;padding:0 4px}
+.ivl{display:flex;gap:3px;font-size:.62rem;color:var(--sub);margin-top:4px}
+.ivl span{flex:1;text-align:center}
+
+/* campeões */
+.tops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:820px){.tops{grid-template-columns:1fr}}
+.tp{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--ln)}
+.tp .ph{aspect-ratio:4/3;background-size:cover;background-position:center;position:relative}
+.tp .ph span{position:absolute;left:12px;top:12px;background:var(--mar);color:#fff;font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px}
+.tp .tx{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tp h3{font-size:1.05rem;font-weight:800}
+.tp .q{font-size:1.6rem;font-weight:800;color:var(--md);white-space:nowrap}
+.tp .q small{display:block;font-size:.7rem;font-weight:600;color:var(--sub);text-align:right}
+
+/* a receber */
+.recv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;margin-top:28px;align-items:stretch}
+@media(max-width:820px){.recv{grid-template-columns:1fr}}
+.big{background:var(--mar);color:#fff;border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:center}
+.big small{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#9CC3E8;font-weight:700}
+.big b{font-size:clamp(2rem,5vw,2.8rem);font-weight:800}
+.big p{margin:6px 0 0;color:#DCE6F1;font-size:.92rem}
+.tl{display:grid;gap:10px}
+.tl div{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid var(--ln);border-radius:14px;padding:12px 14px;background:#fff}
+.tl .d{font-weight:800;color:var(--md)}
+.tl .p{color:var(--sub);font-size:.9rem}
+.tl b{white-space:nowrap}
+.warn{margin-top:12px;background:#FFF4D6;border-left:5px solid #E2A400;border-radius:10px;padding:12px 14px;font-size:.92rem}
+
+/* ações */
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+@media(max-width:900px){.acts{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.acts{grid-template-columns:1fr}}
+.act{border-radius:20px;padding:20px;background:#fff;border:1px solid var(--ln);display:flex;flex-direction:column;gap:10px}
+.act .ic{width:48px;height:48px;border-radius:14px;background:var(--nv);display:grid;place-items:center}
+.act .ic svg{width:26px;height:26px;stroke:var(--md);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.act h3{font-size:1.05rem;font-weight:800}
+.act p{margin:0;color:var(--sub);font-size:.88rem}
+.act .w{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--md)}
+.src{margin-top:22px;font-size:.78rem;color:var(--sub)}
+.src a{color:var(--md)}
+.waves{display:block;width:100%;height:clamp(60px,10vw,120px);object-fit:cover}
+
+
+.drop{display:flex;align-items:center;justify-content:center;gap:10px;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;padding:18px 0 0}
+.drop i{font-style:normal;color:var(--sub);font-size:1.4rem}
+.drop .now{color:var(--red)}
+.dropl{display:flex;justify-content:space-around;font-size:.78rem;color:var(--sub);font-weight:600;border-bottom:2px solid var(--ln);padding-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+@media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}}
+.k{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:16px 18px;display:grid;gap:4px}
+.k small{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.k b{font-size:clamp(1.3rem,3vw,1.8rem);font-weight:800}
+.k .dn{color:var(--red);font-weight:700;font-size:.85rem}
+.k .ok{color:var(--rec);font-weight:700;font-size:.85rem}
+.ivwrap,.cps{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:20px;margin-top:16px}
+.ivwrap h3,.cps h3{font-size:1.1rem;font-weight:800;margin-bottom:34px}
+.cps h3{margin-bottom:14px}
+.ivwrap .ivb{height:200px}
+.ivb div b{z-index:4;background:#fff;padding:0 3px;border-radius:4px;line-height:1.3;position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:.66rem;color:var(--sub);white-space:nowrap}
+.ivb div.now b{color:var(--red);font-size:.75rem;background:#fff;padding:0 3px;border-radius:4px;z-index:2}
+.ivwrap .ivl{font-size:.75rem}
+.cp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--ln)}
+.cp:last-child{border-bottom:0}
+.cp span{font-weight:700;font-size:.95rem}
+.cp em{font-style:normal;color:var(--sub);font-size:.88rem;white-space:nowrap}
+.cp .t{grid-column:1/-1;height:12px;background:var(--q);border-radius:999px;overflow:hidden}
+.cp .t i{display:block;height:100%;background:var(--md);border-radius:999px}
+@media(max-width:600px){.cp{grid-template-columns:1fr}.ivb div b{display:none}.ivb div.now b,.ivb div.mx b{display:block}}
+/* DNA */
+.sig{background:#17324A;color:#fff;border-top:6px solid #669DCF}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig .brand img{width:min(220px,70%);height:auto;display:block;margin-bottom:14px}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;margin:6px 0 0}
+.sig .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9CC3E8}
+.sig .tx{color:#DCE6F1;font-size:clamp(.98rem,1.6vw,1.1rem);line-height:1.65;margin:0}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #2E4C68;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:#9CC3E8;font-size:.95rem}
+.sig .pil span{color:#DCE6F1;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#A9BACB}
+.sig .who b{color:#fff}
+footer.ob{background:#17324A;color:#C9D6E3;font-size:.85rem}
+footer.ob .wrap{padding-block:22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid #2A4763}
+footer.ob span:last-child{text-align:right}
+footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid #669DCF}
+@media(max-width:640px){footer.ob .wrap{grid-template-columns:1fr;text-align:center}footer.ob span:last-child{text-align:center}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <img class="ob" src="logo-cor.png" alt="The Ocean Blue">
+  <span class="doc">Relatório apps · Novembro 2026 · V02</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <img class="logo" src="img/logo.webp" alt="Doçaria Toque de Arte">
+    <span class="tag">iFood · 99Food · Keeta · 1 a 29/11</span>
+    <h1>De cada R$ 100 vendidos, <b>R$ 48</b> ficaram com a loja</h1>
+  </div>
+  <div class="donutbox">
+    <svg viewBox="0 0 120 120" id="dmain" role="img" aria-label="48% recebido"></svg>
+    <div class="kv">
+      <div><small>Faturado</small><b class="num">R$ 19.030,90</b></div>
+      <div class="g"><small>Recebido</small><b class="num">R$ 9.132,63</b></div>
+      <div class="r"><small>Descontos, taxas e comissões</small><b class="num">R$ 9.898,27</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Por aplicativo</p>
+  <h2>Quanto cada app <em>deixou com a loja</em></h2>
+  <div class="apps" id="apps"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <p class="eyebrow">Últimos 6 meses</p>
+  <h2>A parte recebida caiu de <em>64%</em> para <em>48%</em></h2>
+  <div class="hist" id="hist"></div>
+  <div class="hlab" id="hlab"></div>
+  <div class="leg"><span><i style="background:var(--q);border:1px solid var(--ln)"></i>Faturado</span><span><i style="background:var(--md)"></i>Recebido</span><span><b>%</b> = parte recebida</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Por que as vendas caíram</p>
+  <h2>Três motivos, <em>um mesmo efeito</em></h2>
+  <div class="why">
+    <div class="card">
+      <span class="n">1</span>
+      <h3>O iFood saiu do lucro para o prejuízo</h3>
+      <div class="mini">
+        <div class="c"><span>US$ 169 mi</span><div class="bar" style="height:85%;background:var(--md)"></div><span>abr–set 2025</span></div>
+        <div class="c"><span style="color:var(--red)">−US$ 10 mi</span><div class="bar" style="height:6%;background:var(--red)"></div><span>abr–set 2026</span></div>
+      </div>
+      <p>Com a guerra de cupons, os apps cortaram desconto.</p>
+    </div>
+    <div class="card">
+      <span class="n">2</span>
+      <h3>O desconto passou a sair do caixa da loja</h3>
+      <div class="hb">
+        <div><div class="l"><span>99Food</span><span>82%</span></div><div class="t"><div class="f" style="width:82%"></div></div></div>
+        <div><div class="l"><span>Keeta</span><span>68,7%</span></div><div class="t"><div class="f" style="width:68.7%"></div></div></div>
+      </div>
+      <p>Parte do desconto paga pelo restaurante (São Paulo, set/2026).</p>
+    </div>
+    <div class="card">
+      <span class="n">3</span>
+      <h3>Menos investimento em anúncios</h3>
+      <div class="drop"><span class="num">R$ 702</span><i>→</i><span class="num now">R$ 392</span></div>
+      <div class="dropl"><span>setembro</span><span>novembro</span></div>
+      <p>Verba no Meta caiu <b>44%</b> em dois meses. Detalhes no bloco de campanhas abaixo.</p>
+    </div>
+  </div>
+  <p class="src">Fontes: <a href="https://www.bcharts.com.br" target="_blank" rel="noopener">BCharts (balanço Prosus)</a> · Investing.com · Bloomberg Línea · pesquisa PiniOn/Smart Research divulgada pelo iFood · relatórios Meta Ads da Doçaria (out e nov/2026).</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <p class="eyebrow">Campanhas no Meta · novembro</p>
+  <h2>Investimento de <em>R$ 392,04</em> em novembro</h2>
+  <div class="kpis">
+    <div class="k"><small>Investido</small><b class="num">R$ 392,04</b><span class="dn">▼ 1,7% vs. out</span></div>
+    <div class="k"><small>Pessoas alcançadas</small><b class="num">33.791</b><span class="ok" style="color:var(--sub)">soma das 2 contas</span></div>
+    <div class="k"><small>Cliques no link</small><b class="num">1.931</b><span class="dn">▼ 32,1%</span></div>
+    <div class="k"><small>Custo por clique</small><b class="num">R$ 0,17</b><span class="ok">barato</span></div>
+  </div>
+  <div class="ivwrap">
+    <h3>Investimento mês a mês x média e contrato</h3>
+    <div class="ivb" id="ivb"></div>
+    <div class="ivl" id="ivl"></div>
+    <div class="leg"><span><i style="background:var(--az)"></i>Investido (Meta + Google)</span><span><i style="background:var(--red)"></i>Novembro</span><span><i style="border-top:2px dashed var(--mar);height:0;border-radius:0"></i>Contrato R$ 420</span><span><i style="border-top:3px solid #E2A400;height:0;border-radius:0"></i>Média jan–nov R$ 770,60</span></div>
+  </div>
+  <div class="cps">
+    <h3>Onde a verba de novembro foi usada</h3>
+    <div id="cps"></div>
+  </div>
+  <p class="src"><b>Valor mensal contratado para anúncios: R$ 420,00.</b> Média investida de janeiro a novembro: R$ 770,60 por mês. O alcance soma as duas contas de anúncio e pode contar a mesma pessoa duas vezes.<br>Fonte: relatórios de desempenho do Meta Ads da Doçaria (incluindo a conta CDA), 01 a 30/11/2026 comparado a 01 a 31/10/2026; histórico dos relatórios mensais da The Ocean Blue.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">O que mais vende</p>
+  <h2>O campeão de <em>cada app</em></h2>
+  <div class="tops">
+    <div class="tp"><div class="ph" style="background-image:url(img/morango-cravejado.jpg)"><span>iFood</span></div><div class="tx"><h3>Morango Cravejado</h3><div class="q">21<small>pedidos</small></div></div></div>
+    <div class="tp"><div class="ph" style="background-image:url(img/copo-felicidade.jpg)"><span>99Food</span></div><div class="tx"><h3>Copo da Felicidade Morango</h3><div class="q">31<small>vendas</small></div></div></div>
+    <div class="tp"><div class="ph" style="background-image:url(img/matilda.jpg)"><span>Keeta</span></div><div class="tx"><h3>Bolo Matilda (fatia)</h3><div class="q">22<small>vendas</small></div></div></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <p class="eyebrow">Dinheiro a receber</p>
+  <h2>Novembro ainda vai <em>cair na conta em dezembro</em></h2>
+  <div class="recv">
+    <div class="big"><small>Total agendado</small><b class="num">R$ 5.201,71</b><p>iFood e Keeta, conforme os portais em 30/11.</p></div>
+    <div>
+      <div class="tl" id="tl"></div>
+      <div class="warn">⚠️ <b>iFood Pago:</b> concluir o cadastro antes de 02/12 para receber os repasses.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Próximos passos</p>
+  <h2>Proteger a margem <em>sem perder o Natal</em></h2>
+  <p class="lead">Sugestões sem compromisso. A decisão fica com a Doçaria.</p>
+  <div class="acts">
+    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="w">Esta semana</span><h3>Cadastro do iFood Pago</h3><p>Garante os R$ 4.406,60 do iFood.</p></div>
+    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 12h14"/><circle cx="12" cy="12" r="9"/></svg></span><span class="w">Esta semana</span><h3>Keeta aberta todos os dias</h3><p>Foram 9 dias sem vendas em novembro.</p></div>
+    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2 8 11.7 4 7.8 9.6 7z"/></svg></span><span class="w">Dezembro</span><h3>Natal no iFood e na Keeta</h3><p>Onde a loja fica com cerca de 60% da venda.</p></div>
+    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M21 4l-5 4"/></svg></span><span class="w">Dezembro</span><h3>Voltar o Meta ao contratado</h3><p>Pelo menos R$ 420; ideal R$ 700 a R$ 800 no Natal.</p></div>
+  </div>
+  <p class="src">Dados: Portal do Parceiro iFood, Portal 99Food e Keeta Loja, período 1 a 29/11/2026, consultados em 30/11/2026. Histórico conforme relatórios mensais da The Ocean Blue. Versão completa do relatório disponível com a The Ocean Blue.</p>
+</div></section>
+
+<img class="waves" src="ondas-rodape.jpg" alt="">
+
+<aside class="sig"><div class="wrap">
+  <div class="brand">
+    <img src="logo-branco.png" alt="The Ocean Blue">
+    <p class="eyebrow">Estratégia e criação</p>
+    <h2>DNA The Ocean Blue</h2>
+  </div>
+  <div>
+    <p class="tx">Este relatório reúne os números da Doçaria nos três aplicativos de delivery, lidos lado a lado para mostrar quanto de cada venda realmente fica com a loja. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
+    <div class="pil">
+      <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
+      <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam o estudo em campanhas, experiência e divulgação.</span></div>
+    </div>
+    <p class="who"><b>Luiz Fernando</b> · estratégia e inteligência de mercado  |  <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p>
+  </div>
+</div></aside>
+<footer class="ob"><div class="wrap"><span>Doçaria Toque de Arte · São Bernardo do Campo</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const brl=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+function donut(p,col,big){
+  const r=48,c=2*Math.PI*r,d=c*p/100;
+  return `<circle cx="60" cy="60" r="${r}" fill="none" stroke="#E9EEF5" stroke-width="16"/>
+  <circle cx="60" cy="60" r="${r}" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${d} ${c}" transform="rotate(-90 60 60)"/>
+  <text x="60" y="${big?62:64}" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="${big?28:26}" fill="#17324A">${Math.round(p)}%</text>
+  ${big?'<text x="60" y="80" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" font-size="10" fill="#4A5F73">recebido</text>':''}`;
+}
+$('dmain').innerHTML=donut(48,'#2E8B57',true);
+
+const FR=[['iFood',7525.60,4472.61,174,-15],['99Food',7199.10,2084.68,154,-41],['Keeta',4306.20,2575.34,68,-54]];
+$('apps').innerHTML=FR.map(([n,f,r,p,v])=>{const pc=r/f*100;return `<div class="app${pc<40?' bad':''}">
+  <svg viewBox="0 0 120 120">${donut(pc,pc<40?'#C8553D':'#2E8B57')}</svg>
+  <div><h3>${n}</h3>
+  <div class="row"><span>Faturado</span><b class="num">${brl(f)}</b></div>
+  <div class="row g"><span>Recebido</span><b class="num">${brl(r)}</b></div>
+  <div class="row"><span>Pedidos</span><b>${p}</b></div>
+  <span class="var">${v}% vs. outubro</span></div></div>`}).join('');
+
+const H=[['Jun',30762.90,18654.47],['Jul',32833.22,18277.24],['Ago',32414.06,20517.22],['Set',34551.08,22169.75],['Out',30381.32,15187.42],['Nov',19030.90,9132.63]];
+const mx=Math.max(...H.map(h=>h[1]));
+$('hist').innerHTML=H.map(([m,f,r],i)=>{const pc=r/f*100;return `<div class="m${i==5?' last':''}${pc<52?' low':''}"><span class="pc">${pc.toFixed(0)}%</span><div class="bars"><div class="bf" style="height:${f/mx*100}%" title="Faturado ${brl(f)}"></div><div class="br" style="height:${r/mx*100}%" title="Recebido ${brl(r)}"></div></div></div>`}).join('');
+$('hlab').innerHTML=H.map(h=>`<span>${h[0]}</span>`).join('');
+
+const IV=[['J',465],['F',691],['M',1700],['A',1030.51],['M',945.13],['J',723.28],['J',846.80],['A',581.72],['S',702.14],['O',398.94],['N',392.04]];
+const im=1700;const avg=IV.reduce((s,x)=>s+x[1],0)/IV.length;
+$('ivb').innerHTML=IV.map((x,i)=>`<div class="${i==10?'now':''}${i==2?' mx':''}" style="height:${x[1]/im*100}%"><b>${Math.round(x[1])}</b></div>`).join('')+`<div class="ct" style="bottom:${420/im*100}%"></div><div class="ct av" style="bottom:${avg/im*100}%"><span>média R$ ${avg.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}</span></div>`;
+const MESES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov'];
+$('ivl').innerHTML=MESES.map(x=>`<span>${x}</span>`).join('');
+const CP=[['Remarketing · vitrine e pastel de nata',136.87,'831 visitas'],['Bolos caseiros · Instagram 3 km (20/11 a 12/12)',72.42,'199 visitas ao perfil'],['Bolo Matilda (anúncio 1)',120.54,'627 cliques'],['Bolo Matilda (anúncio 2)',62.21,'441 cliques']];
+$('cps').innerHTML=CP.map(([n,v,r])=>`<div class="cp"><span>${n}</span><em><b class="num">${brl(v)}</b> · ${r}</em><div class="t"><i style="width:${v/136.87*100}%"></i></div></div>`).join('');
+
+const D=[['02/12','iFood',1482.73],['02/12','Keeta',795.11],['09/12','iFood',1621.54],['16 e 23/12','iFood',1302.33]];
+$('tl').innerHTML=D.map(([d,p,v])=>`<div><span class="d">${d}</span><span class="p">${p}</span><b class="num">${brl(v)}</b></div>`).join('');
+</script>
+</body>
+</html>
