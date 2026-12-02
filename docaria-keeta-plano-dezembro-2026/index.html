@@ -47,6 +47,20 @@ h2 em{font-style:normal;color:var(--md)}
 .goal .bar div{height:100%;border-radius:12px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;color:#fff;font-weight:800;white-space:nowrap}
 .goal .gap{display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--ln);padding-top:14px;margin-top:4px;font-weight:700}
 .goal .gap b{color:var(--ok);font-size:1.3rem}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.strip div{aspect-ratio:1/1;border-radius:16px;background:center/cover;box-shadow:0 8px 20px rgba(23,50,74,.15);position:relative}
+.strip span{position:absolute;left:8px;bottom:8px;background:#fffffff0;border-radius:8px;padding:3px 8px;font-size:.72rem;font-weight:700}
+.w{grid-template-columns:72px minmax(0,1fr);align-items:start}
+.w img{width:72px;height:72px;border-radius:12px;object-fit:cover;grid-row:span 3}
+.tips .tip{padding:0;overflow:hidden;align-content:start}
+.tip .ti{height:140px;background:center/cover}
+.tip .tb{padding:16px 18px 18px;display:grid;gap:6px}
+.opsimg{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.opsimg div{aspect-ratio:16/9;border-radius:18px;background:center/cover;position:relative}
+.opsimg span{position:absolute;left:12px;bottom:12px;background:#fffffff0;border-radius:10px;padding:5px 10px;font-weight:700;font-size:.85rem}
+@media(max-width:560px){.opsimg{grid-template-columns:1fr}}
+.thumbs{display:flex;gap:6px;margin-left:auto}
+.thumbs img{width:40px;height:40px;border-radius:10px;object-fit:cover}
 /* kpis */
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
 @media(max-width:860px){.kpis{grid-template-columns:1fr 1fr!important}}
@@ -213,6 +227,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <div class="row"><small>Novembro</small><div class="bar"><div style="width:80%;background:var(--md)" class="num">R$ 4.371,90</div></div></div>
     <div class="row"><small>Meta em 30 dias</small><div class="bar"><div style="width:100%;background:var(--ok)" class="num">R$ 5.464,88</div></div></div>
     <div class="gap"><span>Diferença a conquistar por mês</span><b class="num">+ R$ 1.092,98</b></div>
+    <div class="strip"><div style="background-image:url(img/matilda.jpg)"><span>Matilda</span></div><div style="background-image:url(img/copo-felicidade.jpg)"><span>Copos</span></div><div style="background-image:url(img/bolo-de-pote.jpg)"><span>Bolo de pote</span></div></div>
   </div>
 </div></section>
 
@@ -259,21 +274,21 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="lead">Primeira vitrine sugerida na Keeta: Bolo Matilda, Copo Brigadeiro com Ninho e Copo Nutella, com fotos no mesmo padrão, peso ou volume no nome e descrição curta com recheio e porção.</p>
   <div class="prods">
     <div class="pc"><div class="ph" style="background-image:url(img/matilda.jpg)"><span class="rk">1º mais vendido</span></div><div class="in"><h3>Bolo Matilda 300 g</h3><div class="st"><div><b>22</b><small>vendas</small></div><div><b>5,70%</b><small>vão ao carrinho</small></div></div><div class="act">👉 Dar destaque e testar com e sem desconto</div></div></div>
-    <div class="pc"><div class="ph ico">🥛<span class="rk">2º mais vendido</span></div><div class="in"><h3>Copo Brigadeiro com Ninho</h3><div class="st"><div><b>14</b><small>vendas</small></div><div><b>4,26%</b><small>vão ao carrinho</small></div></div><div class="act">👉 Destacar como opção de entrada</div></div></div>
-    <div class="pc"><div class="ph ico">🍫<span class="rk">3º mais vendido</span></div><div class="in"><h3>Copo Nutella</h3><div class="st"><div><b>8</b><small>vendas</small></div><div><b>2,90%</b><small>vão ao carrinho</small></div></div><div class="act">👉 Posicionar como opção premium</div></div></div>
+    <div class="pc"><div class="ph" style="background-image:url(img/copo-felicidade.jpg);background-position:50% 35%"><span class="rk">2º mais vendido</span></div><div class="in"><h3>Copo Brigadeiro com Ninho</h3><div class="st"><div><b>14</b><small>vendas</small></div><div><b>4,26%</b><small>vão ao carrinho</small></div></div><div class="act">👉 Destacar como opção de entrada</div></div></div>
+    <div class="pc"><div class="ph" style="background-image:url(img/copo-felicidade.jpg);background-position:50% 75%"><span class="rk">3º mais vendido</span></div><div class="in"><h3>Copo Nutella</h3><div class="st"><div><b>8</b><small>vendas</small></div><div><b>2,90%</b><small>vão ao carrinho</small></div></div><div class="act">👉 Posicionar como opção premium</div></div></div>
   </div>
   <div class="watch">
-    <div class="w"><b>Bolo de pote Ninho com Morango</b><span>5 vendas em novembro.</span><em>👉 Oferecer em duplas e combos com bebida</em></div>
-    <div class="w red"><b>Bolinha de queijo + bolo trufado</b><span>834 pessoas viram, 2 vendas (queda de 84,62%).</span><em>👉 Revisar foto, composição e preço antes de dar mais destaque</em></div>
-    <div class="w amb"><b>Bolo de laranja + salgados e Combo TPM</b><span>Nenhuma venda no período.</span><em>👉 Direcionar para consumo em grupo e reduzir o destaque</em></div>
+    <div class="w"><img src="img/bolo-de-pote.jpg" alt=""><b>Bolo de pote Ninho com Morango</b><span>5 vendas em novembro.</span><em>👉 Oferecer em duplas e combos com bebida</em></div>
+    <div class="w red"><img src="img/n-bolinha-queijo.jpg" alt=""><b>Bolinha de queijo + bolo trufado</b><span>834 pessoas viram, 2 vendas (queda de 84,62%).</span><em>👉 Revisar foto, composição e preço antes de dar mais destaque</em></div>
+    <div class="w amb"><img src="img/bolo-caseiro-laranja.jpg" alt=""><b>Bolo de laranja + salgados e Combo TPM</b><span>Nenhuma venda no período.</span><em>👉 Direcionar para consumo em grupo e reduzir o destaque</em></div>
   </div>
   <div class="tips">
-    <div class="tip"><small>Teste de combo · lanche</small><b>Mini Pão de Queijo + Café + 1 doce</b><span>Aumenta o valor do pedido com um adicional doce. Definir o preço só depois de calcular custo e taxa.</span></div>
-    <div class="tip"><small>Teste de combo · sobremesa</small><b>Dupla de copos ou bolo de pote + bebida</b><span>Uma forma simples de somar os R$ 5,86 por pedido que a meta pede.</span></div>
-    <div class="tip"><small>Dezembro</small><b>Panettones inteiros e fatias à vista</b><span>Os 2 panettones de 400 g e as 6 fatias já estão na Keeta. Acompanhar as vendas para decidir o espaço depois do Natal.</span></div>
-    <div class="tip"><small>Organização</small><b>Revisar cadastros duplicados</b><span>Conferir o Bolo Nuvem na categoria de combos e os dois cadastros de Bolo de Laranja. Nas tortas inteiras, informar o tamanho e conferir o estoque de cada sabor.</span></div>
+    <div class="tip"><div class="ti" style="background-image:url(img/salgados-assados.jpg)"></div><div class="tb"><small>Teste de combo · lanche</small><b>Mini Pão de Queijo + Café + 1 doce</b><span>Aumenta o valor do pedido com um adicional doce. Definir o preço só depois de calcular custo e taxa.</span></div></div>
+    <div class="tip"><div class="ti" style="background-image:url(img/copo-felicidade.jpg)"></div><div class="tb"><small>Teste de combo · sobremesa</small><b>Dupla de copos ou bolo de pote + bebida</b><span>Uma forma simples de somar os R$ 5,86 por pedido que a meta pede.</span></div></div>
+    <div class="tip"><div class="ti" style="background-image:url(img/c-panettone-1.jpg)"></div><div class="tb"><small>Dezembro</small><b>Panettones inteiros e fatias à vista</b><span>Os 2 panettones de 400 g e as 6 fatias já estão na Keeta. Acompanhar as vendas para decidir o espaço depois do Natal.</span></div></div>
+    <div class="tip"><div class="ti" style="background-image:url(img/mini-tortas.jpg)"></div><div class="tb"><small>Organização</small><b>Revisar cadastros duplicados</b><span>Conferir o Bolo Nuvem na categoria de combos e os dois cadastros de Bolo de Laranja. Nas tortas inteiras, informar o tamanho e conferir o estoque de cada sabor.</span></div></div>
   </div>
-  <p class="src">Fonte: Keeta › Desempenho › Itens, 1 a 30/11/2026. As vendas por item podem incluir vários itens no mesmo pedido. Os copos aparecem com ícone até termos a foto do produto.</p>
+  <p class="src">Fonte: Keeta › Desempenho › Itens, 1 a 30/11/2026. As vendas por item podem incluir vários itens no mesmo pedido. Fotos dos copos ilustrativas (linha Copo da Felicidade) até termos a foto de cada sabor.</p>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -318,6 +333,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <div class="op"><small>Marcados como prontos</small><b>38 de 70</b><div class="gauge"><i style="width:54%;background:var(--red)"></i></div><span>54% dos pedidos</span></div>
     <div class="op"><small>Vendas perdidas</small><b class="num">R$ 44,97</b><div class="gauge"><i style="width:10%;background:var(--red)"></i></div><span>1 pedido não aceito (R$ 21,25) + itens faltantes (R$ 23,72)</span></div>
   </div>
+  <div class="opsimg"><div style="background-image:url(img/loja-vitrine.jpg)"><span>Estoque do app igual ao da vitrine</span></div><div style="background-image:url(img/loja-salao.jpg)"><span>Pedido conferido antes de sair</span></div></div>
   <div class="check">
     <div><i></i>Conferir se a Keeta está recebendo pedidos no início de cada turno</div>
     <div><i></i>Manter o estoque atualizado no app (pausar o que acabou)</div>
@@ -332,7 +348,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <h2>16 produtos novos cadastrados, <em>ainda sem foto</em></h2>
   <p class="lead">Os itens foram cadastrados com os preços do iFood. Antes de ativar, conferir margem, disponibilidade e enviar a foto de cada um.</p>
   <div class="cats">
-    <div class="cat"><div class="hd"><img src="img/pastel-nata.jpg" alt=""><div><b>Lançamentos</b><small>7 itens</small></div></div><ul>
+    <div class="cat"><div class="hd"><img src="img/pastel-nata.jpg" alt=""><div><b>Lançamentos</b><small>7 itens</small></div><div class="thumbs"><img src="img/churros.jpg" alt=""><img src="img/n-macaron.jpg" alt=""></div></div><ul>
       <li>Pastel de Nata 1 un.<b class="num">R$ 11,90</b></li>
       <li>Pastel de Nata 2 un.<b class="num">R$ 19,60</b></li>
       <li>Mini Churros 10 un. com doce de leite<b class="num">R$ 24,90</b></li>
@@ -345,7 +361,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
       <li>Cheesecake de Frutas Vermelhas<b class="num">R$ 105,90</b></li>
       <li>Charlotte<b class="num">R$ 105,90</b></li>
       <li>Oreo<b class="num">R$ 105,90</b></li></ul></div>
-    <div class="cat"><div class="hd"><img src="img/bombom-morango.jpg" alt=""><div><b>Brigadeiros gourmet</b><small>3 itens</small></div></div><ul>
+    <div class="cat"><div class="hd"><img src="img/brigadeiro-amendoas.jpg" alt=""><div><b>Brigadeiros gourmet</b><small>3 itens</small></div></div><ul>
       <li>Pistache<b class="num">R$ 15,90</b></li>
       <li>Kinder Bueno<b class="num">R$ 11,90</b></li>
       <li>Ferrero Rocher<b class="num">R$ 11,90</b></li></ul></div>
