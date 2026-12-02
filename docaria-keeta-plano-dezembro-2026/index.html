@@ -208,9 +208,80 @@ footer.ob .wrap{padding-block:22px;display:grid;grid-template-columns:1fr auto 1
 footer.ob span:last-child{text-align:right}
 footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid #669DCF}
 @media(max-width:640px){footer.ob .wrap{grid-template-columns:1fr;text-align:center}footer.ob span:last-child{text-align:center}}
+.goal .gh{font-size:1rem;margin-bottom:12px}.goal .gh small{color:var(--sub);font-weight:600;font-size:.8rem}
+.wref{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.wref div{background:var(--nv);border-radius:14px;padding:12px;display:grid;gap:2px}
+.wref b{font-size:1.25rem;color:var(--mar)}.wref span{font-size:.78rem;color:var(--sub);font-weight:600}
+.scen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:860px){.scen{grid-template-columns:1fr}}
+.sc{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:20px;display:grid;gap:12px;align-content:start;position:relative}
+.sc.best{border:2px solid var(--ok);box-shadow:0 14px 30px rgba(46,139,87,.12)}
+.sc>small{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:var(--md)}
+.sc .tag{position:absolute;top:-12px;right:16px;background:var(--ok);color:#fff;font-weight:800;font-size:.72rem;border-radius:999px;padding:4px 10px;text-transform:uppercase;letter-spacing:.08em}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.sv span{grid-column:1/-1;font-size:.8rem;color:var(--sub);font-weight:600}
+.sb{height:14px;border-radius:8px;background:var(--q);overflow:hidden}.sb i{display:block;height:100%;background:var(--az);border-radius:8px}
+.sb.t i{background:var(--md)}.sc.best .sb i{background:var(--ok)}
+.sv b{font-size:1.2rem;color:var(--mar);min-width:80px;text-align:right}
+.sc p{margin:0;color:var(--sub);font-size:.9rem}
+.vis{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px;margin-top:22px;display:grid;gap:12px}
+.vr{display:grid;grid-template-columns:200px minmax(0,1fr) 70px;gap:12px;align-items:center;font-weight:700;font-size:.92rem}
+.vt{height:26px;border-radius:8px;background:var(--q);overflow:hidden}.vt i{display:block;height:100%;border-radius:8px}
+.vr b{text-align:right;font-size:1.1rem}
+@media(max-width:600px){.vr{grid-template-columns:minmax(0,1fr) 60px}.vr span{grid-column:1/-1}.vt{grid-column:1}}
+.wkref{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px;margin-top:14px}
+.wkref h3{font-size:1rem;margin-bottom:14px}
+.wbars{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:220px;align-items:end}
+.wbars>div{display:grid;grid-template-rows:1fr auto;height:100%;align-items:end;gap:6px;text-align:center}
+.wbars .col{background:var(--ok);border-radius:10px 10px 4px 4px;display:flex;justify-content:center;padding-top:6px;color:#fff;font-weight:800;font-size:.85rem;max-height:calc(100% - 0px)}
+.wbars .col.low{background:var(--az)}
+.wbars small{font-size:.75rem;color:var(--sub);font-weight:700;height:20px}
+.wbars .line{position:absolute;left:0;right:0;border-top:2px dashed var(--red);pointer-events:none}
+.wbars .line em{position:absolute;right:0;top:-24px;background:#fff;color:var(--red);font-style:normal;font-weight:800;font-size:.78rem;padding:2px 6px;border-radius:6px}
+.cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:980px){.cards4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards4{grid-template-columns:1fr}}
+.c4{background:#fff;border:1px solid var(--ln);border-radius:18px;overflow:hidden}
+.c4 .ph{aspect-ratio:16/10;background:var(--nv) center/cover no-repeat;position:relative}
+.c4 .ph span{position:absolute;left:10px;bottom:10px;background:var(--mar);color:#fff;border-radius:10px;padding:5px 10px;font-weight:800;font-size:.85rem}
+.c4 ul{margin:0;padding:14px 16px 16px 32px;color:var(--sub);font-size:.9rem;display:grid;gap:6px}
+.formula h3{font-size:1rem;margin-bottom:10px}
+.miles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:900px){.miles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.miles{grid-template-columns:1fr}}
+.ml{background:#fff;border:1px solid var(--ln);border-top:5px solid var(--md);border-radius:16px;padding:16px;display:grid;gap:6px;align-content:start}
+.ml .d{font-weight:800;font-size:.8rem;color:var(--md);text-transform:uppercase;letter-spacing:.08em}
+.ml b{font-size:1.15rem;color:var(--mar)}.ml small{color:var(--sub);font-size:.86rem}
+.ml.fin{border-top-color:var(--ok);background:#EEF7F1}.ml.fin .d{color:var(--ok)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+@media(max-width:760px){.minis{grid-template-columns:1fr}}
+.minis div{background:var(--mar);color:#fff;border-radius:16px;padding:16px;display:grid;gap:4px}
+.minis small{color:#9CC3E8;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+.minis b{font-size:1.5rem;color:#F5B800}.minis span{color:#DCE6F1;font-size:.86rem}
+.tbl{margin-top:20px;overflow-x:auto;background:#fff;border:1px solid var(--ln);border-radius:16px}
+.tbl table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+.tbl th{background:var(--mar);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+.tbl td{padding:12px;border-top:1px solid var(--ln);height:22px}
+.tbl tr.base td{background:#F2F6FB;font-weight:700}
+.tbl tr.goalr td{background:#EEF7F1;color:var(--ok);font-weight:800}
+
+.subh{font-size:clamp(1.25rem,2.6vw,1.6rem);margin:40px 0 0;padding-top:28px;border-top:1px dashed var(--ln)}
+.subh em{font-style:normal;color:var(--md)}
+.wk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:760px){.wk3{grid-template-columns:1fr}}
+.wk3>div{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:16px;display:grid;gap:10px}
+.wk3 small{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.74rem;color:var(--md)}
+.wk3 .vr{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:.85rem}.wk3 .vr span{grid-column:1/-1;font-size:.78rem;color:var(--sub)}.wk3 .vt{grid-column:auto!important;height:18px}
+.wk3 .vr b{font-size:1rem}
+.fn.todo div{background:#fff;color:var(--sub);border:2px dashed var(--ln)}
+.funnel{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:20px;margin-top:18px;display:grid;gap:8px}
+.funnel h3{font-size:1.05rem;margin-bottom:4px}
+.fn{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fn div{background:var(--md);color:#fff;border-radius:10px;padding:10px 14px;font-size:.95rem;white-space:nowrap;min-width:max-content}
 </style>
 </head>
 <body>
+
 
 <header class="top"><div class="wrap">
   <img src="logo-cor.png" alt="The Ocean Blue">
@@ -250,26 +321,56 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 
 <section class="band alt"><div class="wrap">
   <div class="sec"><i>2</i><span>Como chegar à meta</span></div>
-  <h2>Dois caminhos para somar <em>R$ 1.092,98</em> por mês</h2>
-  <div class="paths">
-    <div class="path">
-      <span class="tag">Só volume</span>
-      <h3>Mais pedidos, mesmo valor</h3>
-      <div class="eq"><span>88 pedidos</span>×<span class="num">R$ 62,46</span>=<span class="num">R$ 5.464,88</span></div>
-      <p>18 pedidos a mais por mês, sem mudar o valor médio. Depende só de atrair mais clientes.</p>
+  <h2>Três caminhos até <em>R$ 5.464,88</em> em 30 dias</h2>
+  <p class="lead">Os três cenários chegam à meta; os tickets foram arredondados para cima ao centavo. A escolha depende de quantos pedidos a loja consegue atender bem e de quanto o ticket sobe sem perder margem.</p>
+  <div class="scen">
+    <div class="sc">
+      <small>Mais volume</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:100%"></i></div><b>88</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:80%"></i></div><b class="num">R$ 62,46</b></div>
+      <p>Mesmo ticket de novembro, com 18 pedidos a mais. Depende só de atrair mais clientes.</p>
     </div>
-    <div class="path best">
-      <span class="tag">Recomendado · combinado</span>
-      <h3>Um pouco mais de pedidos e de valor</h3>
-      <div class="eq"><span>80 pedidos</span>×<span class="num">R$ 68,32</span>=<span class="num">R$ 5.464,88</span></div>
-      <p>10 pedidos a mais e cerca de <b>R$ 5,86 a mais por pedido</b>, com complementos, duplas e combos.</p>
+    <div class="sc best">
+      <span class="tag">Recomendado</span>
+      <small>Volume e ticket</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:90.9%"></i></div><b>80</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:87.5%"></i></div><b class="num">R$ 68,32</b></div>
+      <p>10 pedidos a mais e cerca de R$ 5,86 a mais por pedido, com complementos, duplas e combos.</p>
+    </div>
+    <div class="sc">
+      <small>Mais ticket</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:79.5%"></i></div><b>70</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:100%"></i></div><b class="num">R$ 78,07</b></div>
+      <p>Mesmo número de pedidos de novembro, com cerca de R$ 15,61 a mais em cada um. Depende de combos que vendam de verdade.</p>
     </div>
   </div>
   <div class="note">⚠️ Em novembro, o número de pedidos cresceu mais que as vendas: sinal de que o valor por pedido caiu. Por isso o plano combina volume com aumento do ticket.</div>
+  <p class="src">Pedidos × ticket mínimo ≥ R$ 5.464,88 em todos os cenários. Base: novembro com 70 pedidos válidos e ticket de R$ 62,46 (Keeta › Desempenho › Negócio).</p>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="sec"><i>3</i><span>Cardápio</span></div>
+  <div class="sec"><i>3</i><span>Tráfego e ritmo semanal</span></div>
+  <h2>A última semana ficou <em>R$ 200 abaixo</em> do ritmo da meta</h2>
+  <p class="lead">Para chegar a R$ 5.464,88 em 30 dias, a Keeta precisa vender cerca de R$ 1.275 por semana. De 24 a 30/11 foram R$ 1.075,30: o número de pedidos quase chegou lá (18 de cerca de 19); o que falta é valor por pedido.</p>
+  <div class="wk3">
+    <div><small>Vendas de itens</small><div class="vr"><span>24 a 30/11</span><div class="vt"><i style="width:84.3%;background:var(--az)"></i></div><b class="num">R$ 1.075,30</b></div><div class="vr"><span>Meta semanal</span><div class="vt"><i style="width:100%;background:var(--ok)"></i></div><b class="num">≈ R$ 1.275</b></div></div>
+    <div><small>Pedidos</small><div class="vr"><span>24 a 30/11</span><div class="vt"><i style="width:94.7%;background:var(--az)"></i></div><b>18</b></div><div class="vr"><span>Meta semanal</span><div class="vt"><i style="width:100%;background:var(--ok)"></i></div><b>≈ 19</b></div></div>
+    <div><small>Valor por pedido</small><div class="vr"><span>24 a 30/11</span><div class="vt"><i style="width:87.4%;background:var(--az)"></i></div><b class="num">R$ 59,74</b></div><div class="vr"><span>Meta</span><div class="vt"><i style="width:100%;background:var(--ok)"></i></div><b class="num">R$ 68,32</b></div></div>
+  </div>
+  <div class="note">📅 1º de dezembro (parcial): R$ 534,30 em 7 pedidos. É o ponto de partida da primeira semana medida.</div>
+  <div class="funnel">
+    <h3>Funil da loja: a coletar a partir da semana 1</h3>
+    <div class="fn todo"><div><b>—</b> visitas</div></div>
+    <div class="fn todo"><div><b>—</b> carrinhos</div></div>
+    <div class="fn todo"><div><b>—</b> pedidos iniciados</div></div>
+    <div class="fn"><div><b>70</b> pedidos válidos em novembro</div></div>
+    <p class="src">Os painéis da Keeta analisados (Negócio, Itens, Marketing e Serviços) não trouxeram as visitas da loja. Nos itens, a ida ao carrinho foi de 5,70% no Bolo Matilda, 4,26% no Copo Brigadeiro com Ninho e 2,90% no Copo Nutella. Com as visitas semanais, dá para calcular quantas visitas a meta pede, como na 99Food.</p>
+  </div>
+  <p class="src">Meta semanal = meta ÷ 30 × 7 (R$ 5.464,88 → ≈ R$ 1.275; 80 pedidos → ≈ 19). Fonte: Keeta › Desempenho › Negócio, 24 a 30/11 e 01/12/2026.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="sec"><i>4</i><span>Cardápio</span></div>
   <h2>Destacar o que <em>já vende</em></h2>
   <p class="lead">Primeira vitrine sugerida na Keeta: Bolo Matilda, Copo Brigadeiro com Ninho e Copo Nutella, com fotos no mesmo padrão, peso ou volume no nome e descrição curta com recheio e porção.</p>
   <div class="prods">
@@ -289,10 +390,36 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <div class="tip"><div class="ti" style="background-image:url(img/mini-tortas.jpg)"></div><div class="tb"><small>Organização</small><b>Revisar cadastros duplicados</b><span>Conferir o Bolo Nuvem na categoria de combos e os dois cadastros de Bolo de Laranja. Nas tortas inteiras, informar o tamanho e conferir o estoque de cada sabor.</span></div></div>
   </div>
   <p class="src">Fonte: Keeta › Desempenho › Itens, 1 a 30/11/2026. As vendas por item podem incluir vários itens no mesmo pedido. Fotos dos copos ilustrativas (linha Copo da Felicidade) até termos a foto de cada sabor.</p>
+
+  <h3 class="subh">16 produtos novos cadastrados, <em>ainda sem foto</em></h3>
+  <p class="lead">Os itens foram cadastrados com os preços do iFood. Antes de ativar, conferir margem, disponibilidade e enviar a foto de cada um.</p>
+  <div class="cats">
+    <div class="cat"><div class="hd"><img src="img/pastel-nata.jpg" alt=""><div><b>Lançamentos</b><small>7 itens</small></div><div class="thumbs"><img src="img/churros.jpg" alt=""><img src="img/n-macaron.jpg" alt=""></div></div><ul>
+      <li>Pastel de Nata 1 un.<b class="num">R$ 11,90</b></li>
+      <li>Pastel de Nata 2 un.<b class="num">R$ 19,60</b></li>
+      <li>Mini Churros 10 un. com doce de leite<b class="num">R$ 24,90</b></li>
+      <li>Mini Churros 10 un. com Nutella<b class="num">R$ 31,90</b></li>
+      <li>Macarrons<b class="num">R$ 21,90</b></li>
+      <li>Bombom Ferrero Rocher<b class="num">R$ 6,90</b></li>
+      <li>4 Bombons Ferrero Rocher + Caneca*<b class="num">R$ 49,90</b></li></ul></div>
+    <div class="cat"><div class="hd"><img src="img/n-torta-charlotte.jpg" alt=""><div><b>Tortas inteiras</b><small>4 itens</small></div></div><ul>
+      <li>Holandesa<b class="num">R$ 105,90</b></li>
+      <li>Cheesecake de Frutas Vermelhas<b class="num">R$ 105,90</b></li>
+      <li>Charlotte<b class="num">R$ 105,90</b></li>
+      <li>Oreo<b class="num">R$ 105,90</b></li></ul></div>
+    <div class="cat"><div class="hd"><img src="img/brigadeiro-amendoas.jpg" alt=""><div><b>Brigadeiros gourmet</b><small>3 itens</small></div></div><ul>
+      <li>Pistache<b class="num">R$ 15,90</b></li>
+      <li>Kinder Bueno<b class="num">R$ 11,90</b></li>
+      <li>Ferrero Rocher<b class="num">R$ 11,90</b></li></ul></div>
+    <div class="cat"><div class="hd"><img src="img/bolo-de-pote.jpg" alt=""><div><b>Combos e bolo no pote</b><small>2 itens</small></div></div><ul>
+      <li>Mini Pão de Queijo + Café (Mais Pedidos – Combos)<b class="num">R$ 19,90</b></li>
+      <li>Bolo no Pote Ninho com Nutella 220 ml<b class="num">R$ 21,90</b></li></ul></div>
+  </div>
+  <div class="cnt"><span>16 itens ativos</span><span class="warn">*Kit Ferrero: descrição ainda fala de Dia dos Namorados e a caneca precisa ser confirmada</span><span class="warn">Quiches, bolos decorados, taças e kits de canecas: pausados até confirmar disponibilidade</span></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="sec"><i>4</i><span>Promoções e margem</span></div>
+<section class="band"><div class="wrap">
+  <div class="sec"><i>5</i><span>Promoções e margem</span></div>
   <h2>Cada R$ 100 vendidos, <em>R$ 19,44</em> foram para marketing</h2>
   <div class="promo">
     <div class="donutbox">
@@ -324,8 +451,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   </div>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <div class="sec"><i>5</i><span>Operação</span></div>
+<section class="band alt"><div class="wrap">
+  <div class="sec"><i>6</i><span>Operação</span></div>
   <h2>Loja aberta, pedido completo e <em>marcado como pronto</em></h2>
   <div class="ops">
     <div class="op"><small>Loja fora do ar</small><b>3,49%</b><div class="gauge"><i style="width:14%;background:var(--amb)"></i></div><span>do tempo em novembro</span></div>
@@ -343,35 +470,6 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="src">Fonte: Keeta › Desempenho › Serviços, novembro de 2026.</p>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="sec"><i>6</i><span>Cardápio novo</span></div>
-  <h2>16 produtos novos cadastrados, <em>ainda sem foto</em></h2>
-  <p class="lead">Os itens foram cadastrados com os preços do iFood. Antes de ativar, conferir margem, disponibilidade e enviar a foto de cada um.</p>
-  <div class="cats">
-    <div class="cat"><div class="hd"><img src="img/pastel-nata.jpg" alt=""><div><b>Lançamentos</b><small>7 itens</small></div><div class="thumbs"><img src="img/churros.jpg" alt=""><img src="img/n-macaron.jpg" alt=""></div></div><ul>
-      <li>Pastel de Nata 1 un.<b class="num">R$ 11,90</b></li>
-      <li>Pastel de Nata 2 un.<b class="num">R$ 19,60</b></li>
-      <li>Mini Churros 10 un. com doce de leite<b class="num">R$ 24,90</b></li>
-      <li>Mini Churros 10 un. com Nutella<b class="num">R$ 31,90</b></li>
-      <li>Macarrons<b class="num">R$ 21,90</b></li>
-      <li>Bombom Ferrero Rocher<b class="num">R$ 6,90</b></li>
-      <li>4 Bombons Ferrero Rocher + Caneca*<b class="num">R$ 49,90</b></li></ul></div>
-    <div class="cat"><div class="hd"><img src="img/n-torta-charlotte.jpg" alt=""><div><b>Tortas inteiras</b><small>4 itens</small></div></div><ul>
-      <li>Holandesa<b class="num">R$ 105,90</b></li>
-      <li>Cheesecake de Frutas Vermelhas<b class="num">R$ 105,90</b></li>
-      <li>Charlotte<b class="num">R$ 105,90</b></li>
-      <li>Oreo<b class="num">R$ 105,90</b></li></ul></div>
-    <div class="cat"><div class="hd"><img src="img/brigadeiro-amendoas.jpg" alt=""><div><b>Brigadeiros gourmet</b><small>3 itens</small></div></div><ul>
-      <li>Pistache<b class="num">R$ 15,90</b></li>
-      <li>Kinder Bueno<b class="num">R$ 11,90</b></li>
-      <li>Ferrero Rocher<b class="num">R$ 11,90</b></li></ul></div>
-    <div class="cat"><div class="hd"><img src="img/bolo-de-pote.jpg" alt=""><div><b>Combos e bolo no pote</b><small>2 itens</small></div></div><ul>
-      <li>Mini Pão de Queijo + Café (Mais Pedidos – Combos)<b class="num">R$ 19,90</b></li>
-      <li>Bolo no Pote Ninho com Nutella 220 ml<b class="num">R$ 21,90</b></li></ul></div>
-  </div>
-  <div class="cnt"><span>16 itens ativos</span><span class="warn">*Kit Ferrero: descrição ainda fala de Dia dos Namorados e a caneca precisa ser confirmada</span><span class="warn">Quiches, bolos decorados, taças e kits de canecas: pausados até confirmar disponibilidade</span></div>
-</div></section>
-
 <section class="band"><div class="wrap">
   <div class="sec"><i>7</i><span>Plano de 90 dias</span></div>
   <h2>Três fases, <em>uma meta</em></h2>
@@ -383,12 +481,55 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <div class="sec"><i>8</i><span>Antes de executar</span></div>
+  <div class="sec"><i>8</i><span>Acompanhamento semanal</span></div>
+  <h2>Quatro frentes, <em>anotadas toda semana</em></h2>
+  <p class="lead">Poucos números, sempre no mesmo recorte e no mesmo dia da semana, para saber se cada teste vale ampliar.</p>
+  <div class="cards4">
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/matilda.jpg)"><span>1 · Vitrine e cardápio</span></div>
+      <ul><li>Vendas e ida ao carrinho do Matilda e dos copos em destaque.</li><li>Quais dos 16 itens novos já têm foto, estoque e venda.</li><li>Anotar preço, item indisponível, feriado e promoção ativa.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/bolo-de-pote.jpg)"><span>2 · Combo e ticket</span></div>
+      <ul><li>Um combo com custo conhecido (lanche ou sobremesa).</li><li>Quantidade vendida, participação no total de pedidos e valor por pedido.</li><li>Comparar com os mesmos itens vendidos avulsos.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/copo-felicidade.jpg)"><span>3 · Promoção e margem</span></div>
+      <ul><li>Teste de frete e desconto do Matilda: uma regra por vez, dias e horários iguais.</li><li>Marketing por pedido (hoje R$ 12,14) e quem pagou cada desconto.</li><li>Calcular a margem do pedido (fórmula da seção 5) antes de ampliar.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/loja-salao.jpg)"><span>4 · Operação</span></div>
+      <ul><li>Tempo fora do ar, pedidos não aceitos e itens faltantes.</li><li>Pedidos marcados como prontos.</li><li>Se o volume subir e a operação piorar, corrigir antes de dar mais destaque.</li></ul>
+    </div>
+  </div>
+  <div class="minis">
+    <div><small>Pedido pronto</small><b>54% → todos</b><span>hoje 38 de 70 pedidos marcados como prontos</span></div>
+    <div><small>Loja fora do ar</small><b>3,49%</b><span>do tempo em novembro · conferir no início de cada turno</span></div>
+    <div><small>Marketing por pedido</small><b>R$ 12,14</b><span>R$ 19,44 a cada R$ 100 vendidos · acompanhar a cada teste</span></div>
+  </div>
+  <h3 class="subh">Planilha da semana: <em>uma linha por semana</em></h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Semana</th><th>Visitas</th><th>Pedidos</th><th>Ticket</th><th>Vendas de itens</th><th>Operação</th><th>Teste ativo</th><th>Observações</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>24 a 30/11</td><td>a coletar</td><td>18</td><td class="num">R$ 59,74</td><td class="num">R$ 1.075,30</td><td>—</td><td>—</td><td>referência</td></tr>
+      <tr class="goalr"><td>Meta semanal</td><td>a definir</td><td>≈ 19</td><td class="num">R$ 68,32</td><td class="num">≈ R$ 1.275</td><td>pronto em todos</td><td></td><td>cenário recomendado</td></tr>
+      <tr><td>Semana 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">A meta de visitas é definida depois de duas semanas de registro, com a taxa de visita para pedido da própria Keeta. Registrar feriados, loja fora do ar e mudanças de promoção em Observações.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="sec"><i>9</i><span>Antes de executar</span></div>
   <h2>Pontos para <em>conferir</em></h2>
   <div class="att">
     <div><i>⚠️</i><div><b>Comparação com outubro</b><span>Este diagnóstico mostra alta de 51,83% contra 2 a 31 de outubro. No relatório mensal de outubro, a Keeta tinha R$ 9.385,30 faturados. Vale conferir no painel qual período foi comparado antes de apresentar esse número.</span></div></div>
     <div><i>⚠️</i><div><b>Totais de despesa</b><span>Marketing (R$ 849,80), comissão (R$ 783,42) e outras despesas (R$ 126,23) foram lidos de visões diferentes do painel e podem incluir os mesmos valores. Conferir com o extrato.</span></div></div>
     <div><i>⚠️</i><div><b>Custos da doçaria</b><span>Ingredientes, embalagem, impostos e a conciliação dos repasses ainda não entraram na conta. Sem eles, a margem real e o efeito das promoções ainda não podem ser medidos.</span></div></div>
+    <div><i>⚠️</i><div><b>Visitas da loja</b><span>Os painéis analisados não trouxeram visitas, carrinhos e pedidos iniciados. Sem eles, ainda não dá para calcular quantas visitas a meta pede nem comparar o funil com o da 99Food.</span></div></div>
   </div>
   <p class="src">Escopo: painéis Negócio, Itens, Marketing e Serviços da Keeta e catálogos do iFood e da Keeta, consultados em 01/12/2026. Sugestões sem compromisso: a decisão fica com a Doçaria.</p>
 </div></section>
@@ -402,7 +543,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <h2>DNA The Ocean Blue</h2>
   </div>
   <div>
-    <p class="tx">Este plano reúne os números da Doçaria na Keeta, lidos item por item para mostrar onde estão as vendas, quanto custa cada promoção e o que fazer para crescer com margem. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
+    <p class="tx">Este plano reúne os números da Doçaria na Keeta, lidos item por item para mostrar onde estão as vendas, quanto custa cada promoção, o que fazer para crescer com margem e como medir cada teste. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
     <div class="pil">
       <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
       <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam o estudo em campanhas, experiência e divulgação.</span></div>
@@ -417,5 +558,6 @@ const V=[[849.80,'#3D739F'],[783.42,'#C8553D'],[126.23,'#8A9BB0'],[2612.45,'#2E8
 const tot=V.reduce((s,v)=>s+v[0],0),r=46,c=2*Math.PI*r;let off=0;
 document.getElementById('dn').innerHTML=V.map(([v,col])=>{const d=c*v/tot;const s=`<circle cx="60" cy="60" r="${r}" fill="none" stroke="${col}" stroke-width="20" stroke-dasharray="${d} ${c-d}" stroke-dashoffset="${-off}" transform="rotate(-90 60 60)"/>`;off+=d;return s}).join('')+`<text x="60" y="58" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="18" fill="#17324A">19,44%</text><text x="60" y="74" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" font-size="9" fill="#4A5F73">em marketing</text>`;
 </script>
+
 </body>
 </html>

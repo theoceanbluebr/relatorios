@@ -277,6 +277,72 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 .road.four .ph3:nth-child(4){background:#DCE6F1}
 .road.four .ph3:nth-child(4) .d{background:var(--ok)}
 .kpi3{margin:6px 0 0;background:#fff;border-radius:10px;padding:8px 10px;font-weight:700;font-size:.85rem;color:var(--ok)}
+.goal .gh{font-size:1rem;margin-bottom:12px}.goal .gh small{color:var(--sub);font-weight:600;font-size:.8rem}
+.wref{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.wref div{background:var(--nv);border-radius:14px;padding:12px;display:grid;gap:2px}
+.wref b{font-size:1.25rem;color:var(--mar)}.wref span{font-size:.78rem;color:var(--sub);font-weight:600}
+.scen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:860px){.scen{grid-template-columns:1fr}}
+.sc{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:20px;display:grid;gap:12px;align-content:start;position:relative}
+.sc.best{border:2px solid var(--ok);box-shadow:0 14px 30px rgba(46,139,87,.12)}
+.sc>small{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:var(--md)}
+.sc .tag{position:absolute;top:-12px;right:16px;background:var(--ok);color:#fff;font-weight:800;font-size:.72rem;border-radius:999px;padding:4px 10px;text-transform:uppercase;letter-spacing:.08em}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.sv span{grid-column:1/-1;font-size:.8rem;color:var(--sub);font-weight:600}
+.sb{height:14px;border-radius:8px;background:var(--q);overflow:hidden}.sb i{display:block;height:100%;background:var(--az);border-radius:8px}
+.sb.t i{background:var(--md)}.sc.best .sb i{background:var(--ok)}
+.sv b{font-size:1.2rem;color:var(--mar);min-width:80px;text-align:right}
+.sc p{margin:0;color:var(--sub);font-size:.9rem}
+.vis{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px;margin-top:22px;display:grid;gap:12px}
+.vr{display:grid;grid-template-columns:200px minmax(0,1fr) 70px;gap:12px;align-items:center;font-weight:700;font-size:.92rem}
+.vt{height:26px;border-radius:8px;background:var(--q);overflow:hidden}.vt i{display:block;height:100%;border-radius:8px}
+.vr b{text-align:right;font-size:1.1rem}
+@media(max-width:600px){.vr{grid-template-columns:minmax(0,1fr) 60px}.vr span{grid-column:1/-1}.vt{grid-column:1}}
+.wkref{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px;margin-top:14px}
+.wkref h3{font-size:1rem;margin-bottom:14px}
+.wbars{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:220px;align-items:end}
+.wbars>div{display:grid;grid-template-rows:1fr auto;height:100%;align-items:end;gap:6px;text-align:center}
+.wbars .col{background:var(--ok);border-radius:10px 10px 4px 4px;display:flex;justify-content:center;padding-top:6px;color:#fff;font-weight:800;font-size:.85rem;max-height:calc(100% - 0px)}
+.wbars .col.low{background:var(--az)}
+.wbars small{font-size:.75rem;color:var(--sub);font-weight:700;height:20px}
+.wbars .line{position:absolute;left:0;right:0;border-top:2px dashed var(--red);pointer-events:none}
+.wbars .line em{position:absolute;right:0;top:-24px;background:#fff;color:var(--red);font-style:normal;font-weight:800;font-size:.78rem;padding:2px 6px;border-radius:6px}
+.cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:980px){.cards4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards4{grid-template-columns:1fr}}
+.c4{background:#fff;border:1px solid var(--ln);border-radius:18px;overflow:hidden}
+.c4 .ph{aspect-ratio:16/10;background:var(--nv) center/cover no-repeat;position:relative}
+.c4 .ph span{position:absolute;left:10px;bottom:10px;background:var(--mar);color:#fff;border-radius:10px;padding:5px 10px;font-weight:800;font-size:.85rem}
+.c4 ul{margin:0;padding:14px 16px 16px 32px;color:var(--sub);font-size:.9rem;display:grid;gap:6px}
+.formula h3{font-size:1rem;margin-bottom:10px}
+.miles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:900px){.miles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.miles{grid-template-columns:1fr}}
+.ml{background:#fff;border:1px solid var(--ln);border-top:5px solid var(--md);border-radius:16px;padding:16px;display:grid;gap:6px;align-content:start}
+.ml .d{font-weight:800;font-size:.8rem;color:var(--md);text-transform:uppercase;letter-spacing:.08em}
+.ml b{font-size:1.15rem;color:var(--mar)}.ml small{color:var(--sub);font-size:.86rem}
+.ml.fin{border-top-color:var(--ok);background:#EEF7F1}.ml.fin .d{color:var(--ok)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+@media(max-width:760px){.minis{grid-template-columns:1fr}}
+.minis div{background:var(--mar);color:#fff;border-radius:16px;padding:16px;display:grid;gap:4px}
+.minis small{color:#9CC3E8;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+.minis b{font-size:1.5rem;color:#F5B800}.minis span{color:#DCE6F1;font-size:.86rem}
+.tbl{margin-top:20px;overflow-x:auto;background:#fff;border:1px solid var(--ln);border-radius:16px}
+.tbl table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+.tbl th{background:var(--mar);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+.tbl td{padding:12px;border-top:1px solid var(--ln);height:22px}
+.tbl tr.base td{background:#F2F6FB;font-weight:700}
+.tbl tr.goalr td{background:#EEF7F1;color:var(--ok);font-weight:800}
+
+.subh{font-size:clamp(1.25rem,2.6vw,1.6rem);margin:40px 0 0;padding-top:28px;border-top:1px dashed var(--ln)}
+.subh em{font-style:normal;color:var(--md)}
+.wk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:760px){.wk3{grid-template-columns:1fr}}
+.wk3>div{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:16px;display:grid;gap:10px}
+.wk3 small{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.74rem;color:var(--md)}
+.wk3 .vr{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:.85rem}.wk3 .vr span{grid-column:1/-1;font-size:.78rem;color:var(--sub)}.wk3 .vt{grid-column:auto!important;height:18px}
+.wk3 .vr b{font-size:1rem}
+.fn.todo div{background:#fff;color:var(--sub);border:2px dashed var(--ln)}
 </style>
 </head>
 <body>
@@ -312,7 +378,43 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <div class="sec"><i>2</i><span>O que aconteceu em novembro</span></div>
+  <div class="sec"><i>2</i><span>Como chegar à meta</span></div>
+  <h2>Três caminhos até <em>R$ 9.332,25</em> em 30 dias</h2>
+  <p class="lead">Os três cenários chegam à meta; os tickets foram arredondados para cima ao centavo. A escolha depende de quantos pedidos a cozinha aguenta e de quanto o ticket sobe sem sacrificar a contribuição por pedido.</p>
+  <div class="scen">
+    <div class="sc">
+      <small>Mais volume</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:100%"></i></div><b>197</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:79.7%"></i></div><b class="num">R$ 47,38</b></div>
+      <p>Quase o ticket de novembro (R$ 47,55), mas 40 pedidos a mais. Pede cozinha e expedição prontas para o volume.</p>
+    </div>
+    <div class="sc best">
+      <span class="tag">Recomendado</span>
+      <small>Volume e ticket</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:89.3%"></i></div><b>176</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:89.2%"></i></div><b class="num">R$ 53,03</b></div>
+      <p>19 pedidos a mais e cerca de R$ 5,48 a mais por pedido, com combos, duplas e adicionais.</p>
+    </div>
+    <div class="sc">
+      <small>Mais ticket</small>
+      <div class="sv"><span>Pedidos em 30 dias</span><div class="sb"><i style="width:79.7%"></i></div><b>157</b></div>
+      <div class="sv"><span>Ticket mínimo</span><div class="sb t"><i style="width:100%"></i></div><b class="num">R$ 59,45</b></div>
+      <p>Mesmo número de pedidos de novembro, com quase R$ 12 a mais em cada um. Depende de combos que vendam de verdade.</p>
+    </div>
+  </div>
+  
+  <h3 class="subh">Metas intermediárias <em>do cenário recomendado</em></h3>
+  <div class="steps3">
+    <div><small>Até o dia 30</small><b class="num">R$ 7,8 a 8,2 mil</b><span>em 30 dias · ticket perto de R$ 50</span></div>
+    <div><small>Até o dia 60</small><b class="num">R$ 8,6 a 9 mil</b><span>em 30 dias · testes com margem positiva</span></div>
+    <div class="fin"><small>Até o dia 90</small><b class="num">R$ 9.332,25</b><span>176 pedidos · ticket de R$ 53,03</span></div>
+  </div>
+
+  <p class="src">Pedidos × ticket mínimo ≥ R$ 9.332,25 em todos os cenários. Base: novembro com 157 pedidos e ticket de R$ 47,55 (99Food › Desempenho › Vendas).</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="sec"><i>3</i><span>Tráfego e funil</span></div>
   <h2>As visitas caíram <em>quase pela metade</em></h2>
   <p class="lead">De 1–7/11 para 23–29/11, as visitas caíram 48,6% e as vendas 47,1%. Quem entrou na loja continuou comprando no mesmo ritmo (cerca de 6 em cada 100). O problema foi menos gente chegando até a loja.</p>
   <div class="weeks">
@@ -332,24 +434,26 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   </div>
   <div class="note">📉 A loja apareceu 35,1% menos para os clientes (exposição) e menos gente clicou: de 8,84% para 7,00%. No ritmo da última semana (23–29/11), o mês fecharia em R$ 6.446,57. Por isso o plano tem metas intermediárias.</div>
   <p class="src">Visitas e pagadores são a soma dos contadores diários; uma mesma pessoa pode aparecer em dias diferentes. Fonte: 99Food › Desempenho › Tráfego.</p>
-</div></section>
 
-<section class="band"><div class="wrap">
-  <div class="sec"><i>3</i><span>Como chegar à meta</span></div>
-  <h2>Um pouco mais de pedidos e <em>de valor por pedido</em></h2>
-  <div class="paths">
-    <div class="path best" style="grid-column:1/-1">
-      <span class="tag">Cenário recomendado</span>
-      <h3>19 pedidos a mais e cerca de R$ 5,48 a mais por pedido</h3>
-      <div class="eq"><span>176 pedidos</span>×<span class="num">R$ 53,03</span>=<span class="num">R$ 9.332,25</span></div>
-      <p>Pedidos +12,1% e valor por pedido +11,5% sobre novembro, com combos, duplas e adicionais.</p>
+  <h3 class="subh">Cerca de <em>3.224 visitas</em> para 176 pedidos</h3>
+  <p class="lead">Em 1 a 29/11, 2.821 visitas geraram 154 vendas realizadas (5,46%). Se essa taxa se mantiver, 176 pedidos pedem cerca de 3.224 visitas em 30 dias, uns 14% a mais que no recorte de novembro.</p>
+  <div class="vis">
+    <div class="vr"><span>Novembro (1 a 29/11)</span><div class="vt"><i style="width:87.5%;background:var(--az)"></i></div><b>2.821</b></div>
+    <div class="vr"><span>Referência para 176 pedidos</span><div class="vt"><i style="width:100%;background:var(--ok)"></i></div><b>3.224</b></div>
+  </div>
+  <div class="wkref">
+    <h3>Visitas por semana em novembro × referência de cerca de 752</h3>
+    <div class="wbars">
+      <div><div class="col" style="height:100%"><b>995</b></div><small>1 a 7/11</small></div>
+      <div><div class="col low" style="height:67%"><b>670</b></div><small>8 a 14/11</small></div>
+      <div><div class="col low" style="height:57%"><b>565</b></div><small>15 a 21/11</small></div>
+      <div><div class="col low" style="height:54%"><b>533</b></div><small>22 a 28/11</small></div>
+      <div><div class="col low" style="height:51%"><b>511</b></div><small>23 a 29/11</small></div>
+      <span class="line" style="bottom:calc(75.6% + 26px)"><em>≈ 752 por semana</em></span>
     </div>
   </div>
-  <div class="steps3">
-    <div><small>Até o dia 30</small><b class="num">R$ 7,8 a 8,2 mil</b><span>em 30 dias · ticket perto de R$ 50</span></div>
-    <div><small>Até o dia 60</small><b class="num">R$ 8,6 a 9 mil</b><span>em 30 dias · testes com margem positiva</span></div>
-    <div class="fin"><small>Até o dia 90</small><b class="num">R$ 9.332,25</b><span>176 pedidos · ticket de R$ 53,03</span></div>
-  </div>
+  <div class="note">🔎 Compare a conversão semanal antes de aumentar o investimento em tráfego. Se as visitas subirem e a conversão cair, o problema está na vitrine, no preço ou no checkout, não na falta de gente.</div>
+  <p class="src">Visitas são a soma dos contadores diários; uma mesma pessoa pode aparecer em dias diferentes. A janela 23 a 29/11 se sobrepõe à anterior. Referência semanal: 3.224 ÷ 30 × 7. Fonte: 99Food › Desempenho › Tráfego e exportação Dados da loja.</p>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -379,7 +483,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="sec"><i>5</i><span>Promoções</span></div>
+  <div class="sec"><i>5</i><span>Promoções e margem</span></div>
   <h2><em>155 de 157</em> pedidos tiveram promoção</h2>
   <p class="lead">O custo das ofertas para a loja subiu 48,87%, mais rápido que a receita dos pedidos com oferta (+33,84%). Em média, a loja pagou R$ 10,42 por pedido promocional.</p>
   <div class="promo">
@@ -409,11 +513,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <div><small>Teste de recompra</small><b>Oferta de segunda compra, se a 99Food permitir</b><span>Sem somar com o frete grátis dos 2 primeiros pedidos. Meta inicial: 12% dos clientes com 2 pedidos ou mais.</span></div>
   </div>
   <p class="src">Fonte: 99Food › Desempenho › Ofertas, Clientes e Minhas ofertas, novembro de 2026.</p>
-</div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="sec"><i>6</i><span>Conciliação</span></div>
-  <h2>De R$ 7.199,10 vendidos, <em>R$ 2.084,68</em> caíram na conta</h2>
+  <h3 class="subh">De R$ 7.199,10 vendidos, <em>R$ 2.084,68</em> caíram na conta</h3>
   <p class="lead">Antes de aumentar o orçamento de ofertas, conferir pedido por pedido o que é promoção, taxa e repasse.</p>
   <div class="repasse">
     <div class="rp"><span>Vendas de itens</span><div class="t"><i style="width:100%;background:var(--mar)"></i></div><b class="num">R$ 7.199,10</b></div>
@@ -431,8 +532,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="src">Fonte: exportação Dados da loja, 1 a 29/11/2026. Os campos têm escopos diferentes dos R$ 1.615,07 de custo de ofertas do painel mensal.</p>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <div class="sec"><i>7</i><span>Operação e horário</span></div>
+<section class="band alt"><div class="wrap">
+  <div class="sec"><i>6</i><span>Operação e horário</span></div>
   <h2>Menos atraso, <em>mais avaliações boas</em></h2>
   <div class="ops">
     <div class="op"><small>Pedidos fora do prazo</small><b>19,11%</b><div class="gauge"><i style="width:19%;background:var(--red)"></i></div><span>30 de 157 · meta: abaixo de 10% até o dia 60</span></div>
@@ -455,8 +556,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="src">Fonte: 99Food › Desempenho › Atendimento, Pedido online e Tráfego; Avaliações.</p>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="sec"><i>8</i><span>Plano de 90 dias</span></div>
+<section class="band"><div class="wrap">
+  <div class="sec"><i>7</i><span>Plano de 90 dias</span></div>
   <h2>Quatro etapas, <em>com meta em cada uma</em></h2>
   <div class="road four">
     <div class="ph3"><span class="d">Dias 1 a 14</span><h3>Organizar</h3><ul><li>Conferir estoque e alertas de preço.</li><li>Ordenar a primeira tela.</li><li>Revisar as ofertas ativas.</li><li>Organizar a expedição no pico.</li></ul><p class="kpi3">✓ Atrasos abaixo de 15% e custo por pedido medido</p></div>
@@ -467,6 +568,51 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="src">Toda semana: vendas, pedidos, ticket, repasse, margem, custo das ofertas, visitas e preparo no prazo, sempre em períodos iguais, anotando feriados, loja fechada e mudanças de campanha.</p>
 </div></section>
 
+<section class="band alt"><div class="wrap">
+  <div class="sec"><i>8</i><span>Acompanhamento semanal</span></div>
+  <h2>Quatro frentes, <em>anotadas toda semana</em></h2>
+  <p class="lead">Poucos números, sempre no mesmo recorte e no mesmo dia da semana, para saber se cada teste vale ampliar.</p>
+  <div class="cards4">
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/loja-vitrine.jpg)"><span>1 · Exposição e cardápio</span></div>
+      <ul><li>Exposições, visitas, carrinhos e pedidos concluídos.</li><li>Testar primeiro a vitrine na sexta e comparar com a sexta anterior, no mesmo horário.</li><li>Anotar preço, item indisponível, feriado e oferta ativa.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/copo-felicidade.jpg)"><span>2 · Combo e ticket</span></div>
+      <ul><li>Escolher um combo com custo conhecido.</li><li>Quantidade vendida, participação no total de pedidos, ticket e contribuição.</li><li>Comparar com os mesmos itens vendidos avulsos e ver se o combo tirou pedidos de maior margem.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/bombom-morango.jpg)"><span>3 · Promoção e margem</span></div>
+      <ul><li>Dias equivalentes, uma regra alterada por vez.</li><li>Calcular a contribuição: repasse conciliado − ingredientes − embalagem − outros custos variáveis − mídia extra do teste.</li><li>Comparar contribuição total e por pedido com a referência antes de ampliar.</li></ul>
+    </div>
+    <div class="c4">
+      <div class="ph" style="background-image:url(img/fabiane-decorando.jpg)"><span>4 · Operação</span></div>
+      <ul><li>Atrasos, cancelamentos e indisponibilidades durante o teste.</li><li>Se o volume aumentar o atraso, corrigir preparo e expedição antes de aumentar a exposição.</li></ul>
+    </div>
+  </div>
+  
+  <div class="minis">
+    <div><small>Recompra</small><b>12%</b><span>dos clientes com 2 pedidos ou mais em 30 dias (hoje: 7,9%, 11 de 139)</span></div>
+    <div><small>Atrasos até o dia 60</small><b>&lt; 10%</b><span>hoje: 19,11% (30 de 157), sem aumentar cancelamentos</span></div>
+    <div><small>Sexta-feira</small><b>5,11%</b><span>de exposição para visita (média do arquivo: 7,74%) · testar destaque e foto</span></div>
+  </div>
+  <p class="src">Recompra atual: 128 de 139 clientes fizeram um só pedido em 30 dias.</p>
+
+  <h3 class="subh">Planilha da semana: <em>uma linha por semana</em></h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Semana</th><th>Visitas</th><th>Pedidos</th><th>Ticket</th><th>Vendas de itens</th><th>Operação</th><th>Teste ativo</th><th>Observações</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>23 a 29/11</td><td>511</td><td>29</td><td class="num">R$ 51,87</td><td class="num">R$ 1.504,20</td><td>—</td><td>—</td><td>referência</td></tr>
+      <tr class="goalr"><td>Meta semanal</td><td>≈ 752</td><td>≈ 41</td><td class="num">R$ 53,03</td><td class="num">≈ R$ 2.178</td><td>atrasos &lt; 10%</td><td></td><td>cenário recomendado</td></tr>
+      <tr><td>Semana 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Semana 4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">Ticket de 23 a 29/11 = R$ 1.504,20 ÷ 29 pedidos. Registrar também feriados, loja fechada e mudanças de campanha na coluna Observações.</p>
+</div></section>
+
 <section class="band"><div class="wrap">
   <div class="sec"><i>9</i><span>Antes de executar</span></div>
   <h2>Pontos para <em>conferir</em></h2>
@@ -475,7 +621,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <div><i>⚠️</i><div><b>Dois totais de vendas</b><span>O painel mensal (1 a 30/11) mostra R$ 7.465,80; a exportação (1 a 29/11) mostra R$ 7.199,10. A aba Ofertas mostra ainda R$ 5.624,23 de receita. São recortes diferentes.</span></div></div>
     <div><i>⚠️</i><div><b>Custos da doçaria e extratos</b><span>Fichas de custo, extrato por pedido e o histórico de 2025 ainda não foram usados. As metas devem ser recalibradas com esses dados.</span></div></div>
   </div>
-  <p class="src">Fontes: 99Food Merchant (Desempenho: Vendas, Itens, Ofertas, Atendimento, Pedido online, Tráfego, Clientes e Oportunidades), Minhas ofertas, Avaliações, Cardápio e exportação Dados da loja de 1 a 29/11/2026. Sugestões sem compromisso: a decisão fica com a Doçaria.</p>
+  <p class="src">Fontes: 99Food Merchant (Desempenho: Vendas, Itens, Ofertas, Atendimento, Pedido online, Tráfego, Clientes e Oportunidades), Minhas ofertas, Avaliações, Cardápio e exportação Dados da loja de 1 a 29/11/2026. O arquivo de 1 a 29/11 e a planilha do ZIP são idênticos; ranking de itens, ofertas e indicadores do mês completo vêm do painel registrado no relatório de novembro. Sugestões sem compromisso: a decisão fica com a Doçaria.</p>
 </div></section>
 
 <img class="waves" src="ondas-rodape.jpg" alt="">
@@ -487,7 +633,7 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <h2>DNA The Ocean Blue</h2>
   </div>
   <div>
-    <p class="tx">Este plano reúne os números da Doçaria na 99Food, lidos semana a semana e item por item para mostrar onde as vendas caíram, quanto custa cada promoção e o que fazer para crescer com margem. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
+    <p class="tx">Este plano reúne os números da Doçaria na 99Food, lidos semana a semana e item por item para mostrar onde as vendas caíram, quanto custa cada promoção, o que fazer para crescer com margem e como medir cada teste. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
     <div class="pil">
       <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
       <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam o estudo em campanhas, experiência e divulgação.</span></div>
