@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Comparativo de Campanhas · Set a Nov · Picnic Paraíso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* VOICE: relatório de resultados claro, para o cliente. IDEA: comparativo mês a mês no visual Picnic. PICTURE: fotos da loja + barras por mês. COLOUR/TYPE: branco, tinta, vermelho Picnic, amarelo; Dela Gothic One + Zen Kaku. LAYOUT: uma coluna: resumo, mês a mês, alcance, resultados, remarketing, detalhe por campanha, Google, vagas, leituras, DNA. */
+:root{--red:#E31B23;--red-dk:#B5121A;--ink:#151214;--paper:#fff;--wash:#F6F2F0;--line:#E4DCD8;--mute:#6B6064;--yel:#FFD54A;--cream:#FFF1C4;--pink:#FFE3E4;--s1:#C9BEB9;--s2:#7A6E72;
+--display:"Dela Gothic One","Arial Black",system-ui,sans-serif;--body:"Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.top img{height:38px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}
+.top span{font-size:.85rem;color:#D9CFCB}
+.hero{padding-block:48px 36px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.1rem);margin-top:10px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{margin-top:16px;font-size:1.1rem;color:#3B3337;max-width:58ch}
+.tag{display:inline-block;margin-top:18px;background:var(--yel);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
+.hero-photos{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:420px}
+.hero-photos>*{min-height:0;min-width:0;overflow:hidden;border-radius:16px}
+.hero-photos img{width:100%;height:100%;object-fit:cover;border-radius:16px;display:block}
+.hero-photos .st{height:100%}
+.hero-photos .hbig{grid-row:span 2;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--red)}
+.hero-photos .st{position:relative}
+.hero-photos .st span{position:absolute;left:10px;bottom:10px;background:var(--yel);font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px}
+@media(max-width:860px){.hero-photos{height:340px}}
+section{padding-block:44px;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-top:8px}
+.prose{max-width:66ch;margin-top:14px;color:#3B3337}
+.cap{font-size:.85rem;color:var(--mute);margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.kpis{grid-template-columns:1fr}}
+.kpi{border:2px solid var(--ink);border-radius:16px;padding:16px 18px;display:grid;gap:4px;align-content:start}
+.kpi .v{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:.9rem;color:var(--mute)}
+.kpi .s{font-size:.78rem;color:var(--mute)}
+.kpi.red{background:var(--red);border-color:var(--red);color:#fff}.kpi.red .d,.kpi.red .s{color:var(--pink)}
+.kpi.ink{background:var(--ink);color:#fff}.kpi.ink .v{color:var(--yel)}.kpi.ink .d,.kpi.ink .s{color:#D9CFCB}
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:820px){.months{grid-template-columns:1fr}}
+.mo{border-radius:18px;padding:20px;display:grid;gap:10px;align-content:start;border:2px solid var(--ink)}
+.mo.n{background:var(--red);border-color:var(--red);color:#fff}
+.mo .mh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mo .mh b{font-family:var(--display);font-weight:400;font-size:1.35rem}
+.mo .mh span{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.8}
+.mo p{font-size:.93rem}
+.mo ul{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:.92rem}
+.mo li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(0,0,0,.08);padding-bottom:4px}
+.mo.n li{border-color:rgba(255,255,255,.2)}
+.mo li b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+@media(max-width:820px){.cmp{grid-template-columns:1fr}}
+.panel{border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h3{font-size:1.05rem}
+.panel .ph{font-size:.86rem;color:var(--mute)}
+.bars{display:grid;gap:12px;margin-top:16px}
+.bar{display:grid;grid-template-columns:88px 1fr 96px;gap:12px;align-items:center}
+.bar .lb{font-weight:700;font-size:.92rem}
+.bar .tr{height:30px;background:var(--wash);border-radius:8px;overflow:hidden;display:flex}
+.bar .fl{height:100%;background:var(--s2)}
+.bar .fl.hot{background:var(--red)}
+.bar .fl.g{background:var(--ink)}
+.bar .fl.lt{background:var(--s1)}
+.bar .vl{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;font-size:.95rem}
+.bar .sub{grid-column:2 / 4;font-size:.82rem;color:var(--mute);margin-top:-6px}
+.bar.wide{grid-template-columns:190px 1fr 96px}
+@media(max-width:560px){.bar,.bar.wide{grid-template-columns:1fr 84px}.bar .lb{grid-column:1 / 3}.bar .sub{grid-column:1 / 3}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--mute);margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--red)}
+.legend span.g::before{background:var(--ink)}
+.scroll{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:720px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);background:var(--wash)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td{background:var(--cream);font-weight:700}
+td .pill{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--wash);margin-left:6px}
+td .pill.on{background:#DDF3E4;color:#13663A}
+.big{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:22px;background:var(--cream);border-radius:18px;padding:20px 24px}
+@media(max-width:560px){.big{grid-template-columns:1fr}}
+.big .n{font-family:var(--display);font-size:clamp(2.4rem,6vw,3.6rem);color:var(--red);line-height:1}
+.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+@media(max-width:760px){.learn{grid-template-columns:1fr}}
+.learn div{border-radius:16px;padding:18px 20px;background:#231D20;border:1px solid #3A3135;display:grid;gap:6px}
+.learn b{font-family:var(--display);font-weight:400;font-size:1.08rem;color:var(--yel)}
+.learn span{color:#E9E2DF;font-size:.95rem}
+.band{background:var(--ink);color:#fff}
+.band .wrap{padding-block:52px}
+.band h2{font-size:clamp(1.6rem,3.8vw,2.5rem);color:#fff;max-width:26ch}
+.band .eyebrow{color:var(--yel)}
+.sig{background:var(--ink);color:#fff;border-top:6px solid var(--red)}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px)}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;margin-top:6px}
+.sig .eyebrow{color:var(--yel)}
+.sig .tx{color:#E9E2DF;font-size:1.02rem;line-height:1.65}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #3A3135;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:var(--yel);font-size:.95rem}
+.sig .pil span{color:#E9E2DF;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#B9AEB2}
+.sig .who b{color:#fff}
+footer{background:var(--ink);color:#D9CFCB;font-size:.85rem}
+footer .wrap{padding-block:22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid #2E2629}
+footer .wrap>span:last-child{text-align:right}
+footer a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid var(--red)}
+@media(max-width:640px){footer .wrap{grid-template-columns:1fr;text-align:center}footer .wrap>span:last-child{text-align:center}}
+
+.gchart{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;align-items:end;height:240px;margin-top:18px}
+.gd{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}
+.gb{width:100%;max-width:56px;background:var(--red);border-radius:8px 8px 0 0;position:relative;min-height:4px}
+.gb span{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:.78rem;font-weight:700}
+.gd small{font-size:.74rem;color:var(--mute)}
+.gd em{font-style:normal;font-size:.72rem;font-weight:700;color:var(--ink);white-space:nowrap}
+@media(max-width:560px){.gchart{gap:3px;height:200px}.gd em{font-size:.6rem}.gd small{font-size:.62rem}.gb span{font-size:.65rem}}
+.susp{margin-top:26px;background:var(--ink);color:#fff;border-radius:20px;padding:22px;border-left:8px solid var(--red)}
+.susp .sh{display:flex;gap:14px;align-items:center}
+.susp .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1.4rem}
+.susp h3{font-size:clamp(1.1rem,2.4vw,1.4rem);margin-top:4px}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.sg{grid-template-columns:1fr}}
+.sg>div{background:#231D20;border:1px solid #3A3135;border-radius:14px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.sg b{color:var(--yel);font-size:.95rem}
+.sg p{color:#E9E2DF;font-size:.9rem;line-height:1.5}
+.sg .money{background:var(--yel);border-color:var(--yel)}
+.sg .money b,.sg .money p{color:var(--ink)}
+.sg .money .mv{font-family:var(--display);font-size:1.7rem;line-height:1}
+
+/* ===== interativo ===== */
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.plats span{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;padding:5px 12px;font-weight:700;font-size:.85rem;background:#fff}
+.plats span i{width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block}
+.plats span.g i{background:var(--ink)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs button{font:inherit;font-weight:700;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:10px 20px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.mpanel{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+@media(max-width:820px){.mpanel{grid-template-columns:1fr 1fr}}
+.mpanel div{background:var(--wash);border-radius:14px;padding:16px;display:grid;gap:2px}
+.mpanel b{font-family:var(--display);font-weight:400;font-size:clamp(1.3rem,2.6vw,1.8rem);font-variant-numeric:tabular-nums}
+.mpanel span{font-size:.85rem;color:var(--mute)}
+.mpanel em{font-style:normal;font-size:.78rem;font-weight:700;color:#13663A}
+.mnote{margin-top:12px;font-size:.92rem;color:#3B3337}
+.donut-wrap{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;margin-top:22px}
+@media(max-width:720px){.donut-wrap{grid-template-columns:1fr;justify-items:center}}
+.donut{width:240px;height:240px;position:relative}
+.donut svg{width:100%;height:100%;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:34;transition:stroke-width .2s,opacity .2s;cursor:pointer}
+.donut circle.dim{opacity:.25}
+.donut .ctr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.donut .ctr b{font-family:var(--display);font-weight:400;font-size:1.5rem}
+.donut .ctr span{font-size:.8rem;color:var(--mute);max-width:130px;line-height:1.3}
+.dleg{display:grid;gap:8px;width:100%}
+.dleg button{display:grid;grid-template-columns:14px 1fr auto auto;gap:10px;align-items:center;font:inherit;background:none;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;text-align:left;min-height:44px}
+.dleg button:hover,.dleg button.on{border-color:var(--ink);background:var(--wash)}
+.dleg i{width:14px;height:14px;border-radius:4px}
+.dleg b{font-variant-numeric:tabular-nums}
+.dleg small{color:var(--mute);font-variant-numeric:tabular-nums;min-width:42px;text-align:right}
+.funnel2{display:grid;gap:10px;margin-top:22px}
+.fstep{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;border-radius:14px;padding:12px 18px;color:#fff;margin:0 auto;width:100%}
+.fstep .ico{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
+.fstep .ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fstep b{font-family:var(--display);font-weight:400;font-size:1.4rem;font-variant-numeric:tabular-nums}
+.fstep span{font-weight:700}
+.fstep small{display:block;font-weight:400;font-size:.82rem;opacity:.85}
+.fstep.s1{background:var(--red)}.fstep.s2{background:var(--red-dk);width:88%}.fstep.s3{background:var(--ink);width:74%}.fstep.s4{background:var(--yel);color:var(--ink);width:60%}
+.fstep.s4 .ico{background:rgba(0,0,0,.08)}.fstep.s4 .ico svg{stroke:var(--ink)}
+@media(max-width:600px){.fstep{width:100%!important;grid-template-columns:44px 1fr auto;padding:10px 12px}.fstep .ico{width:36px;height:36px}.fstep b{font-size:1.1rem}}
+.line{margin-top:10px}
+.line svg{width:100%;height:auto;display:block}
+.line text{font-family:var(--body);font-size:12px;fill:var(--mute)}
+.line .lv{fill:var(--ink);font-weight:700;font-size:13px}
+.bar .fl{transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.pre .bar .fl{width:0!important}
+@media(prefers-reduced-motion:reduce){.bar .fl{transition:none}}
+
+.months{grid-template-rows:auto auto auto}
+.mo{grid-row:span 3;grid-template-rows:subgrid;row-gap:10px}
+.mo ul{align-content:start}
+@media(max-width:820px){.months{grid-template-rows:none}.mo{grid-row:auto;grid-template-rows:none}}
+
+/* ===== próximos passos ===== */
+.nextsteps{background:var(--yel);color:var(--ink);border-top:6px solid var(--ink)}
+.nextsteps .wrap{padding-block:52px}
+.nextsteps .eyebrow{color:var(--ink)}
+.nextsteps h2{font-size:clamp(1.6rem,3.8vw,2.5rem);max-width:26ch;margin-top:8px}
+.nextsteps .lead{margin-top:12px;max-width:66ch;font-size:1.05rem}
+.ns-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+@media(max-width:820px){.ns-cols{grid-template-columns:1fr}}
+.ns-col{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:7px 7px 0 var(--ink);padding:22px}
+.ns-col h3{font-size:1.4rem;display:flex;align-items:center;gap:10px}
+.ns-col h3 small{font-family:var(--body);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px}
+.ns-col ol{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px;counter-reset:n}
+.ns-col li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;counter-increment:n}
+.ns-col li::before{content:counter(n);width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:.95rem}
+.ns-col li b{display:block;line-height:1.3}
+.ns-col li span{font-size:.92rem;color:#3B3337;line-height:1.5}
+.ifood{margin-top:26px;background:var(--ink);color:#fff;border-radius:20px;padding:22px}
+.ifood h3{font-size:1.3rem;color:#fff}
+.ifood p{color:#E9E2DF;margin-top:6px;max-width:70ch}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+@media(max-width:820px){.tl{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.tl{grid-template-columns:1fr}}
+.tl div{border:1px solid #3A3135;border-radius:14px;padding:14px;display:grid;gap:4px;align-content:start;background:#231D20}
+.tl div.go{background:var(--red);border-color:var(--red)}
+.tl b{font-family:var(--display);font-weight:400;color:var(--yel);font-size:1.15rem}
+.tl div.go b{color:#fff}
+.tl span{font-size:.9rem;color:#E9E2DF;line-height:1.45}
+.tl div.go span{color:#fff}
+.ns-note{margin-top:18px;font-size:.88rem;max-width:72ch}
+</style></head><body>
+
+<header class="top"><div class="wrap"><img src="img/logo.png" alt="Picnic Konbini"><span>Comparativo de campanhas · Setembro, outubro e novembro de 2026</span></div></header>
+
+<main>
+<div class="wrap hero"><div class="hero-grid">
+<div>
+<p class="eyebrow">Comparativo de 3 meses</p>
+<h1>De <em>11 mil</em> para <em>150 mil</em> pessoas alcançadas em três meses</h1>
+<p class="lead">Setembro preparou o público, outubro montou a equipe da loja e novembro levou a inauguração da Picnic Paraíso para toda a região. Este relatório compara os três meses de campanha no Instagram, Facebook e Google.</p>
+<span class="tag">Investimento total no período: R$ 4.686</span>
+<div class="plats" aria-label="Plataformas"><span><i></i>Instagram</span><span><i></i>Facebook</span><span class="g"><i></i>Google Ads</span></div>
+</div>
+<div class="hero-photos">
+<img class="hbig" src="img/loja-bebidas.jpg" alt="Térreo da Picnic Paraíso com bebidas e snacks asiáticos">
+<div class="st"><img src="img/loja-ilhas.jpg" alt="Ilhas de produtos no térreo da loja"><span>Térreo</span></div>
+<div class="st"><img src="img/kit-dorameira.jpg" alt="Kit Dorameira montado na loja"><span>Kit Dorameira</span></div>
+</div>
+</div></div>
+
+<section><div class="wrap">
+<p class="eyebrow">Resumo do período</p>
+<h2>Os números somados de setembro a novembro</h2>
+<div class="kpis">
+<div class="kpi red"><span class="v">149,7 mil</span><span class="d">pessoas alcançadas na campanha de inauguração</span><span class="s">em setembro, o maior alcance foi 11 mil</span></div>
+<div class="kpi"><span class="v">799 mil</span><span class="d">exibições dos anúncios</span><span class="s">785 mil na Meta + 13,6 mil no Google</span></div>
+<div class="kpi"><span class="v">17,1 mil</span><span class="d">cliques e visitas ao site vindos dos anúncios</span></div>
+<div class="kpi ink"><span class="v">R$ 4.686</span><span class="d">investidos em mídia</span><span class="s">R$ 4.030 Meta + R$ 656 Google</span></div>
+<div class="kpi"><span class="v">10.058</span><span class="d">visitas ao site em novembro</span><span class="s">a R$ 0,11 cada</span></div>
+<div class="kpi"><span class="v">220</span><span class="d">pedidos de rota até a loja pelo site</span></div>
+<div class="kpi"><span class="v">1.127</span><span class="d">candidatos cadastrados nas vagas</span><span class="s">+ 46 conversas no WhatsApp</span></div>
+<div class="kpi"><span class="v">−18%</span><span class="d">no custo para mil exibições</span><span class="s">R$ 6,05 em set. → R$ 4,97 em nov.</span></div>
+</div>
+<p class="cap">Meta: relatórios das campanhas de 01/09 a 30/11. Google: campanhas de novembro, que veicularam de 03/11 a 12/11. O alcance não é somado entre campanhas, porque a mesma pessoa pode ter visto mais de uma.</p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Explore por mês</p>
+<h2>Escolha um mês e veja os números</h2>
+<div class="tabs" role="tablist" aria-label="Mês">
+<button role="tab" aria-selected="false" data-m="set">Setembro</button>
+<button role="tab" aria-selected="false" data-m="out">Outubro</button>
+<button role="tab" aria-selected="true" data-m="nov">Novembro</button>
+</div>
+<div class="mpanel" id="mpanel" role="tabpanel" aria-live="polite"></div>
+<p class="mnote" id="mnote"></p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Para onde foi o investimento</p>
+<h2>R$ 4.686 divididos por objetivo</h2>
+<p class="prose">Passe o mouse ou toque em cada fatia para ver o valor. Somando os três meses, Meta e Google.</p>
+<div class="donut-wrap">
+<div class="donut"><svg viewBox="0 0 240 240" id="dsvg" aria-hidden="true"></svg><div class="ctr"><b id="dval">R$ 4.686</b><span id="dlab">investimento total</span></div></div>
+<div class="dleg" id="dleg"></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Funil de marketing</p>
+<h2>Do anúncio até a porta da loja</h2>
+<p class="prose">Cada etapa do funil tem uma campanha com uma função: primeiro a região conhece a loja, depois visita o site, interage de novo e, por fim, pede a rota.</p>
+<div class="funnel2">
+<div class="fstep s1"><span class="ico"><svg viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span>Viram os anúncios<small>exibições em Instagram, Facebook e Google</small></span><b data-count="798907">798.907</b></div>
+<div class="fstep s2"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/></svg></span><span>Pessoas alcançadas<small>na campanha de inauguração</small></span><b data-count="149676">149.676</b></div>
+<div class="fstep s3"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 3l7 17 2-7 7-2z"/></svg></span><span>Clicaram ou visitaram o site<small>remarketing, site e Google</small></span><b data-count="17112">17.112</b></div>
+<div class="fstep s4"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span>Pediram a rota<small>até a loja, pelo site</small></span><b data-count="220">220</b></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Mês a mês</p>
+<h2>O que cada mês entregou</h2>
+<div class="months">
+<div class="mo"><div class="mh"><b>Setembro</b><span>Aquecimento</span></div>
+<p>Uma campanha de remarketing ativa, falando com quem já conhecia a Picnic.</p>
+<ul><li><span>Investimento</span><b>R$ 161,81</b></li><li><span>Exibições</span><b>26.763</b></li><li><span>Pessoas alcançadas</span><b>10.957</b></li><li><span>Cliques</span><b>864</b></li><li><span>Custo por clique</span><b>R$ 0,19</b></li></ul></div>
+<div class="mo"><div class="mh"><b>Outubro</b><span>Equipe</span></div>
+<p>Remarketing mantido e três campanhas de vagas para formar a equipe da loja Paraíso antes da abertura.</p>
+<ul><li><span>Investimento</span><b>R$ 655,48</b></li><li><span>Exibições</span><b>111.796</b></li><li><span>Maior alcance</span><b>19.655</b></li><li><span>Cliques</span><b>1.844</b></li><li><span>Cadastros nas vagas</span><b>1.063</b></li><li><span>Conversas no WhatsApp</span><b>46</b></li></ul></div>
+<div class="mo n"><div class="mh"><b>Novembro</b><span>Inauguração</span></div>
+<p>Campanhas de inauguração e fase 2 na Meta, mais Google Ads, levando a loja nova para toda a região.</p>
+<ul><li><span>Investimento</span><b>R$ 3.869</b></li><li><span>Exibições</span><b>660.348</b></li><li><span>Maior alcance</span><b>149.676</b></li><li><span>Visitas ao site</span><b>10.058</b></li><li><span>Cliques (remarketing + Google)</span><b>4.346</b></li><li><span>Pedidos de rota</span><b>220</b></li></ul></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Comparativo</p>
+<h2>Investimento, exibições e alcance por mês</h2>
+<div class="cmp">
+<div class="panel"><h3>Investimento</h3><p class="ph">Meta e Google, por mês</p>
+<div class="bars" role="img" aria-label="Investimento: setembro R$ 162, outubro R$ 655, novembro R$ 3.869 (Meta R$ 3.213 e Google R$ 656)">
+<div class="bar"><span class="lb">Set</span><div class="tr"><div class="fl hot" style="width:4.2%"></div></div><span class="vl">R$ 162</span></div>
+<div class="bar"><span class="lb">Out</span><div class="tr"><div class="fl hot" style="width:16.9%"></div></div><span class="vl">R$ 655</span></div>
+<div class="bar"><span class="lb">Nov</span><div class="tr"><div class="fl hot" style="width:83%"></div><div class="fl g" style="width:17%"></div></div><span class="vl">R$ 3.869</span></div>
+</div><div class="legend"><span>Meta</span><span class="g">Google</span></div></div>
+<div class="panel"><h3>Exibições</h3><p class="ph">Quantas vezes os anúncios apareceram</p>
+<div class="bars" role="img" aria-label="Exibições: setembro 26,8 mil, outubro 111,8 mil, novembro 660,3 mil">
+<div class="bar"><span class="lb">Set</span><div class="tr"><div class="fl hot" style="width:4.1%"></div></div><span class="vl">26,8 mil</span></div>
+<div class="bar"><span class="lb">Out</span><div class="tr"><div class="fl hot" style="width:16.9%"></div></div><span class="vl">111,8 mil</span></div>
+<div class="bar"><span class="lb">Nov</span><div class="tr"><div class="fl hot" style="width:97.9%"></div><div class="fl g" style="width:2.1%"></div></div><span class="vl">660,3 mil</span></div>
+</div><div class="legend"><span>Meta</span><span class="g">Google</span></div></div>
+<div class="panel"><h3>Maior alcance do mês</h3><p class="ph">Pessoas diferentes na campanha que mais alcançou</p>
+<div class="bars" role="img" aria-label="Maior alcance: setembro 10.957, outubro 19.655, novembro 149.676">
+<div class="bar"><span class="lb">Set</span><div class="tr"><div class="fl hot" style="width:7.3%"></div></div><span class="vl">10.957</span></div>
+<div class="bar"><span class="lb">Out</span><div class="tr"><div class="fl hot" style="width:13.1%"></div></div><span class="vl">19.655</span></div>
+<div class="bar"><span class="lb">Nov</span><div class="tr"><div class="fl hot" style="width:100%"></div></div><span class="vl">149.676</span></div>
+</div></div>
+<div class="panel"><h3>Custo para mil exibições</h3><p class="ph">Meta · quanto menor, melhor</p>
+<div class="bars" role="img" aria-label="Custo por mil exibições: setembro R$ 6,05, outubro R$ 5,86, novembro R$ 4,97">
+<div class="bar"><span class="lb">Set</span><div class="tr"><div class="fl" style="width:100%"></div></div><span class="vl">R$ 6,05</span></div>
+<div class="bar"><span class="lb">Out</span><div class="tr"><div class="fl" style="width:96.9%"></div></div><span class="vl">R$ 5,86</span></div>
+<div class="bar"><span class="lb">Nov</span><div class="tr"><div class="fl hot" style="width:82.1%"></div></div><span class="vl">R$ 4,97</span></div>
+</div></div>
+</div>
+<p class="cap">Novembro concentra 83% do investimento do período porque foi o mês da inauguração. Mesmo investindo mais, cada mil exibições ficou 18% mais barata.</p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Remarketing</p>
+<h2>A campanha que roda desde setembro ficou mais eficiente a cada mês</h2>
+<p class="prose">O remarketing fala com quem já interagiu com a Picnic. É a única campanha presente nos três meses, por isso é a melhor régua para comparar a evolução.</p>
+<div class="cmp">
+<div class="panel"><h3>Cliques por mês</h3>
+<div class="bars" role="img" aria-label="Cliques: setembro 864, outubro 1.844, novembro 3.261">
+<div class="bar"><span class="lb">Set</span><div class="tr"><div class="fl hot" style="width:26.5%"></div></div><span class="vl">864</span><span class="sub">R$ 161,81 investidos</span></div>
+<div class="bar"><span class="lb">Out</span><div class="tr"><div class="fl hot" style="width:56.5%"></div></div><span class="vl">1.844</span><span class="sub">R$ 293,98 investidos</span></div>
+<div class="bar"><span class="lb">Nov</span><div class="tr"><div class="fl hot" style="width:100%"></div></div><span class="vl">3.261</span><span class="sub">R$ 293,38 investidos</span></div>
+</div></div>
+<div class="panel"><h3>Custo por clique</h3><p class="ph">Remarketing · quanto menor, melhor</p>
+<div class="line"><svg viewBox="0 0 420 180" role="img" aria-label="Custo por clique caiu de R$ 0,19 em setembro para R$ 0,16 em outubro e R$ 0,09 em novembro">
+<line x1="40" y1="150" x2="400" y2="150" stroke="#E4DCD8"/><line x1="40" y1="90" x2="400" y2="90" stroke="#E4DCD8" stroke-dasharray="3 4"/><line x1="40" y1="30" x2="400" y2="30" stroke="#E4DCD8" stroke-dasharray="3 4"/>
+<path d="M70 37 L220 61 L370 125 L370 150 L70 150Z" fill="#E31B23" opacity=".1"/>
+<polyline points="70,37 220,61 370,125" fill="none" stroke="#E31B23" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="37" r="7" fill="#fff" stroke="#151214" stroke-width="3"/><circle cx="220" cy="61" r="7" fill="#fff" stroke="#151214" stroke-width="3"/><circle cx="370" cy="125" r="8" fill="#E31B23" stroke="#151214" stroke-width="3"/>
+<text class="lv" x="70" y="22" text-anchor="middle">R$ 0,19</text><text class="lv" x="220" y="46" text-anchor="middle">R$ 0,16</text><text class="lv" x="370" y="110" text-anchor="middle">R$ 0,09</text>
+<text x="70" y="172" text-anchor="middle">Set</text><text x="220" y="172" text-anchor="middle">Out</text><text x="370" y="172" text-anchor="middle">Nov</text>
+</svg></div>
+<div class="big" style="margin-top:18px;padding:14px 18px"><span class="n" style="font-size:2.2rem">+77%</span><p>de cliques em novembro em relação a outubro, com praticamente o mesmo investimento (R$ 293).</p></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Novembro em detalhe</p>
+<h2>Resultado de cada campanha da inauguração</h2>
+<div class="scroll"><table>
+<thead><tr><th>Campanha</th><th>Objetivo</th><th class="n">Exibições</th><th class="n">Alcance</th><th class="n">Resultado</th><th class="n">Custo por resultado</th><th class="n">Investido</th></tr></thead>
+<tbody>
+<tr><td>Inauguração · alcance</td><td>Fazer a região conhecer</td><td class="n">270.772</td><td class="n">149.676</td><td class="n">149.676 pessoas</td><td class="n">R$ 5,94 / mil</td><td class="n">R$ 888,51</td></tr>
+<tr><td>Fase 2 · alcance <span class="pill on">ativa</span></td><td>Manter a loja lembrada</td><td class="n">146.088</td><td class="n">73.615</td><td class="n">73.615 pessoas</td><td class="n">R$ 3,85 / mil</td><td class="n">R$ 283,60</td></tr>
+<tr><td>Vídeo no feed <span class="pill on">ativa</span></td><td>Alcance com vídeo</td><td class="n">68.177</td><td class="n">53.403</td><td class="n">53.403 pessoas</td><td class="n">R$ 2,28 / mil</td><td class="n">R$ 121,68</td></tr>
+<tr><td>Fase 2 · visitas ao site <span class="pill on">ativa</span></td><td>Levar ao site</td><td class="n">88.598</td><td class="n">52.063</td><td class="n">9.895 visitas</td><td class="n">R$ 0,10</td><td class="n">R$ 1.012,25</td></tr>
+<tr><td>Produtos japoneses</td><td>Levar ao site</td><td class="n">6.735</td><td class="n">1.539</td><td class="n">163 visitas</td><td class="n">R$ 0,61</td><td class="n">R$ 98,79</td></tr>
+<tr><td>Remarketing <span class="pill on">ativa</span></td><td>Falar com quem já conhece</td><td class="n">36.753</td><td class="n">19.470</td><td class="n">3.261 cliques</td><td class="n">R$ 0,09</td><td class="n">R$ 293,38</td></tr>
+<tr><td>Inauguração · visita</td><td>Rota até a loja</td><td class="n">12.289</td><td class="n">5.192</td><td class="n">181 rotas</td><td class="n">R$ 1,10</td><td class="n">R$ 198,36</td></tr>
+<tr><td>Fase 2 · visita <span class="pill on">ativa</span></td><td>Rota até a loja</td><td class="n">13.956</td><td class="n">5.743</td><td class="n">39 rotas</td><td class="n">R$ 7,21</td><td class="n">R$ 281,21</td></tr>
+<tr><td>Vagas · caixas e vendedores</td><td>Cadastros</td><td class="n">3.347</td><td class="n">2.787</td><td class="n">64 cadastros</td><td class="n">R$ 0,55</td><td class="n">R$ 35,14</td></tr>
+<tr class="tot"><td>Total Meta · novembro</td><td></td><td class="n">646.715</td><td class="n">—</td><td class="n"></td><td class="n">R$ 4,97 / mil exib.</td><td class="n">R$ 3.212,92</td></tr>
+</tbody></table></div>
+<p class="cap">"Ativa" indica as campanhas que seguiam rodando no fim de novembro. As campanhas de inauguração foram encerradas entre 09 e 10/11, como planejado.</p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Google Ads · novembro</p>
+<h2>Quem procurou no Google encontrou a Picnic</h2>
+<p class="prose">As campanhas do Google apareceram para quem estava a até 2 km da loja, na pesquisa e no Google Maps, YouTube e sites parceiros (Performance Max). Em setembro e outubro não houve campanha no Google.</p>
+<div class="kpis">
+<div class="kpi"><span class="v">13.633</span><span class="d">exibições</span></div>
+<div class="kpi"><span class="v">1.085</span><span class="d">cliques</span><span class="s">952 Performance Max + 133 Pesquisa</span></div>
+<div class="kpi"><span class="v">−97%</span><span class="d">no custo por clique</span><span class="s">R$ 9,94 no 1º dia → R$ 0,29 em 11/11</span></div>
+<div class="kpi red"><span class="v">R$ 656</span><span class="d">investidos</span><span class="s">R$ 0,60 por clique, em média</span></div>
+</div>
+<div class="panel" style="margin-top:22px"><h3>Cliques por dia e custo por clique</h3><p class="ph">03 a 12/11 · as campanhas pararam em 12/11 com a suspensão da conta</p>
+<div class="gchart" role="img" aria-label="Cliques por dia de 03 a 12/11: 3, 28, 41, 44, 68, 90, 120, 219, 310 e 162. Custo por clique caiu de R$ 9,94 para R$ 0,29."><div class="gd"><div class="gb" style="height:1.0%"><span>3</span></div><small>03/11</small><em>R$ 9,94</em></div><div class="gd"><div class="gb" style="height:9.0%"><span>28</span></div><small>04/11</small><em>R$ 4,11</em></div><div class="gd"><div class="gb" style="height:13.2%"><span>41</span></div><small>05/11</small><em>R$ 1,50</em></div><div class="gd"><div class="gb" style="height:14.2%"><span>44</span></div><small>06/11</small><em>R$ 1,37</em></div><div class="gd"><div class="gb" style="height:21.9%"><span>68</span></div><small>07/11</small><em>R$ 0,87</em></div><div class="gd"><div class="gb" style="height:29.0%"><span>90</span></div><small>08/11</small><em>R$ 0,65</em></div><div class="gd"><div class="gb" style="height:38.7%"><span>120</span></div><small>09/11</small><em>R$ 0,47</em></div><div class="gd"><div class="gb" style="height:70.6%"><span>219</span></div><small>10/11</small><em>R$ 0,31</em></div><div class="gd"><div class="gb" style="height:100.0%"><span>310</span></div><small>11/11</small><em>R$ 0,29</em></div><div class="gd"><div class="gb" style="height:52.3%"><span>162</span></div><small>12/11</small><em>R$ 0,36</em></div></div></div>
+<div class="susp" role="note">
+<div class="sh"><span class="ic" aria-hidden="true">!</span><div><p class="eyebrow" style="color:#fff">Atenção · conta do Google Ads suspensa</p><h3>As campanhas do Google estão paradas desde 12/11</h3></div></div>
+<div class="sg">
+<div><b>O que aconteceu</b><p>O Google suspendeu a conta Paraíso (502-826-0652) alegando reutilização da identidade de validação: o documento usado para validar a conta estaria ligado a outra conta de anúncios já suspensa.</p></div>
+<div><b>O que já fizemos</b><p>Abrimos chamado no suporte, enviamos os cartões CNPJ e o documento da representante legal, e procuramos a outra conta em todas as contas de anúncios e e-mails da empresa a que temos acesso, incluindo os dois e-mails da Picnic usados em anúncios. Não encontramos a conta suspensa, e o Google exige que a contestação seja feita por ela.</p></div>
+<div><b>Próximo passo proposto</b><p>Como não localizamos a conta, a alternativa é abrir uma nova conta de anúncios em nome de outro responsável da Picnic, para retomar as campanhas. Esse passo será alinhado com a Picnic antes de qualquer ação.</p></div>
+<div class="money"><b>Saldo a recuperar</b><p class="mv">R$ 549,49</p><p>A conta suspensa tem esse saldo. Esgotadas as tentativas de revisão, podemos pedir o reembolso, que só é liberado com o cancelamento da conta, e reinvestir o valor nas campanhas.</p></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Vagas da loja · outubro e novembro</p>
+<h2>A equipe da Paraíso montada com anúncios</h2>
+<div class="cmp">
+<div class="panel"><h3>Cadastros por campanha</h3>
+<div class="bars">
+<div class="bar wide"><span class="lb">Gerente · formulário</span><div class="tr"><div class="fl hot" style="width:100%"></div></div><span class="vl">551</span><span class="sub">R$ 0,21 por cadastro · outubro</span></div>
+<div class="bar wide"><span class="lb">Caixas e vendedores</span><div class="tr"><div class="fl hot" style="width:92.9%"></div></div><span class="vl">512</span><span class="sub">R$ 0,34 por cadastro · outubro</span></div>
+<div class="bar wide"><span class="lb">Caixas e vendedores (reforço)</span><div class="tr"><div class="fl" style="width:11.6%"></div></div><span class="vl">64</span><span class="sub">R$ 0,55 por cadastro · novembro</span></div>
+<div class="bar wide"><span class="lb">WhatsApp</span><div class="tr"><div class="fl" style="width:8.3%"></div></div><span class="vl">46</span><span class="sub">conversas · R$ 1,56 cada · outubro</span></div>
+</div></div>
+<div class="panel"><div class="big" style="margin-top:0"><span class="n">1.173</span><p>candidatos em contato com a loja, entre 1.127 cadastros e 46 conversas, com <b>R$ 396,64</b> investidos: <b>R$ 0,34 por candidato</b>.</p></div>
+<p class="cap">Agora o site também tem a página "Faça parte da nossa equipe", e as candidaturas caem direto na planilha da Picnic.</p></div>
+</div>
+</div></section>
+</main>
+
+<div class="band"><div class="wrap">
+<p class="eyebrow">Pontos principais</p>
+<h2>O que os três meses mostram</h2>
+<div class="learn">
+<div><b>A inauguração mudou a escala</b><span>De 11 mil pessoas no maior alcance de setembro para quase 150 mil em novembro. A região inteira ficou sabendo da loja nova.</span></div>
+<div><b>Mais resultado por real investido</b><span>O custo para mil exibições caiu de R$ 6,05 para R$ 4,97, e o clique do remarketing de R$ 0,19 para R$ 0,09.</span></div>
+<div><b>Site como porta de entrada</b><span>10.058 visitas ao site em novembro, a R$ 0,11 cada. A campanha de pratos prontos foi a que melhor converteu.</span></div>
+<div><b>Ajuste necessário no fundo do funil</b><span>A rota até a loja custava R$ 1,10 na inauguração e subiu para R$ 7,21 na fase 2. Por isso a recomendação é concentrar a verba no remarketing e no site, que trazem mais resultado.</span></div>
+<div><b>Vídeo é o alcance mais barato</b><span>O vídeo no feed alcançou 53 mil pessoas a R$ 2,28 por mil, o menor custo de alcance do período.</span></div>
+<div><b>Equipe formada com baixo custo</b><span>Mais de 1.100 candidatos para as vagas da loja Paraíso a R$ 0,34 por candidato.</span></div>
+</div>
+</div></div>
+
+<section class="nextsteps" aria-labelledby="ns-t"><div class="wrap">
+<p class="eyebrow">Próximos passos · sugestão The Ocean Blue</p>
+<h2 id="ns-t">O plano para dezembro e janeiro</h2>
+<p class="lead">Com base nos resultados de setembro a novembro, antecipamos a estratégia dos próximos dois meses: aproveitar o Natal, colocar a verba onde ela rende mais e preparar a entrada da loja no iFood.</p>
+<div class="ns-cols">
+<div class="ns-col"><h3>Dezembro <small>Natal</small></h3><ol>
+<li><div><b>Campanha "Natal com cara de Ásia"</b><span>Presentes para amigo secreto e família: doces, bebidas, K-beauty e o Kit Dorameira. O destaque já está no site.</span></div></li>
+<li><div><b>Verba onde rende mais</b><span>Priorizar vídeo (R$ 2,28 por mil pessoas), remarketing (R$ 0,09 por clique) e visitas ao site com pratos prontos. Sugerimos pausar a campanha de rota (R$ 7,21) até refazê-la.</span></div></li>
+<li><div><b>Horários de fim de ano</b><span>Atualizar Google, site e Instagram com os horários de 24, 25 e 31/12 e 01/01, assim que a Picnic confirmar.</span></div></li>
+<li><div><b>Google Ads</b><span>Acompanhar a revisão da suspensão. Sem solução, pedir o reembolso dos R$ 549,49 e definir com a Picnic o caminho para voltar ao Google.</span></div></li>
+<li><div><b>Curva ABC dos produtos</b><span>A Picnic envia até 15/12 o relatório dos produtos mais vendidos. Ele orienta os anúncios de janeiro e o cadastro no iFood.</span></div></li>
+</ol></div>
+<div class="ns-col"><h3>Janeiro <small>Verão e iFood</small></h3><ol>
+<li><div><b>Entrada no iFood</b><span>Cadastro começando pelos produtos da curva A, com fotos e descrições. Data sugerida de estreia: segunda, 18/01/2027.</span></div></li>
+<li><div><b>Campanha de lançamento do iFood</b><span>Anúncios na região avisando que a Picnic Paraíso agora entrega, com remarketing para quem já visitou o site e a loja.</span></div></li>
+<li><div><b>Verão</b><span>Destaque para bebidas geladas, kombucha, onigiri e pratos prontos. Lamen e onigiri estão entre as buscas que mais trouxeram gente pelo Google.</span></div></li>
+<li><div><b>Relatório de dezembro</b><span>Na primeira semana de janeiro, com os resultados do Natal e os ajustes de verba.</span></div></li>
+<li><div><b>Ano Novo Lunar em fevereiro</b><span>Preparar em janeiro a campanha do Ano Novo Lunar (06/02/2027), data forte para a cultura japonesa, chinesa e coreana.</span></div></li>
+</ol></div>
+</div>
+<div class="ifood"><h3>Cronograma sugerido para o iFood</h3><p>Começar pela curva A, os itens que mais vendem, coloca a loja no aplicativo com o que o cliente mais procura, e o restante entra depois.</p>
+<div class="tl">
+<div><b>Até 15/12</b><span>Picnic envia a curva ABC dos produtos mais vendidos.</span></div>
+<div><b>16/12 a 08/01</b><span>Seleção dos produtos, fotos, descrições, preços e categorias do cardápio.</span></div>
+<div><b>11 a 15/01</b><span>Cadastro no iFood, revisão da Picnic e testes de pedido.</span></div>
+<div class="go"><b>18/01/2027</b><span>Estreia no iFood, com campanha de lançamento na região.</span></div>
+</div></div>
+<p class="ns-note">Datas sugeridas, a confirmar com a Picnic. O prazo de ativação da loja no iFood depende da aprovação da própria plataforma.</p>
+</div></section>
+<aside class="sig"><div class="wrap">
+<div><p class="eyebrow">Estratégia e criação</p><h2>DNA The Ocean Blue</h2></div>
+<div>
+<p class="tx">Este relatório mostra a evolução da estratégia que desenhamos para a Picnic Paraíso: campanhas pensadas a partir do território e do público da loja, acompanhadas de perto em cada etapa. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
+<div class="pil">
+<div><b>Inteligência de mercado</b><span>Estratégia de mídia, funil e leitura de dados, com a metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
+<div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que dão cara, voz e movimento aos anúncios.</span></div>
+</div>
+<p class="who"><b>Luiz Fernando</b> · estratégia e inteligência de mercado &nbsp;|&nbsp; <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p>
+</div>
+</div></aside>
+<footer><div class="wrap"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+<script>
+{
+const M={
+set:{k:[['R$ 161,81','investidos'],['26.763','exibições'],['10.957','pessoas alcançadas'],['864','cliques no remarketing']],n:'Setembro: aquecimento. Só a campanha de remarketing estava ativa, falando com quem já conhecia a Picnic.'},
+out:{k:[['R$ 655,48','investidos','+305% vs. set.'],['111.796','exibições','+318% vs. set.'],['1.063','cadastros nas vagas'],['1.844','cliques no remarketing','+113% vs. set.']],n:'Outubro: equipe. Além do remarketing, três campanhas de vagas formaram o time da loja Paraíso.'},
+nov:{k:[['R$ 3.869','investidos (Meta + Google)','+490% vs. out.'],['660.348','exibições','+491% vs. out.'],['10.058','visitas ao site'],['220','pedidos de rota']],n:'Novembro: inauguração. Campanhas de alcance, site, remarketing e rota na Meta, mais Google Ads de 03 a 12/11.'}};
+const P=document.getElementById('mpanel'),N=document.getElementById('mnote'),tabs=[...document.querySelectorAll('.tabs button')];
+function show(m){tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.m===m));P.innerHTML='';M[m].k.forEach(([v,l,e])=>{const d=document.createElement('div');const b=document.createElement('b');b.textContent=v;const s=document.createElement('span');s.textContent=l;d.append(b,s);if(e){const x=document.createElement('em');x.textContent=e;d.append(x)}P.append(d)});N.textContent=M[m].n}
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.m)));
+tabs.forEach((t,i)=>t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const j=(i+(e.key==='ArrowRight'?1:2))%3;tabs[j].focus();show(tabs[j].dataset.m)}}));
+show('nov');
+const D=[['Alcance (topo e vídeo)',1293.79,'#E31B23'],['Visitas ao site',1111.04,'#151214'],['Remarketing',749.17,'#B5121A'],['Google Ads',656.14,'#7A6E72'],['Rota até a loja',479.57,'#FFD54A'],['Vagas da loja',396.64,'#C9BEB9']];
+const tot=D.reduce((a,b)=>a+b[1],0),svg=document.getElementById('dsvg'),leg=document.getElementById('dleg'),dv=document.getElementById('dval'),dl=document.getElementById('dlab');
+const r=86,C=2*Math.PI*r;let off=0;const fmt=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const cs=[],bs=[];
+D.forEach(([l,v,c],i)=>{const len=v/tot*C;const el=document.createElementNS('http://www.w3.org/2000/svg','circle');el.setAttribute('cx',120);el.setAttribute('cy',120);el.setAttribute('r',r);el.setAttribute('stroke',c);el.setAttribute('stroke-dasharray',(len-2)+' '+(C-len+2));el.setAttribute('stroke-dashoffset',-off);off+=len;svg.append(el);cs.push(el);
+const b=document.createElement('button');b.type='button';const ii=document.createElement('i');ii.style.background=c;const sp=document.createElement('span');sp.textContent=l;const bb=document.createElement('b');bb.textContent=fmt(v);const sm=document.createElement('small');sm.textContent=(v/tot*100).toFixed(0)+'%';b.append(ii,sp,bb,sm);leg.append(b);bs.push(b);
+const on=()=>{cs.forEach((x,j)=>x.classList.toggle('dim',j!==i));bs.forEach((x,j)=>x.classList.toggle('on',j===i));dv.textContent=fmt(v);dl.textContent=l+' · '+(v/tot*100).toFixed(0)+'%'};
+const offf=()=>{cs.forEach(x=>x.classList.remove('dim'));bs.forEach(x=>x.classList.remove('on'));dv.textContent='R$ 4.686';dl.textContent='investimento total'};
+[el,b].forEach(x=>{x.addEventListener('mouseenter',on);x.addEventListener('mouseleave',offf);x.addEventListener('focus',on);x.addEventListener('blur',offf)});el.addEventListener('click',on);b.addEventListener('click',on)});
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if('IntersectionObserver' in window&&!red){
+ const bars=document.querySelectorAll('.bars');bars.forEach(b=>b.classList.add('pre'));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{threshold:.3});bars.forEach(b=>io.observe(b));
+ const nums=document.querySelectorAll('[data-count]');
+ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io2.unobserve(e.target);const el=e.target,end=+el.dataset.count,t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1200),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('pt-BR');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.5});nums.forEach(n=>io2.observe(n));
+}
+}
+</script>
+</body></html>
