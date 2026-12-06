@@ -193,15 +193,15 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 <section class="hero"><div class="wrap">
   <div>
     <img class="logo" src="img/logo.webp" alt="Doçaria Toque de Arte">
-    <span class="tag">iFood · 99Food · Keeta · 1 a 29/11</span>
+    <span class="tag">iFood · 99Food · Keeta · 1 a 30/11</span>
     <h1>De cada R$ 100 vendidos, <b>R$ 48</b> ficaram com a loja</h1>
   </div>
   <div class="donutbox">
     <svg viewBox="0 0 120 120" id="dmain" role="img" aria-label="48% recebido"></svg>
     <div class="kv">
-      <div><small>Faturado</small><b class="num">R$ 19.030,90</b></div>
-      <div class="g"><small>Recebido</small><b class="num">R$ 9.132,63</b></div>
-      <div class="r"><small>Descontos, taxas e comissões</small><b class="num">R$ 9.898,27</b></div>
+      <div><small>Faturado</small><b class="num">R$ 19.597,10</b></div>
+      <div class="g"><small>Recebido</small><b class="num">R$ 9.324,27</b></div>
+      <div class="r"><small>Descontos, taxas e comissões</small><b class="num">R$ 10.272,83</b></div>
     </div>
   </div>
 </div></section>
@@ -289,10 +289,10 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <p class="eyebrow">Dinheiro a receber</p>
   <h2>Novembro ainda vai <em>cair na conta em dezembro</em></h2>
   <div class="recv">
-    <div class="big"><small>Total agendado</small><b class="num">R$ 5.201,71</b><p>iFood e Keeta, conforme os portais em 30/11.</p></div>
+    <div class="big"><small>Total agendado</small><b class="num">R$ 5.208,79</b><p>iFood e Keeta, conforme os portais em 06/12. O repasse da Keeta do dia 30/11 ainda não aparece.</p></div>
     <div>
       <div class="tl" id="tl"></div>
-      <div class="warn">⚠️ <b>iFood Pago:</b> concluir o cadastro antes de 02/12 para receber os repasses.</div>
+      <div class="warn">✅ <b>iFood:</b> o repasse de 02/12 já foi pago. Seguem agendados R$ 2.930,95 até 30/12.</div>
     </div>
   </div>
 </div></section>
@@ -302,12 +302,12 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <h2>Proteger a margem <em>sem perder o Natal</em></h2>
   <p class="lead">Sugestões sem compromisso. A decisão fica com a Doçaria.</p>
   <div class="acts">
-    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="w">Esta semana</span><h3>Cadastro do iFood Pago</h3><p>Garante os R$ 4.406,60 do iFood.</p></div>
+    <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="w">Esta semana</span><h3>Acompanhar o iFood Pago</h3><p>Confirmar os R$ 2.930,95 ainda agendados no iFood.</p></div>
     <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 12h14"/><circle cx="12" cy="12" r="9"/></svg></span><span class="w">Esta semana</span><h3>Keeta aberta todos os dias</h3><p>Foram 9 dias sem vendas em novembro.</p></div>
     <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2 8 11.7 4 7.8 9.6 7z"/></svg></span><span class="w">Dezembro</span><h3>Natal no iFood e na Keeta</h3><p>Onde a loja fica com cerca de 60% da venda.</p></div>
     <div class="act"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M21 4l-5 4"/></svg></span><span class="w">Dezembro</span><h3>Voltar o Meta ao contratado</h3><p>Pelo menos R$ 420; ideal R$ 700 a R$ 800 no Natal.</p></div>
   </div>
-  <p class="src">Dados: Portal do Parceiro iFood, Portal 99Food e Keeta Loja, período 1 a 29/11/2026, consultados em 30/11/2026. Histórico conforme relatórios mensais da The Ocean Blue. Versão completa do relatório disponível com a The Ocean Blue.</p>
+  <p class="src">Dados: Portal do Parceiro iFood, Portal 99Food e Keeta Loja, período 1 a 30/11/2026, consultados em 06/12/2026. Histórico conforme relatórios mensais da The Ocean Blue. Versão completa do relatório disponível com a The Ocean Blue.</p>
 </div></section>
 
 <img class="waves" src="ondas-rodape.jpg" alt="">
@@ -341,7 +341,7 @@ function donut(p,col,big){
 }
 $('dmain').innerHTML=donut(48,'#2E8B57',true);
 
-const FR=[['iFood',7525.60,4472.61,174,-15],['99Food',7199.10,2084.68,154,-41],['Keeta',4306.20,2575.34,68,-54]];
+const FR=[['iFood',7759.40,4479.69,178,-12],['99Food',7465.80,2232.13,157,-39],['Keeta',4371.90,2612.45,70,-53]];
 $('apps').innerHTML=FR.map(([n,f,r,p,v])=>{const pc=r/f*100;return `<div class="app${pc<40?' bad':''}">
   <svg viewBox="0 0 120 120">${donut(pc,pc<40?'#C8553D':'#2E8B57')}</svg>
   <div><h3>${n}</h3>
@@ -350,7 +350,7 @@ $('apps').innerHTML=FR.map(([n,f,r,p,v])=>{const pc=r/f*100;return `<div class="
   <div class="row"><span>Pedidos</span><b>${p}</b></div>
   <span class="var">${v}% vs. outubro</span></div></div>`}).join('');
 
-const H=[['Jun',30762.90,18654.47],['Jul',32833.22,18277.24],['Ago',32414.06,20517.22],['Set',34551.08,22169.75],['Out',30381.32,15187.42],['Nov',19030.90,9132.63]];
+const H=[['Jun',30762.90,18654.47],['Jul',32833.22,18277.24],['Ago',32414.06,20517.22],['Set',34551.08,22169.75],['Out',30381.32,15187.42],['Nov',19597.10,9324.27]];
 const mx=Math.max(...H.map(h=>h[1]));
 $('hist').innerHTML=H.map(([m,f,r],i)=>{const pc=r/f*100;return `<div class="m${i==5?' last':''}${pc<52?' low':''}"><span class="pc">${pc.toFixed(0)}%</span><div class="bars"><div class="bf" style="height:${f/mx*100}%" title="Faturado ${brl(f)}"></div><div class="br" style="height:${r/mx*100}%" title="Recebido ${brl(r)}"></div></div></div>`}).join('');
 $('hlab').innerHTML=H.map(h=>`<span>${h[0]}</span>`).join('');
@@ -363,7 +363,7 @@ $('ivl').innerHTML=MESES.map(x=>`<span>${x}</span>`).join('');
 const CP=[['Remarketing · vitrine e pastel de nata',136.87,'831 visitas'],['Bolos caseiros · Instagram 3 km (20/11 a 12/12)',72.42,'199 visitas ao perfil'],['Bolo Matilda (anúncio 1)',120.54,'627 cliques'],['Bolo Matilda (anúncio 2)',62.21,'441 cliques']];
 $('cps').innerHTML=CP.map(([n,v,r])=>`<div class="cp"><span>${n}</span><em><b class="num">${brl(v)}</b> · ${r}</em><div class="t"><i style="width:${v/136.87*100}%"></i></div></div>`).join('');
 
-const D=[['02/12','iFood',1482.73],['02/12','Keeta',795.11],['09/12','iFood',1621.54],['16 e 23/12','iFood',1302.33]];
+const D=[['02/12','iFood · pago',1482.73],['02/12','Keeta',795.11],['09/12','iFood',1621.54],['16/12','iFood',639.93],['23/12','iFood',512.40],['30/12','iFood',157.08]];
 $('tl').innerHTML=D.map(([d,p,v])=>`<div><span class="d">${d}</span><span class="p">${p}</span><b class="num">${brl(v)}</b></div>`).join('');
 </script>
 </body>
