@@ -188,6 +188,25 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 .splash small{font-size:.72rem;font-weight:700;text-decoration:underline;opacity:.8}
 .splash::after{content:'';position:absolute;left:52%;bottom:-16px;border:14px solid transparent;border-top-color:#111;border-bottom:0}
 @media(max-width:760px){.hwrap{padding-top:0}.splash{position:relative;width:auto;right:auto;top:auto;transform:rotate(-1.5deg);margin:18px 4px 8px}.splash::after{display:none}}
+.ctpill{display:inline-block;margin:-22px 0 30px;background:var(--mar);color:#fff;border-radius:999px;padding:6px 14px;font-size:.88rem}
+.ctpill b{color:#FFD43B}
+.vslead{margin:-24px 0 18px;color:var(--sub);font-size:.95rem;max-width:720px}
+.vsg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1.6vw,18px)}
+.vc{display:flex;flex-direction:column;align-items:center}
+.vc .up,.vc .dw{width:100%;display:flex;justify-content:center}
+.vc .up{height:170px;align-items:flex-end;border-bottom:2px solid var(--ln)}
+.vc .dw{height:90px;align-items:flex-start;border-top:2px solid var(--ln)}
+.vc .b{width:min(62%,64px);position:relative}
+.vc .up .b{background:var(--md);border-radius:6px 6px 0 0}
+.vc .dw .b{background:#E2A400;border-radius:0 0 6px 6px}
+.vc.now .up .b{background:var(--red)}
+.vc .b b{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:clamp(.6rem,1.3vw,.78rem);font-weight:800;color:var(--mar)}
+.vc .up .b b{top:-20px}.vc .dw .b b{bottom:-20px;color:#8A6400}
+.vc.now .up .b b{color:var(--red)}
+.vc .m{font-size:.8rem;font-weight:700;color:var(--sub);padding:6px 0}
+.vs .leg{margin-top:28px}
+@media(max-width:600px){.vc .b b{font-size:.56rem;letter-spacing:-.02em}.vc .b{width:78%}}
+.ivb .ct:not(.av) span{left:0;right:auto;top:4px;background:transparent;color:var(--mar)}
 </style>
 </head>
 <body>
@@ -278,9 +297,16 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   </div>
   <div class="ivwrap">
     <h3>Investimento mês a mês x média e contrato</h3>
+    <p class="ctpill">Valor mensal contratado para anúncios: <b>R$ 420,00</b></p>
     <div class="ivb" id="ivb"></div>
     <div class="ivl" id="ivl"></div>
     <div class="leg"><span><i style="background:var(--az)"></i>Investido (Meta + Google)</span><span><i style="background:var(--red)"></i>Novembro</span><span><i style="border-top:2px dashed var(--mar);height:0;border-radius:0"></i>Contrato R$ 420</span><span><i style="border-top:3px solid #E2A400;height:0;border-radius:0"></i>Média jan–nov R$ 770,60</span></div>
+  </div>
+  <div class="ivwrap vs">
+    <h3>Vendas nos apps x investimento em anúncios</h3>
+    <p class="vslead">Vendas e anúncios caíram juntos: de setembro para novembro, o investimento passou de R$ 702 para R$ 392 e as vendas nos apps, de R$ 34,6 mil para R$ 19,6 mil.</p>
+    <div class="vsg" id="vsg"></div>
+    <div class="leg"><span><i style="background:var(--md)"></i>Vendas nos 3 apps (faturado)</span><span><i style="background:#E2A400"></i>Investido em anúncios (Meta + Google)</span></div>
   </div>
   <div class="cps">
     <h3>Onde a verba de novembro foi usada</h3>
@@ -371,9 +397,12 @@ $('hlab').innerHTML=H.map(h=>`<span>${h[0]}</span>`).join('');
 
 const IV=[['J',465],['F',691],['M',1700],['A',1030.51],['M',945.13],['J',723.28],['J',846.80],['A',581.72],['S',702.14],['O',398.94],['N',392.04]];
 const im=1700;const avg=IV.reduce((s,x)=>s+x[1],0)/IV.length;
-$('ivb').innerHTML=IV.map((x,i)=>`<div class="${i==10?'now':''}${i==2?' mx':''}" style="height:${x[1]/im*100}%"><b>${Math.round(x[1])}</b></div>`).join('')+`<div class="ct" style="bottom:${420/im*100}%"></div><div class="ct av" style="bottom:${avg/im*100}%"><span>média R$ ${avg.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}</span></div>`;
+$('ivb').innerHTML=IV.map((x,i)=>`<div class="${i==10?'now':''}${i==2?' mx':''}" style="height:${x[1]/im*100}%"><b>${Math.round(x[1])}</b></div>`).join('')+`<div class="ct" style="bottom:${420/im*100}%"><span>contrato R$ 420/mês</span></div><div class="ct av" style="bottom:${avg/im*100}%"><span>média R$ ${avg.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}</span></div>`;
 const MESES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov'];
 $('ivl').innerHTML=MESES.map(x=>`<span>${x}</span>`).join('');
+const VS=[['jun',30762.90,723.28],['jul',32833.22,846.80],['ago',32414.06,581.72],['set',34551.08,702.14],['out',30381.32,398.94],['nov',19597.10,392.04]];
+const vf=Math.max(...VS.map(x=>x[1])),vi=Math.max(...VS.map(x=>x[2]));
+$('vsg').innerHTML=VS.map(([m,f,i],k)=>`<div class="vc${k==5?' now':''}"><div class="up"><div class="b" style="height:${f/vf*100}%"><b>R$ ${(f/1000).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})} mil</b></div></div><span class="m">${m}</span><div class="dw"><div class="b" style="height:${i/vi*100}%"><b>R$ ${Math.round(i)}</b></div></div></div>`).join('');
 const CP=[['Remarketing · vitrine e pastel de nata',136.87,'831 visitas'],['Bolos caseiros · Instagram 3 km (20/11 a 12/12)',72.42,'199 visitas ao perfil'],['Bolo Matilda (anúncio 1)',120.54,'627 cliques'],['Bolo Matilda (anúncio 2)',62.21,'441 cliques']];
 $('cps').innerHTML=CP.map(([n,v,r])=>`<div class="cp"><span>${n}</span><em><b class="num">${brl(v)}</b> · ${r}</em><div class="t"><i style="width:${v/136.87*100}%"></i></div></div>`).join('');
 
