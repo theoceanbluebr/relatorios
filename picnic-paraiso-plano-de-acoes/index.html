@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picnic Paraíso · Plano de ações</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Poppins:wght@400;500;600;700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E31B23;--dk:#B5121A;--ink:#141414;--yel:#FFD54A;--off:#FFF6EE;--line:#EADFD5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--off);line-height:1.55;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+h1,h2,h3{line-height:1.15;margin:0}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+/* topo */
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.top img{height:34px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}
+.top span{font-size:.82rem;opacity:.85}
+/* hero */
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.07) 0 8deg,transparent 8deg 16deg);pointer-events:none}
+.hero .wrap{position:relative;padding-block:clamp(36px,7vw,72px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.hero .eyebrow{color:var(--yel)}
+.hero h1{font-family:'Dela Gothic One',Poppins,sans-serif;font-weight:400;font-size:clamp(1.9rem,4.6vw,3.1rem);margin:10px 0 14px}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p{margin:0;font-size:clamp(1rem,1.6vw,1.12rem);max-width:56ch}
+.status{display:inline-flex;align-items:center;gap:8px;background:var(--yel);color:var(--ink);font-weight:800;border-radius:999px;padding:6px 14px;font-size:.85rem;margin-top:18px}
+.status i{width:10px;height:10px;border-radius:50%;background:#1FA855;box-shadow:0 0 0 3px rgba(31,168,85,.25)}
+.hero-arts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:320px;justify-self:center}
+.hero-arts img{border-radius:14px;border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.hero-arts a{overflow:visible!important}.hero-arts a:nth-child(1){transform:rotate(-3deg)}.hero-arts a:nth-child(2){transform:rotate(3deg)}
+/* seções */
+section{padding-block:clamp(32px,6vw,56px)}
+.sec-head{margin-bottom:22px}
+.sec-head .eyebrow{color:var(--red)}
+.sec-head h2{font-family:'Dela Gothic One',Poppins,sans-serif;font-weight:400;font-size:clamp(1.4rem,3vw,2rem);margin-top:6px}
+.sec-head p{margin:8px 0 0;max-width:70ch;color:#4a4440}
+/* cards de números */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:4px 4px 0 var(--ink)}
+.kpi b{display:block;font-family:'Dela Gothic One',Poppins,sans-serif;font-weight:400;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--red);line-height:1.1}
+.kpi span{font-size:.9rem;color:#4a4440}
+/* ofertas */
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:820px){.offers{grid-template-columns:1fr}}
+.offer{background:#fff;border-radius:18px;padding:18px;border:2px solid var(--line)}
+.offer h3{font-size:1.05rem}
+.offer .price{margin-top:8px;font-family:'Dela Gothic One',Poppins,sans-serif;font-size:1.7rem;color:var(--red)}
+.offer .price s{font-family:Poppins,sans-serif;font-size:.95rem;color:#8a817a;margin-right:6px}
+.offer p{margin:6px 0 0;font-size:.9rem;color:#4a4440}
+.offer.ten{background:var(--ink);color:#fff;border-color:var(--ink)}
+.offer.ten .price{color:var(--yel)}
+.offer.ten p{color:#ddd}
+/* códigos */
+.codes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:700px){.codes{grid-template-columns:1fr}}
+.code{background:var(--yel);border:3px dashed var(--ink);border-radius:16px;padding:16px 18px}
+.code small{display:block;font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.code strong{display:block;font-family:'Dela Gothic One',Poppins,sans-serif;font-weight:400;font-size:clamp(1.3rem,3vw,1.8rem);margin:4px 0}
+.code span{font-size:.88rem}
+/* tabela */
+.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:.93rem}
+.tbl th,.tbl td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--ink);color:#fff;font-weight:700}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td b{color:var(--red)}
+.tbl td:nth-child(2){white-space:nowrap;font-weight:700}
+.tblwrap{overflow-x:auto;border-radius:16px;border:2px solid var(--ink)}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(max-width:820px){.notes{grid-template-columns:1fr}}
+.note{background:#fff;border-left:5px solid var(--red);border-radius:12px;padding:12px 14px;font-size:.9rem}
+.note b{display:block}
+
+/* medição */
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:f}
+@media(max-width:820px){.funnel{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.funnel{grid-template-columns:1fr}}
+.fstep{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:14px;position:relative}
+.fstep .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:6px}
+.fstep h3{font-size:1rem;margin-bottom:4px}
+.fstep p{margin:0;font-size:.88rem;color:#4a4440}
+.fstep.store{border-style:dashed;background:#FFFBF5}
+.fstep.store .n{background:var(--ink)}
+.mt{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.mt li{background:var(--off);border-radius:10px;padding:7px 10px;font-size:.82rem;color:#4a4440;line-height:1.35}
+.mt li b{display:block;color:var(--red);font-size:.92rem}
+.storenote{margin:14px 0 0;font-size:.9rem;color:#4a4440;background:#fff;border:1px dashed #b9ada3;border-radius:12px;padding:10px 14px}
+.fstep .src{display:inline-block;margin-top:8px;font-size:.75rem;font-weight:700;background:var(--off);border-radius:999px;padding:2px 8px}
+.formulas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(max-width:820px){.formulas{grid-template-columns:1fr}}
+.fx{background:var(--yel);border-radius:16px;padding:14px 16px;border:2px solid var(--ink)}
+.fx b{display:block;font-size:.95rem}
+.fx code{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:.9rem;background:#fff;border-radius:10px;padding:8px 10px;margin:8px 0 6px}
+.fx span{font-size:.86rem}
+.compare{margin-top:14px}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+figure{margin:0}
+figure img,figure video{border-radius:12px;border:1px solid var(--line);background:#000;width:100%}
+figcaption{font-size:.82rem;color:#4a4440;margin-top:6px}
+figcaption b{color:var(--ink)}
+.subhead{font-weight:800;margin:26px 0 12px;font-size:1.05rem}
+.site{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:820px){.site{grid-template-columns:1fr}}
+.site .mob{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+/* bloco Rita */
+.rita{background:var(--ink);color:#fff}
+.rita .sec-head .eyebrow{color:var(--yel)}
+.rita .sec-head p{color:#d6d0cb}
+.rita-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:700px){.rita-grid{grid-template-columns:1fr}}
+.rita figure{background:#222;border:3px solid var(--yel);border-radius:18px;padding:12px}
+.rita figure img{border:0}
+.rita figcaption{color:#eee;font-size:.9rem}
+.rita figcaption b{color:var(--yel)}
+.badge{display:inline-block;background:var(--yel);color:var(--ink);font-weight:800;border-radius:999px;padding:3px 10px;font-size:.78rem;margin-bottom:8px}
+.alert{margin-top:18px;background:#2b2b2b;border:1px solid #444;border-radius:14px;padding:14px 16px;font-size:.92rem;color:#eee}
+.alert b{color:var(--yel)}
+/* próximos */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:4px 4px 0 var(--ink)}
+.step .d{font-weight:800;color:var(--red);font-size:.82rem;text-transform:uppercase;letter-spacing:.08em}
+.step h3{font-size:1rem;margin:4px 0 6px}
+.step p{margin:0;font-size:.9rem;color:#4a4440}
+.contact{margin-top:20px;font-weight:600}
+
+/* miniaturas + ampliar */
+.gal{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))!important;gap:12px}
+.gal figure img{height:170px;width:100%;object-fit:contain;background:#fff}
+.site{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))!important}
+.site>div{display:contents!important}
+.site figure img{height:150px;object-fit:contain;background:#fff}
+.rita-grid{grid-template-columns:repeat(auto-fill,minmax(180px,240px))!important}
+.rita figure img{height:240px;object-fit:contain;background:#222}
+a.zoom{display:block;position:relative;cursor:zoom-in;border-radius:12px;overflow:hidden}
+a.zoom::after{content:"🔍";position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:.75rem;border-radius:999px;padding:3px 7px}
+a.zoom:hover img{outline:3px solid var(--red)}
+a.vid .play{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:rgba(227,27,35,.92);color:#fff;display:grid;place-items:center;font-style:normal;font-size:1.1rem}
+.hint{font-size:.85rem;color:#6b625c;margin:-8px 0 14px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.lb.on{display:flex}
+.lb img,.lb video{max-width:min(92vw,900px);max-height:88vh;border-radius:12px;background:#000}
+.lb button{position:absolute;top:14px;right:16px;background:#fff;border:0;border-radius:999px;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
+/* DNA */
+.sig{background:#17324A;color:#fff;border-top:6px solid #669DCF;font-family:"Bahnschrift","Barlow",system-ui,sans-serif}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig .brand img{width:min(220px,70%);height:auto;display:block;margin-bottom:14px}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;margin:6px 0 0}
+.sig .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9CC3E8}
+.sig .tx{color:#DCE6F1;font-size:clamp(.98rem,1.6vw,1.1rem);line-height:1.65;margin:0}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #2E4C68;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:#9CC3E8;font-size:.95rem}
+.sig .pil span{color:#DCE6F1;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#A9BACB}
+.sig .who b{color:#fff}
+footer.ob{background:#17324A;color:#C9D6E3;font-size:.85rem;font-family:"Bahnschrift","Barlow",system-ui,sans-serif}
+footer.ob .wrap{padding-block:22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid #2A4763}
+footer.ob span:last-child{text-align:right}
+footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid #669DCF}
+@media(max-width:640px){footer.ob .wrap{grid-template-columns:1fr;text-align:center}footer.ob span:last-child{text-align:center}}
+
+.ctx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:820px){.ctx{grid-template-columns:1fr}}
+.who{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:4px 4px 0 var(--ink)}
+.who h3{font-size:1rem;color:var(--red);margin-bottom:6px}
+.who p{margin:0;font-size:.9rem;color:#4a4440}
+.diag{margin-top:14px;background:var(--ink);color:#fff;border-radius:16px;padding:18px 20px}
+.diag b{color:var(--yel)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.items{grid-template-columns:1fr}}
+.item{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;gap:10px}
+.ih{display:flex;align-items:center;gap:10px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800}
+.ic{font-size:1.4rem}
+.ih h3{font-size:1.1rem}
+.item .lead{margin:0;font-size:.95rem}
+.row{display:grid;gap:2px;font-size:.88rem;color:#4a4440}
+.row b{color:var(--ink);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+.row ul{margin:2px 0 0;padding-left:18px}
+.mine{display:grid;gap:6px;margin-top:auto;background:var(--off);border:2px dashed var(--red);border-radius:12px;padding:10px 12px}
+.mine b{font-size:.85rem;color:var(--red)}
+textarea{width:100%;font:inherit;font-size:.92rem;border:1px solid var(--line);border-radius:10px;padding:10px;resize:vertical;background:#fff;color:var(--ink)}
+textarea:focus{outline:2px solid var(--yel);border-color:var(--ink)}
+.copybar{position:sticky;bottom:0;z-index:5;background:var(--ink);color:#fff}
+.copybar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px;flex-wrap:wrap}
+.copybar span{font-size:.88rem;opacity:.9}
+.btn{background:var(--yel);color:var(--ink);border:0;border-radius:999px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.tag{display:inline-block;background:var(--yel);color:var(--ink);border-radius:999px;padding:2px 9px;font-size:.78rem;font-weight:700;margin:2px 4px 2px 0}
+
+.who .ours{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--ink)}
+.who .ours b{color:var(--red)}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.board{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.board{grid-template-columns:1fr}}
+.col{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.col h3{font-size:.95rem;border-radius:999px;padding:4px 10px;align-self:flex-start;color:#fff}
+.col p{margin:0;font-size:.85rem;color:#4a4440}
+.col a{display:block;background:var(--off);border-radius:10px;padding:7px 10px;font-size:.86rem;font-weight:700;color:var(--ink);text-decoration:none}
+.col a:hover{outline:2px solid var(--red)}
+.col .live{font-size:.8rem;background:#E8F7EE;color:#14663a;border-radius:10px;padding:6px 10px;font-weight:600}
+.t-marketing{background:var(--red)}.t-promoção{background:#E07A00}.t-loja{background:var(--ink)}.t-canais{background:#1E6FD9}.t-branding{background:#7A3FBF}
+.type{margin-left:auto;font-size:.72rem;font-weight:800;color:#fff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.ih{flex-wrap:wrap}
+.mock{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;align-items:start}
+.mock img{border-radius:10px;width:100%;height:190px;object-fit:cover}
+.mock small{grid-column:1/-1;font-size:.78rem;color:#6b625c}
+a.zoom{display:block;position:relative;cursor:zoom-in;border-radius:10px;overflow:hidden}
+a.zoom::after{content:"🔍";position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:.72rem;border-radius:999px;padding:3px 7px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.lb.on{display:flex}.lb img{max-width:min(92vw,900px);max-height:88vh;border-radius:12px}
+.lb button{position:absolute;top:14px;right:16px;background:#fff;border:0;border-radius:999px;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
+
+.diag{background:var(--red)!important;color:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px 24px!important}
+.diag .dk{display:inline-block;background:var(--yel);color:var(--ink);font-family:'Dela Gothic One',Poppins,sans-serif;font-size:clamp(1.1rem,2.4vw,1.5rem);border-radius:10px;padding:4px 12px;margin-bottom:10px}
+.diag p{margin:0;font-size:clamp(1.05rem,1.9vw,1.3rem);line-height:1.5;font-weight:500}
+.diag p b{color:var(--ink);background:var(--yel);border-radius:8px;padding:1px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone;font-weight:800}
+.ex{background:#FFF8D6;border-left:4px solid var(--yel);border-radius:8px;padding:8px 10px;font-size:.82rem;color:var(--ink);line-height:1.4}
+.ex b{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+.kpi-s{font-size:.75rem;font-weight:700;color:#6b625c}
+.lamen{display:flex;gap:12px;align-items:flex-start;background:var(--ink);color:#fff;border-radius:14px;padding:14px}
+.lamen>span{font-size:2rem;line-height:1}
+.lamen b{color:var(--yel)}
+.lamen p{margin:4px 0 10px;font-size:.86rem;color:#ddd}
+.btn.sm{display:inline-block;padding:7px 14px;font-size:.85rem;text-decoration:none}
+
+.board{grid-template-rows:auto auto auto auto auto}
+.board .col{display:grid;grid-row:span 5;grid-template-rows:subgrid;gap:8px;align-content:start}
+.board .col>*{align-self:start}
+.board .col h3{justify-self:start}
+.board .col .ex{align-self:stretch}
+.links{display:flex;flex-direction:column;gap:8px}
+@media(max-width:900px){.board .col{grid-row:auto;grid-template-rows:none;display:flex}}
+
+.t-equipe{background:#0E8F7E}
+.board{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:none!important;grid-auto-rows:auto;row-gap:14px}
+@media(max-width:900px){.board{grid-template-columns:1fr 1fr!important}}
+@media(max-width:480px){.board{grid-template-columns:1fr!important}}
+.mock.one{grid-template-columns:1fr!important}.mock.one img{height:auto;aspect-ratio:16/9;object-fit:contain}
+.feat{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;background:var(--ink);color:#fff;border-radius:22px;padding:clamp(20px,4vw,36px);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--red);align-items:start}
+.feat>*{min-width:0}.feat h2{font-size:clamp(1.8rem,4vw,2.6rem);color:#fff;margin:6px 0 10px}.feat p{color:#ddd;line-height:1.6}
+.fsteps{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.fsteps li{background:#262626;border-radius:12px;padding:10px;font-size:.85rem;display:grid;gap:4px}.fsteps b{color:var(--yel);font-size:1.3rem;line-height:1}
+.fben{margin:0 0 18px;padding-left:18px;display:grid;gap:6px;color:#eee;font-size:.93rem}
+.fimg{display:grid;gap:8px;text-decoration:none}.fimg img{width:100%;border-radius:14px;border:3px solid var(--yel);display:block}.fimg small{color:#bbb;font-size:.8rem}.feat a.fimg::after{display:none}.feat .btn{text-decoration:none}
+@media(max-width:820px){.feat{grid-template-columns:1fr}.fsteps{grid-template-columns:1fr 1fr}}
+.feat-w{background:#fff;color:var(--ink);border-color:var(--ink);margin-top:8px}.feat-w h2{color:var(--ink);font-size:clamp(1.5rem,3.2vw,2.1rem)}.feat-w p{color:#3b3530}
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 18px}.aud div{align-content:start;background:var(--off);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:4px;font-size:.88rem}.aud b{color:var(--red)}
+.pctbox{background:var(--ink);color:#fff;border-radius:16px;padding:20px;display:grid;gap:12px}.pctbox .pt{color:var(--yel);font-size:.95rem}
+.pb{display:grid;grid-template-columns:150px 1fr 44px;gap:10px;align-items:center;font-size:.85rem}.pb i{height:22px;background:#2a2a2a;border-radius:6px;overflow:hidden;display:block}.pb em{display:block;height:100%;background:#777;border-radius:6px}.pb.hot em{background:var(--red)}.pb.hot span,.pb.hot>b{color:var(--yel);font-weight:800}.pctbox small{color:#aaa;font-size:.75rem}
+.seas-lead{max-width:72ch;margin-bottom:18px}
+.seas{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.seas div{border:2px solid var(--ink);border-radius:14px;padding:14px;background:#fff;display:grid;gap:4px;align-content:start}.seas span{font-weight:800;font-size:1.3rem;color:var(--red)}.seas p{font-size:.85rem;margin:0}.seas .on{background:var(--ink);color:#fff}.seas .on span{color:var(--yel)}
+.seas-note{margin-top:14px;background:var(--yel);border-radius:12px;padding:12px 16px;max-width:80ch}
+@media(max-width:820px){.aud{grid-template-columns:1fr}.seas{grid-template-columns:1fr 1fr}.pb{grid-template-columns:110px 1fr 40px}}
+</style></head><body>
+<div class="top"><div class="wrap"><img src="picnic-logo.png" alt="Picnic Konbini"><span>Plano de ações · 17/12/2026</span></div></div>
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr">
+  <div><span class="eyebrow">Picnic Paraíso · plano de ações</span>
+  <h1>8 ações para trazer o cliente de volta, <em>todo dia</em></h1>
+  <p>Sugestões da The Ocean Blue a partir das conversas do grupo em 17/12. Em vez de várias ações soltas, propomos um plano organizado por tipo de ação, com o que cada uma resolve, como fazer e o que precisamos saber da loja.</p></div>
+</div></header>
+<main>
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Contexto</span><h2>O que o grupo disse em 17/12 e o que sugerimos</h2></div>
+  <div class="ctx">
+    <div class="who"><h3>Kazu</h3><p>Clientes do Paraíso caindo dia após dia, cerca de um terço da São Judas. Quer saber "gastei X, voltou Y" por canal antes de gastar mais. Atendimento, produto, preço e recorrência são responsabilidade da loja.</p><p class="ours"><b>Nossa sugestão:</b> ações estruturadas, sem atirar em várias direções ao mesmo tempo, separando o que é marketing, branding, promoção, loja e canais de venda.</p></div>
+    <div class="who"><h3>Hide</h3><p>Delivery pelo WhatsApp com frete cotado na hora pelo Lalamove, sem pedido mínimo e sem raio definido.</p><p class="ours"><b>Nossa sugestão:</b> usar os motoboys do iFood. A plataforma já está pronta, mostra o valor da entrega na hora para repassar ao cliente e é mais rápida.</p></div>
+    <div class="who"><h3>Rita</h3><p>Equipe de vendas fraca: ninguém pode sair sem comprar. Fazer voltar quem veio uma vez. Prioridade para doces e orientais.</p><p class="ours"><b>Nossa leitura:</b> os pontos dela reforçam a necessidade de melhorar o atendimento e de ter vendedores preparados e treinados para vender na loja (item 8).</p></div>
+  </div>
+  <div class="diag"><span class="dk">Nosso diagnóstico</span><p>A loja foi inaugurada em 9 de novembro, há pouco mais de um mês. O entorno é de gente que trabalha na região e, em dezembro, o dinheiro vai para presentes. As ações até aqui miram vários lados ao mesmo tempo, <b>sem uma estratégia de produtos para o consumo do dia a dia</b>.</p></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Organização</span><h2>Cada ação no seu lugar</h2><p>Separar por tipo deixa claro o que é de cada frente e evita gastar em várias direções sem saber o que funcionou. São seis frentes, cada uma com um exemplo prático e o que vamos medir nela.</p></div>
+  <div class="board">
+  <div class="col"><h3 class="t-marketing">Marketing</h3><p>Fazer a loja ser vista e lembrada por quem está perto.</p>
+    <div class="ex"><b>Exemplo</b>"Semana do lámen": anúncio em 3 km, stories diários, TV da fachada e post no Google, todos com o mesmo código.</div>
+    <div class="kpi-s">Mede: alcance, cliques na rota, usos do código</div>
+    <div class="links"><a href="#item2">2 · Bebidas e TV na fachada</a><a href="#item5">5 · Recompra e cadastro</a><span class="live">Campanha de Natal com códigos (no ar)</span></div></div>
+  <div class="col"><h3 class="t-promoção">Promoção</h3><p>Dar motivo para comprar agora e para voltar.</p>
+    <div class="ex"><b>Exemplo</b>Combo "lámen + molho + bebida" com preço fechado com o fornecedor, por 15 dias, e 10% de cashback para a próxima compra.</div>
+    <div class="kpi-s">Mede: combos vendidos, créditos usados</div>
+    <div class="links"><a href="#item3">3 · Ofertas com fornecedores</a><a href="#item4">4 · Cashback</a></div></div>
+  <div class="col"><h3 class="t-loja">Loja e produto</h3><p>Ter o produto certo e vender bem quando o cliente entra.</p>
+    <div class="ex"><b>Exemplo</b>Mix de café da manhã definido pela curva ABC do horário, equipe treinada para sugerir o item do combo no caixa.</div>
+    <div class="kpi-s">Mede: ticket médio, % de quem entra e compra</div>
+    <div class="links"><a href="#item1">1 · Comida no local</a><a href="#item6">6 · Curva ABC e combos</a></div></div>
+  <div class="col"><h3 class="t-canais">Canais de venda</h3><p>Vender além de quem passa na porta.</p>
+    <div class="ex"><b>Exemplo</b>Cardápio do iFood com os 20 itens mais vendidos da curva ABC; após 1 mês, o mesmo cardápio no 99Food e no Keeta.</div>
+    <div class="kpi-s">Mede: pedidos, ticket por app</div>
+    <div class="links"><a href="#item7">7 · iFood, 99Food, Keeta e WhatsApp</a></div></div>
+  <div class="col"><h3 class="t-branding">Branding</h3><p>Firmar a Picnic Paraíso como o konbini do bairro: fachada, TV, ambiente e tom das redes contam a mesma história.</p>
+    <div class="ex"><b>Exemplo</b>Parceria com influenciadores da região (Paraíso, Vila Mariana, Moema), escolhidos pelo alcance local e pelo engajamento real: visita gravada na loja, com código próprio.</div>
+    <div class="kpi-s">Mede: alcance do post, usos do código do influenciador</div>
+    <div class="links"></div></div>
+  <div class="col"><h3 class="t-equipe">Equipe</h3><p>Ações internas para quem atende: preparar, medir e reconhecer os vendedores.</p>
+    <div class="ex"><b>Exemplo</b>Treino de 15 min às segundas com o produto da semana, número do vendedor no caixa e ranking semanal com prêmio para quem mais vende e cadastra.</div>
+    <div class="kpi-s">Mede: % de quem entra e compra, ticket e cadastros por vendedor</div>
+    <div class="links"><a href="#item8">8 · Equipe: atendimento e vendedores</a></div></div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Ações · sugestões The Ocean Blue</span><h2>Item a item</h2></div>
+  <div class="items">
+<article class="item" id="item1">
+  <div class="ih"><span class="num">1</span><span class="ic">🍱</span><h3>Comida no local</h3><span class="type t-loja">Loja</span></div>
+  <p class="lead">Refeição e lanche são o consumo que se repete todo dia, e é isso que o público de trabalhadores do entorno compra.</p>
+  <div class="row"><b>O que resolve</b><span>Fluxo diário e recorrência, que hoje dependem de produtos de compra ocasional.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>Curva ABC por horário: café da manhã, almoço e lanche da tarde, para ver o que mais sai em cada período e o que pode melhorar.</li><li>Com isso, ajustar o mix de produtos por horário e por categoria.</li><li>Cardápio curto e fixo para almoço e lanche rápido (onigiri, bentô, lámen, sanduíche), com preço de combo e vitrine visível da rua.</li><li>No caixa, perguntar o que o cliente procurou e não achou, e anotar.</li><li>Levar a mesma estratégia para o iFood, o 99Food e o Keeta: refeições e lanches por horário são o que mais se pede por delivery no entorno de escritórios.</li></ul></div><div class="mock"><a class="zoom" href="mesas-recuo.jpg"><img src="mesas-recuo.jpg" alt="Simulação das mesinhas no recuo da fachada"></a><a class="zoom" href="mesas-detalhe.jpg"><img src="mesas-detalhe.jpg" alt="Detalhe das mesinhas altas em deck de madeira"></a><small>Simulação ilustrativa sobre a foto da fachada: mesinhas altas no recuo da entrada, para comer o lanche ou o lámen ali mesmo.</small></div>
+  <div class="lamen"><span>🪑</span><div><b>Projeto já pronto: Mesas no Recuo</b><p>Mesinhas altas no espaço da entrada que a loja já paga, para quem compra comer no local. Antes de instalar, verificar se é permitido com o condomínio e a Prefeitura.</p><a class="btn sm" href="https://claude.ai/artifact/VnnRP3C9MQU5YQ5KYj1SAK" target="_blank" rel="noopener">Ver a apresentação completa →</a></div></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>A loja tem estrutura para preparo ou só para aquecimento?</li><li>O sistema do caixa separa as vendas por horário?</li></ul></div>
+</article>
+<article class="item" id="item2">
+  <div class="ih"><span class="num">2</span><span class="ic">🧋</span><h3>Bebidas pela temperatura</h3><span class="type t-marketing">Marketing</span></div>
+  <p class="lead">Bebida quente no frio e gelada no calor é compra por impulso, que traz a pessoa de volta várias vezes na semana.</p>
+  <div class="row"><b>O que resolve</b><span>Visitas rápidas e frequentes, que abrem espaço para vender outros itens.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>Ponto de bebidas na entrada que muda com o clima: chá, café, matcha e chocolate quentes; chá gelado, Calpis e Ramune gelados.</li><li>Divulgação forte na fachada: uma TV na coluna direita da loja, voltada para a rua, com a bebida do dia, promoções e lançamentos, mudando conforme o horário.</li><li>A mesma peça vai para os stories, como "bebida do dia".</li><li><b>Antes de instalar:</b> verificar se é permitido, com o condomínio e pelas regras de publicidade em fachada de São Paulo (Lei Cidade Limpa).</li></ul></div><div class="mock"><a class="zoom" href="tv-coluna.webp"><img src="tv-coluna.webp" alt="Simulação da TV na coluna direita da fachada"></a><a class="zoom" href="tv-coluna-zoom.webp"><img src="tv-coluna-zoom.webp" alt="Detalhe da TV com chocolate quente"></a><small>Simulação ilustrativa sobre a foto da fachada: TV na coluna direita com a bebida do dia.</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>A loja tem máquina de café, chá ou chocolate quente?</li><li>Há ponto de energia na coluna direita para uma TV?</li></ul></div>
+</article>
+<article class="item" id="item3">
+  <div class="ih"><span class="num">3</span><span class="ic">🤝</span><h3>Preços fechados com fornecedores</h3><span class="type t-promoção">Promoção</span></div>
+  <p class="lead">Ofertas negociadas com o fornecedor dão preço chamativo sem vender abaixo do custo, como acontece hoje com o arroz e o panetone.</p>
+  <div class="row"><b>O que resolve</b><span>Atrair cliente novo preservando margem, em vez de o caixa da loja bancar o desconto.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>Calendário mensal de 2 ou 3 "ofertas do fornecedor", com verba de trade ou bonificação do fabricante.</li><li>Usar esses produtos nas promoções e nos combos (item 6), divulgados nas redes, no site e na TV da fachada.</li><li>Antes de negociar, levantar o que não vende (para girar com promoção) e o que vende mas falta na gôndola, porque a falta quebra a recompra.</li></ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item3.webp"><img src="mock-item3.webp" alt="Exemplo ilustrativo: etiqueta de oferta paga pelo fornecedor e a gôndola sem espaços vazios."></a><small>Exemplo ilustrativo: etiqueta de oferta paga pelo fornecedor e a gôndola sem espaços vazios.</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>Quais fornecedores já ofereceram ação de sell-out ou degustação?</li><li>Quem na loja negocia com eles?</li></ul></div>
+</article>
+<article class="item" id="item4">
+  <div class="ih"><span class="num">4</span><span class="ic">💳</span><h3>Cashback para recompra</h3><span class="type t-promoção">Promoção</span></div>
+  <p class="lead">O cashback devolve parte da compra como crédito para a próxima visita: um motivo concreto para voltar.</p>
+  <div class="row"><b>O que resolve</b><span>O cliente que veio uma vez e não voltou.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>Crédito de 5% a 10% da compra, válido por 15 a 30 dias, ligado ao CPF ou telefone do cliente.</li><li>Lembrete por WhatsApp perto do vencimento do crédito.</li><li>Com 10% de cashback registrado em sistema, cada uso fica analisado e registrado, e o crédito incentiva o cadastro do cliente, formando um banco de dados próprio e seguro.</li><li>Primeiro passo: verificar se o sistema do caixa tem cashback ou indicar um sistema que faça isso.</li></ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item4.webp"><img src="mock-item4.webp" alt="Exemplo ilustrativo: crédito de 10% registrado no CPF e lembrete por WhatsApp antes de vencer."></a><small>Exemplo ilustrativo: crédito de 10% registrado no CPF e lembrete por WhatsApp antes de vencer.</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>Qual é o sistema de caixa usado hoje?</li><li>Qual porcentagem a margem suporta?</li></ul></div>
+</article>
+<article class="item" id="item5">
+  <div class="ih"><span class="num">5</span><span class="ic">🍚</span><h3>Produtos de recompra e cadastro</h3><span class="type t-marketing">Marketing</span></div>
+  <p class="lead">Itens que acabam e precisam ser repostos (arroz, shoyu, missô, lámen, chás, snacks) trazem o cliente de volta sem precisar de oferta.</p>
+  <div class="row"><b>O que resolve</b><span>Recorrência previsível e conhecimento de quem é o cliente.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>Lista de 10 a 15 itens de recompra que nunca podem faltar na gôndola, comunicados como "despensa oriental".</li><li>Cadastro do CPF ou do telefone do cliente em troca de um brinde, para saber quantas vezes cada pessoa volta no mês.</li><li>Com o telefone, criar campanhas diretas para os clientes cadastrados e convidar para postar e marcar a Picnic.</li><li><b>Volume ou conversão?</b> A São Judas tem cerca de 7.000 a 7.500 compradores por mês. No Paraíso, contar quantas pessoas entram e quantas compram mostra se o problema é falta de gente ou gente que entra e não compra, e cada caso pede uma ação diferente.</li></ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item5.webp"><img src="mock-item5.webp" alt="Exemplo ilustrativo: tela de cadastro no caixa com brinde, aviso de reposição e convite para postar e marcar a loja."></a><small>Exemplo ilustrativo: tela de cadastro no caixa com brinde, aviso de reposição e convite para postar e marcar a loja.</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>Que brinde a loja consegue oferecer no cadastro?</li><li>O caixa registra CPF ou telefone hoje?</li></ul></div>
+</article>
+<article class="item" id="item6">
+  <div class="ih"><span class="num">6</span><span class="ic">📊</span><h3>Curva ABC e combos</h3><span class="type t-loja">Loja</span></div>
+  <p class="lead">A curva ABC mostra os poucos produtos que fazem a maior parte do faturamento; os cupons mostram o que é comprado junto.</p>
+  <div class="row"><b>O que resolve</b><span>Aumentar ticket e volume com combos que o cliente já monta sozinho.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>A loja exporta 60 a 90 dias de vendas; montamos a curva ABC geral, por horário e os pares mais comprados juntos.</li><li>Cruzar os cupons de venda para ver o que se repete na mesma compra (ex.: quem leva lámen leva também um molho específico).</li><li>Os 3 melhores pares viram combos com preço fechado, usando também os produtos negociados com fornecedores (item 3).</li><li>A mesma curva define o cardápio do iFood (item 7) e o mix por horário (item 1).</li></ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item6.webp"><img src="mock-item6.webp" alt="Exemplo ilustrativo: curva ABC do almoço e um combo montado com os itens A, B e C (valores fictícios)."></a><small>Exemplo ilustrativo: curva ABC do almoço e um combo montado com os itens A, B e C (valores fictícios).</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>O sistema do caixa exporta vendas por item, por cupom e por horário?</li></ul></div>
+</article>
+<article class="item" id="item7">
+  <div class="ih"><span class="num">7</span><span class="ic">🛵</span><h3>iFood, 99Food, Keeta e WhatsApp</h3><span class="type t-canais">Canais de venda</span></div>
+  <p class="lead">Venda online leva a loja a quem trabalha no entorno e não tem tempo de ir até ela.</p>
+  <div class="row"><b>O que resolve</b><span>Vendas além de quem passa na porta e fora do horário de pico.</span></div>
+  <div class="row"><b>Como fazer</b><ul><li>A loja já foi aprovada no iFood e uma categoria de produtos já está cadastrada. Falta a curva ABC para montar o cardápio com os produtos certos.</li><li>Entregas do WhatsApp feitas com os motoboys do iFood: a plataforma já está pronta, mostra o valor da entrega na hora para repassar ao cliente e costuma ser mais rápida que o Lalamove.</li><li>No WhatsApp, catálogo configurado e respostas rápidas para o cliente pedir sozinho.</li><li><b>Sequência sugerida:</b> iFood assim que o cardápio completo estiver pronto; 99Food e Keeta depois de 1 mês de teste no iFood, já com o cardápio ajustado.</li></ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item7.webp"><img src="mock-item7.webp" alt="Exemplo ilustrativo: cardápio do delivery dividido por horário (valores fictícios)."></a><small>Exemplo ilustrativo: cardápio do delivery dividido por horário (valores fictícios).</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>Quem atende o WhatsApp e em que horário?</li><li>Qual é o número oficial: 93025-0932 ou 99978-4053?</li></ul></div>
+</article>
+<article class="item" id="item8">
+  <div class="ih"><span class="num">8</span><span class="ic">🏷️</span><h3>Equipe: atendimento e vendedores</h3><span class="type t-equipe">Equipe</span></div>
+  <p class="lead">Quem atende é quem transforma a visita em compra. Sem equipe preparada, nenhuma campanha resolve o cliente que entra e sai sem levar nada.</p>
+  <div class="row"><b>O que resolve</b><span>Atendimento fraco e falta de vendedores preparados para vender, ponto levantado no grupo.</span></div>
+  <div class="row"><b>Como fazer</b><ul>
+    <li><b>Treinamento curto e recorrente:</b> 15 minutos antes da abertura, uma vez por semana, com o produto da semana, a abordagem e a sugestão no caixa ("já experimentou o molho que vai com esse lámen?").</li>
+    <li><b>Roteiro de atendimento:</b> cumprimentar, perguntar o que a pessoa procura, sugerir um item e, no caixa, perguntar o que ela não encontrou.</li>
+    <li><b>Vendedor provador:</b> cada vendedor experimenta os produtos da curva A; quem conhece o produto vende melhor.</li>
+    <li><b>Número do vendedor no caixa:</b> cada venda ligada a quem atendeu.</li>
+    <li><b>Meta e ranking semanal:</b> por vendas, combos vendidos e cadastros feitos (o cadastro alimenta o cashback e a recompra).</li>
+    <li><b>Prêmio simples:</b> folga, vale-compra na loja ou destaque como "vendedor da semana" nas redes, o que também reforça o branding.</li>
+    <li><b>Reunião de 10 minutos às segundas:</b> resultado da semana anterior e a ação da semana.</li>
+  </ul></div>
+  <div class="mock one"><a class="zoom" href="mock-item8.webp"><img src="mock-item8.webp" alt="Exemplo ilustrativo: ranking semanal por vendedor e o roteiro de atendimento no caixa."></a><small>Exemplo ilustrativo: ranking semanal por vendedor e o roteiro de atendimento no caixa.</small></div>
+  <div class="row"><b>O que precisamos saber da loja</b><ul><li>Quantos vendedores há por turno?</li><li>O caixa permite registrar o vendedor por venda?</li><li>Já existe alguma comissão ou meta?</li></ul></div>
+</article>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="feat">
+    <div class="ft">
+      <span class="eyebrow" style="color:var(--yel)">Projeto já pronto · sem compromisso</span>
+      <h2>Cantinho do Lámen</h2>
+      <p>Um ponto de autoatendimento com água quente dentro da loja. O cliente compra o lámen de copo, prepara em 3 a 5 minutos e come ali mesmo ou nas mesinhas do recuo. Na região, os restaurantes de lámen têm fila; aqui ele fica pronto em minutos.</p>
+      <ul class="fsteps"><li><b>1</b>Escolhe e paga</li><li><b>2</b>Serve a água quente</li><li><b>3</b>Espera 3 a 5 min</li><li><b>4</b>Come e descarta</li></ul>
+      <ul class="fben"><li>Diferencial no bairro: ninguém por perto oferece lámen na hora.</li><li>Pedido maior: lámen com bebida, onigiri ou doce (combo do item 6).</li><li>Conteúdo para as redes: "poste seu lámen, marque a Picnic e ganhe uma sobremesa".</li><li>Pouco espaço e pouco trabalho: bancada de 1 metro, tomada e lixeira; a equipe só repõe e limpa.</li></ul>
+      <a class="btn" href="https://claude.ai/artifact/3Pw2sXyQDqEN7zS1v7TUZu" target="_blank" rel="noopener">Ver o projeto completo →</a>
+    </div>
+    <a class="zoom fimg" href="lamen-local.jpg"><img src="lamen-local.jpg" alt="Foto do térreo da loja com a bancada da entrada marcada como sugestão de local para o cantinho do lámen"><small>Sugestão de local: a bancada da entrada, ao lado da escada (a confirmar com a loja).</small></a>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="feat feat-w">
+    <div class="ft">
+      <span class="eyebrow" style="color:var(--red)">Estudo já pronto · quem trabalha e quem mora</span>
+      <h2>Quase 9 em cada 10 pessoas que trabalham no Paraíso não moram lá</h2>
+      <p>Pela Pesquisa Origem e Destino do Metrô, 88% dos empregos do distrito da Vila Mariana, bairro Paraíso, onde fica a loja, são ocupados por quem mora em outros bairros. A região enche de segunda a sexta e esvazia depois do expediente e no fim de semana. Por isso o plano trata dois públicos diferentes.</p>
+      <div class="aud"><div><b>Quem migra para trabalhar</b><span>Segunda a sexta: café, almoço, lanche e bebidas (itens 1 e 2). No fim de semana, alcançado em casa pelo delivery (item 7).</span></div><div><b>Quem mora no entorno</b><span>Fica no bairro no sábado e no domingo: kits de fim de semana, como sushi em casa, lámen para o dorama e kit casal, com cadastro e recompra (itens 4 e 5).</span></div></div>
+      <a class="btn" href="https://claude.ai/artifact/Y3Mp3gwhEcadVZXvwP31eJ" target="_blank" rel="noopener">Ver o estudo completo →</a>
+    </div>
+    <div class="pctbox" role="img" aria-label="Parte dos empregos ocupada por quem mora fora do distrito">
+      <b class="pt">Empregos ocupados por quem mora fora do distrito</b>
+      <div class="pb"><span>Itaim Bibi</span><i><em style="width:92%"></em></i><b>92%</b></div>
+      <div class="pb"><span>Jardim Paulista</span><i><em style="width:91%"></em></i><b>91%</b></div>
+      <div class="pb"><span>Bela Vista</span><i><em style="width:90%"></em></i><b>90%</b></div>
+      <div class="pb hot"><span>Distrito Vila Mariana<br>bairro Paraíso</span><i><em style="width:88%"></em></i><b>88%</b></div>
+      <small>Fonte: Pesquisa Origem e Destino do Metrô, organizada pela AEAMESP; percentual calculado pela The Ocean Blue.</small>
+    </div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Ligação com o grupo</span><h2>Como as sugestões respondem a cada preocupação</h2></div>
+  <div class="tblwrap"><table class="tbl">
+    <thead><tr><th>Preocupação levantada no grupo</th><th>Sugestões da The Ocean Blue</th></tr></thead>
+    <tbody>
+      <tr><td>Clientes do Paraíso caindo</td><td><span class="tag">1 Comida</span><span class="tag">2 Bebidas e TV</span><span class="tag">5 Recompra</span></td></tr>
+      <tr><td>Saber de onde vem o cliente e quanto custou</td><td><span class="tag">Códigos por canal (no ar)</span><span class="tag">5 Cadastro</span><span class="tag">8 Equipe</span></td></tr>
+      <tr><td>Fazer voltar quem veio uma vez</td><td><span class="tag">4 Cashback</span><span class="tag">5 Recompra e cadastro</span></td></tr>
+      <tr><td>Atendimento e equipe de vendas</td><td><span class="tag">8 Equipe</span><span class="tag">6 Combos</span></td></tr>
+      <tr><td>Aumentar o ticket</td><td><span class="tag">6 Curva ABC</span><span class="tag">3 Fornecedores</span></td></tr>
+      <tr><td>Vender além de quem passa na porta</td><td><span class="tag">7 Apps de delivery e WhatsApp</span></td></tr>
+    </tbody></table></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Sazonalidade</span><h2>A loja abriu em novembro: os primeiros meses ainda não são o padrão</h2></div>
+  <p class="seas-lead">A Picnic Paraíso foi inaugurada em 9 de novembro. Os primeiros meses misturam efeito de novidade, compras de fim de ano e férias, então não servem como base para comparar resultados. O movimento "normal" da loja deve aparecer a partir de março.</p>
+  <div class="seas">
+    <div><span>Nov</span><b>Inauguração</b><p>Curiosidade e novidade puxam visitas. Volume alto que não se repete igual.</p></div>
+    <div><span>Dez</span><b>Presentes e festas</b><p>O dinheiro vai para presente; escritórios entram em recesso no fim do mês.</p></div>
+    <div><span>Jan</span><b>Férias e calor</b><p>Menos gente trabalhando na região. Bom mês para testar as ações, delivery e bebidas geladas.</p></div>
+    <div><span>Fev</span><b>Carnaval</b><p>Mais uma semana com o bairro vazio. Ajustar as ações com o que o teste mostrou.</p></div>
+    <div class="on"><span>Mar</span><b>Rotina plena</b><p>Escritórios e escolas de volta: aqui começa a base real de comparação.</p></div>
+  </div>
+  <p class="seas-note"><b>Como ler os números até lá:</b> comparar semana com semana e dia útil com fim de semana, em vez de mês com mês, e separar o resultado de cada ação pelo código ou pelo cadastro.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Próximos passos</span><h2>Como começar</h2></div>
+  <div class="steps">
+    <div class="step"><span class="d">1º</span><h3>Curva ABC</h3><p>Pedir à loja a exportação das vendas e dos cupons: ela alimenta os itens 1, 3, 6 e 7.</p></div>
+    <div class="step"><span class="d">2º</span><h3>Escolha das ações</h3><p>Definir as 3 ou 4 ações para começar em janeiro.</p></div>
+    <div class="step"><span class="d">3º</span><h3>Acompanhamento</h3><p>Medir cada ação separadamente, ver o que dá resultado e ajustar o plano.</p></div>
+  </div>
+</div></section>
+</main>
+<aside class="sig"><div class="wrap">
+  <div class="brand"><img src="logo-branco.png" alt="The Ocean Blue"><p class="eyebrow">Estratégia e criação</p><h2>DNA The Ocean Blue</h2></div>
+  <div><p class="tx">Estas sugestões nasceram da leitura das conversas com a loja e do entorno do Paraíso, onde quem circula é, na maior parte, gente que trabalha na região. <b style="color:#fff">Esse é o jeito The Ocean Blue de trabalhar:</b> unir a leitura do território e do comportamento do consumidor a ações simples, que dão ao cliente motivo para entrar, comprar e voltar.</p>
+  <div class="pil"><div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div><div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam a ideia em experiência e divulgação.</span></div></div>
+  <p class="who" style="background:none;border:0;box-shadow:none;padding:0"><b>Luiz Fernando</b> · estratégia e inteligência de mercado  |  <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p></div>
+</div></aside>
+<footer class="ob"><div class="wrap"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+
+<div class="lb" id="lb"><button type="button" aria-label="Fechar">×</button><img id="lbi" alt=""></div>
+<script>(function(){const lb=document.getElementById('lb'),im=document.getElementById('lbi');document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();im.src=a.getAttribute('href');lb.classList.add('on')}));lb.addEventListener('click',e=>{if(e.target!==im)lb.classList.remove('on')});document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})})();</script>
+</body></html>
