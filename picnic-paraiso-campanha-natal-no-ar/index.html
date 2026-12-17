@@ -32,9 +32,9 @@ h1,h2,h3{line-height:1.15;margin:0}
 .hero p{margin:0;font-size:clamp(1rem,1.6vw,1.12rem);max-width:56ch}
 .status{display:inline-flex;align-items:center;gap:8px;background:var(--yel);color:var(--ink);font-weight:800;border-radius:999px;padding:6px 14px;font-size:.85rem;margin-top:18px}
 .status i{width:10px;height:10px;border-radius:50%;background:#1FA855;box-shadow:0 0 0 3px rgba(31,168,85,.25)}
-.hero-arts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-arts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:320px;justify-self:center}
 .hero-arts img{border-radius:14px;border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
-.hero-arts img:nth-child(1){transform:rotate(-3deg)}.hero-arts img:nth-child(2){transform:rotate(3deg)}
+.hero-arts a{overflow:visible!important}.hero-arts a:nth-child(1){transform:rotate(-3deg)}.hero-arts a:nth-child(2){transform:rotate(3deg)}
 /* seções */
 section{padding-block:clamp(32px,6vw,56px)}
 .sec-head{margin-bottom:22px}
@@ -126,6 +126,24 @@ figcaption b{color:var(--ink)}
 .step h3{font-size:1rem;margin:4px 0 6px}
 .step p{margin:0;font-size:.9rem;color:#4a4440}
 .contact{margin-top:20px;font-weight:600}
+
+/* miniaturas + ampliar */
+.gal{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))!important;gap:12px}
+.gal figure img{height:170px;width:100%;object-fit:contain;background:#fff}
+.site{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))!important}
+.site>div{display:contents!important}
+.site figure img{height:150px;object-fit:contain;background:#fff}
+.rita-grid{grid-template-columns:repeat(auto-fill,minmax(180px,240px))!important}
+.rita figure img{height:240px;object-fit:contain;background:#222}
+a.zoom{display:block;position:relative;cursor:zoom-in;border-radius:12px;overflow:hidden}
+a.zoom::after{content:"🔍";position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:.75rem;border-radius:999px;padding:3px 7px}
+a.zoom:hover img{outline:3px solid var(--red)}
+a.vid .play{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:rgba(227,27,35,.92);color:#fff;display:grid;place-items:center;font-style:normal;font-size:1.1rem}
+.hint{font-size:.85rem;color:#6b625c;margin:-8px 0 14px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.lb.on{display:flex}
+.lb img,.lb video{max-width:min(92vw,900px);max-height:88vh;border-radius:12px;background:#000}
+.lb button{position:absolute;top:14px;right:16px;background:#fff;border:0;border-radius:999px;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
 /* DNA */
 .sig{background:#17324A;color:#fff;border-top:6px solid #669DCF;font-family:"Bahnschrift","Barlow",system-ui,sans-serif}
 .sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
@@ -160,8 +178,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
     <span class="status"><i></i>Publicada em 17/12 · termina 24/12 às 22h</span>
   </div>
   <div class="hero-arts">
-    <img src="midia/arroz-feed-instagram.webp" alt="Arte do arroz Mirokumai por R$ 59,99">
-    <img src="midia/panetone-feed-instagram.webp" alt="Arte do panetone Bauducco por R$ 19,99">
+    <a class="zoom" href="midia/arroz-feed-instagram.webp" data-type="img"><img src="midia/arroz-feed-instagram.webp" alt="Arte do arroz Mirokumai por R$ 59,99"></a>
+    <a class="zoom" href="midia/panetone-feed-instagram.webp" data-type="img"><img src="midia/panetone-feed-instagram.webp" alt="Arte do panetone Bauducco por R$ 19,99"></a>
   </div>
 </div></header>
 
@@ -229,38 +247,39 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 
 <section style="padding-top:0"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Materiais</span><h2>Todas as artes e vídeos usados</h2></div>
+  <p class="hint">Clique em qualquer arte ou vídeo para ver em tamanho grande.</p>
 
   <div class="subhead">Anúncios Instagram e Facebook · código NATAL NA PICNIC</div>
   <div class="gal">
-    <figure><img src="midia/arroz-feed-instagram.webp" alt="Arroz feed"><figcaption><b>Arroz · feed</b> 1080×1350</figcaption></figure>
-    <figure><img src="midia/arroz-story-instagram.webp" alt="Arroz story"><figcaption><b>Arroz · stories e reels</b> 1080×1920</figcaption></figure>
-    <figure><img src="midia/panetone-feed-instagram.webp" alt="Panetone feed"><figcaption><b>Panetone · feed</b> 1080×1350</figcaption></figure>
-    <figure><img src="midia/panetone-story-instagram.webp" alt="Panetone story"><figcaption><b>Panetone · stories e reels</b> 1080×1920</figcaption></figure>
+    <figure><a class="zoom" href="midia/arroz-feed-instagram.webp" data-type="img"><img src="midia/arroz-feed-instagram.webp" alt="Arroz feed"></a><figcaption><b>Arroz · feed</b> 1080×1350</figcaption></figure>
+    <figure><a class="zoom" href="midia/arroz-story-instagram.webp" data-type="img"><img src="midia/arroz-story-instagram.webp" alt="Arroz story"></a><figcaption><b>Arroz · stories e reels</b> 1080×1920</figcaption></figure>
+    <figure><a class="zoom" href="midia/panetone-feed-instagram.webp" data-type="img"><img src="midia/panetone-feed-instagram.webp" alt="Panetone feed"></a><figcaption><b>Panetone · feed</b> 1080×1350</figcaption></figure>
+    <figure><a class="zoom" href="midia/panetone-story-instagram.webp" data-type="img"><img src="midia/panetone-story-instagram.webp" alt="Panetone story"></a><figcaption><b>Panetone · stories e reels</b> 1080×1920</figcaption></figure>
   </div>
 
   <div class="subhead">Vídeos animados (7,5 s)</div>
   <div class="gal">
-    <figure><video src="midia/arroz-feed-instagram.mp4" poster="midia/arroz-feed-instagram.webp" controls muted playsinline preload="none"></video><figcaption><b>Arroz · vídeo feed</b></figcaption></figure>
-    <figure><video src="midia/arroz-story-instagram.mp4" poster="midia/arroz-story-instagram.webp" controls muted playsinline preload="none"></video><figcaption><b>Arroz · vídeo stories</b></figcaption></figure>
-    <figure><video src="midia/panetone-feed-instagram.mp4" poster="midia/panetone-feed-instagram.webp" controls muted playsinline preload="none"></video><figcaption><b>Panetone · vídeo feed</b></figcaption></figure>
-    <figure><video src="midia/panetone-story-instagram.mp4" poster="midia/panetone-story-instagram.webp" controls muted playsinline preload="none"></video><figcaption><b>Panetone · vídeo stories</b></figcaption></figure>
+    <figure><a class="zoom vid" href="midia/arroz-feed-instagram.mp4" data-type="video"><img src="midia/arroz-feed-instagram.webp" alt="Vídeo"><i class="play">▶</i></a><figcaption><b>Arroz · vídeo feed</b></figcaption></figure>
+    <figure><a class="zoom vid" href="midia/arroz-story-instagram.mp4" data-type="video"><img src="midia/arroz-story-instagram.webp" alt="Vídeo"><i class="play">▶</i></a><figcaption><b>Arroz · vídeo stories</b></figcaption></figure>
+    <figure><a class="zoom vid" href="midia/panetone-feed-instagram.mp4" data-type="video"><img src="midia/panetone-feed-instagram.webp" alt="Vídeo"><i class="play">▶</i></a><figcaption><b>Panetone · vídeo feed</b></figcaption></figure>
+    <figure><a class="zoom vid" href="midia/panetone-story-instagram.mp4" data-type="video"><img src="midia/panetone-story-instagram.webp" alt="Vídeo"><i class="play">▶</i></a><figcaption><b>Panetone · vídeo stories</b></figcaption></figure>
   </div>
 
   <div class="subhead">Google · Perfil da Empresa · código PICNIC EM FESTA</div>
   <div class="gal">
-    <figure><img src="midia/arroz-feed-google.webp" alt="Arroz Google"><figcaption><b>Arroz · post Google</b></figcaption></figure>
-    <figure><img src="midia/panetone-feed-google.webp" alt="Panetone Google"><figcaption><b>Panetone · post Google</b></figcaption></figure>
+    <figure><a class="zoom" href="midia/arroz-feed-google.webp" data-type="img"><img src="midia/arroz-feed-google.webp" alt="Arroz Google"></a><figcaption><b>Arroz · post Google</b></figcaption></figure>
+    <figure><a class="zoom" href="midia/panetone-feed-google.webp" data-type="img"><img src="midia/panetone-feed-google.webp" alt="Panetone Google"></a><figcaption><b>Panetone · post Google</b></figcaption></figure>
   </div>
 
   <div class="subhead">Site · 2 slides de oferta na página do Paraíso · código PICNIC EM FESTA</div>
   <div class="site">
     <div style="display:grid;gap:10px">
-      <figure><img src="midia/site1-desk.webp" alt="Slide do arroz no site"><figcaption><b>Slide 1 · arroz</b> (computador)</figcaption></figure>
-      <figure><img src="midia/site2-desk.webp" alt="Slide do panetone no site"><figcaption><b>Slide 2 · panetone</b> (computador)</figcaption></figure>
+      <figure><a class="zoom" href="midia/site1-desk.webp" data-type="img"><img src="midia/site1-desk.webp" alt="Slide do arroz no site"></a><figcaption><b>Slide 1 · arroz</b> (computador)</figcaption></figure>
+      <figure><a class="zoom" href="midia/site2-desk.webp" data-type="img"><img src="midia/site2-desk.webp" alt="Slide do panetone no site"></a><figcaption><b>Slide 2 · panetone</b> (computador)</figcaption></figure>
     </div>
     <div class="mob">
-      <figure><img src="midia/site1-mob.webp" alt="Slide do arroz no celular"><figcaption><b>Arroz</b> · celular</figcaption></figure>
-      <figure><img src="midia/site2-mob.webp" alt="Slide do panetone no celular"><figcaption><b>Panetone</b> · celular</figcaption></figure>
+      <figure><a class="zoom" href="midia/site1-mob.webp" data-type="img"><img src="midia/site1-mob.webp" alt="Slide do arroz no celular"></a><figcaption><b>Arroz</b> · celular</figcaption></figure>
+      <figure><a class="zoom" href="midia/site2-mob.webp" data-type="img"><img src="midia/site2-mob.webp" alt="Slide do panetone no celular"></a><figcaption><b>Panetone</b> · celular</figcaption></figure>
     </div>
   </div>
 </div></section>
@@ -268,8 +287,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 <section class="rita"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Artes da Rita · Mídias do Germano</span><h2>Ofertas exclusivas do Instagram, com códigos próprios</h2><p>Artes produzidas pela Rita para o Instagram, com os mesmos preços da campanha e códigos diferentes dos usados nos anúncios da Meta.</p></div>
   <div class="rita-grid">
-    <figure><span class="badge">Código PICNIC59</span><img src="midia/rita-arroz.webp" alt="Arte da Rita: Arroz Mirokumai de R$ 68,00 por R$ 59,99, código PICNIC59"><figcaption><b>Arroz Mirokumai</b> · de R$ 68,00 por R$ 59,99 · "Oferta exclusiva do Instagram"</figcaption></figure>
-    <figure><span class="badge">Código PICNIC19</span><img src="midia/rita-panetone.webp" alt="Arte da Rita: Panettone Bauducco de R$ 24,99 por R$ 19,99, código PICNIC19"><figcaption><b>Panettone Bauducco</b> · de R$ 24,99 por R$ 19,99 · "Oferta exclusiva do Instagram"</figcaption></figure>
+    <figure><span class="badge">Código PICNIC59</span><a class="zoom" href="midia/rita-arroz.webp" data-type="img"><img src="midia/rita-arroz.webp" alt="Arte da Rita: Arroz Mirokumai de R$ 68,00 por R$ 59,99, código PICNIC59"></a><figcaption><b>Arroz Mirokumai</b> · de R$ 68,00 por R$ 59,99 · "Oferta exclusiva do Instagram"</figcaption></figure>
+    <figure><span class="badge">Código PICNIC19</span><a class="zoom" href="midia/rita-panetone.webp" data-type="img"><img src="midia/rita-panetone.webp" alt="Arte da Rita: Panettone Bauducco de R$ 24,99 por R$ 19,99, código PICNIC19"></a><figcaption><b>Panettone Bauducco</b> · de R$ 24,99 por R$ 19,99 · "Oferta exclusiva do Instagram"</figcaption></figure>
   </div>
   <div class="alert"><b>Para o caixa:</b> com estas artes, a loja passa a receber quatro códigos: <b>NATAL NA PICNIC</b> (anúncios Meta), <b>PICNIC EM FESTA</b> (Google e site), <b>PICNIC59</b> e <b>PICNIC19</b> (artes da Rita). Todos dão o mesmo preço. Anotar o código usado em cada venda mostra qual canal trouxe cada cliente.</div>
 </div></section>
@@ -303,5 +322,14 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 </div></aside>
 <footer class="ob"><div class="wrap"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button type="button" aria-label="Fechar">×</button><div id="lbc"></div></div>
+<script>
+(function(){const lb=document.getElementById('lb'),c=document.getElementById('lbc');
+function close(){lb.classList.remove('on');c.innerHTML='';}
+document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const u=a.getAttribute('href');
+c.innerHTML=a.dataset.type==='video'?'<video src="'+u+'" controls autoplay playsinline></video>':'<img src="'+u+'" alt="">';lb.classList.add('on');}));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='BUTTON')close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});})();
+</script>
 </body>
 </html>
