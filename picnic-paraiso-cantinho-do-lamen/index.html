@@ -1,0 +1,421 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Cantinho do Lámen · Picnic Paraíso</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: mesma linguagem da proposta das mesas. Hero com o cantinho desenhado, depois passo a passo, local na loja, equipamento, produtos, níveis, ganhos, cuidados e teste. Visual de marca único (claro). */
+:root{
+  --red:#E31B23; --red-dk:#B5121A; --ink:#151214; --paper:#FFFFFF; --wash:#F6F2F0; --line:#E4DCD8; --mute:#6B6064; --yel:#FFD54A; --steel:#C9CED3; --wood:#D6A877;
+  --display:"Dela Gothic One","Arial Black",system-ui,sans-serif;
+  --body:"Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.top img{height:38px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}
+.top span{font-size:.85rem;color:#D9CFCB}
+.hero{padding-block:48px 28px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);margin-top:10px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{max-width:62ch;margin-top:16px;font-size:1.1rem;color:#3B3337}
+.tag{display:inline-block;margin-top:18px;background:var(--yel);color:var(--ink);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
+.art{margin-top:28px;border-radius:18px;overflow:hidden;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--red);background:var(--wash)}
+.art svg{display:block;width:100%;height:auto}
+.cap{font-size:.85rem;color:var(--mute);margin-top:12px}
+section{padding-block:44px;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-top:8px}
+.prose{max-width:64ch;display:grid;gap:14px;margin-top:16px}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}
+.two>*{min-width:0}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+figure{margin:0}
+.photo img{border-radius:14px;border:3px solid var(--ink);display:block;width:100%}
+/* passos */
+.steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.steps li{counter-increment:s;border:2px solid var(--ink);border-radius:14px;padding:16px;display:grid;gap:8px;align-content:start;background:var(--paper)}
+.steps li::before{content:counter(s);font-family:var(--display);font-size:1.6rem;color:var(--red);line-height:1}
+.steps b{display:block}
+.steps span{font-size:.92rem;color:#3B3337}
+.foot{margin-top:16px;font-size:.95rem;max-width:70ch}
+/* equipamento */
+.equip{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+@media(max-width:720px){.equip{grid-template-columns:1fr}}
+.eq{border:2px solid var(--ink);border-radius:16px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.eq.rec{border-color:var(--red);box-shadow:6px 6px 0 var(--red)}
+.eq .pic{background:var(--wash);padding:16px}
+.eq .pic svg{display:block;width:100%;height:auto;max-height:230px}
+.eq .tx{padding:18px;display:grid;gap:10px;align-content:start}
+.eq h3{font-size:1.2rem}
+.pill{justify-self:start;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--ink)}
+.eq.rec .pill{background:var(--red);color:#fff}
+.eq ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:.93rem}
+/* produtos */
+.cups{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:22px}
+.cup{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:6px;justify-items:center;text-align:center;background:var(--paper)}
+.cup svg{width:84px;height:84px}
+.cup b{font-size:.92rem;line-height:1.25}
+.cup span{font-size:.8rem;color:var(--mute)}
+.cup .ok{font-size:.75rem;font-weight:700;color:#1F7A3A}
+.cup .wait{font-size:.75rem;font-weight:700;color:var(--red-dk)}
+.scroll{overflow-x:auto}
+.spec{width:100%;border-collapse:collapse;margin-top:22px;font-size:.93rem;min-width:560px}
+.spec th,.spec td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.spec thead th{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+/* níveis */
+.levels{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+@media(max-width:720px){.levels{grid-template-columns:1fr}}
+.lv{border-radius:16px;padding:20px;display:grid;gap:10px;align-content:start}
+.lv.a{background:var(--ink);color:#fff}
+.lv.a h3{color:var(--yel)}
+.lv.b{border:2px dashed var(--mute)}
+.lv h3{font-size:1.2rem}
+.lv ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:.95rem}
+.callout{margin-top:22px;border-left:6px solid var(--red);background:var(--wash);padding:16px 18px;border-radius:0 12px 12px 0;max-width:72ch}
+.bens{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px;margin-top:20px;padding:0;list-style:none}
+@media(max-width:720px){.bens{grid-template-columns:1fr}}
+.bens li{padding-left:18px;border-left:4px solid var(--red)}
+.bens b{display:block}
+.checks{display:grid;gap:12px;margin-top:18px;padding:0;list-style:none;max-width:72ch}
+.checks li{display:grid;grid-template-columns:28px 1fr;gap:10px}
+.checks li::before{content:"";width:18px;height:18px;margin-top:4px;border:2px solid var(--ink);border-radius:4px}
+.pilot{margin-top:26px;background:var(--ink);color:#fff;border-radius:16px;padding:22px 24px;display:grid;gap:8px}
+.pilot h3{font-size:1.25rem;color:var(--yel)}
+.link-mesas{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:center;margin-top:20px}
+.link-mesas>*{min-width:0}
+@media(max-width:720px){.link-mesas{grid-template-columns:1fr}}
+.sig{background:var(--ink);color:#fff;border-top:6px solid var(--red)}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;margin-top:6px}
+.sig .eyebrow{color:var(--yel)}
+.sig .tx{color:#E9E2DF;font-size:clamp(.98rem,1.6vw,1.1rem);line-height:1.65}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #3A3135;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:var(--yel);font-size:.95rem}
+.sig .pil span{color:#E9E2DF;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#B9AEB2}
+.sig .who b{color:#fff}
+.sig+footer .wrap{border-top:1px solid #2E2629}
+footer{background:var(--ink);color:#D9CFCB;font-size:.85rem}
+footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .wrap.f3{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+footer .wrap.f3>span:last-child{text-align:right}
+footer .f3 a{color:#FFFFFF;font-weight:700;text-decoration:none;border-bottom:1px solid var(--red)}
+footer .f3 a:hover,footer .f3 a:focus-visible{color:var(--yel)}
+@media(max-width:640px){footer .wrap.f3{grid-template-columns:1fr;text-align:center}footer .wrap.f3>span:last-child{text-align:center}}
+</style>
+
+<header class="top"><div class="wrap"><img src="logo.png" alt="Picnic Konbini"><span>Adendo à proposta das mesas · Loja Paraíso</span></div></header>
+
+<main>
+<div class="wrap hero">
+  <p class="eyebrow">Sugestão sem compromisso · modelo para a franquia</p>
+  <h1>Picnic Konbini <em>Cantinho do Lámen</em></h1>
+  <p class="lead">Um cantinho de autoatendimento com água quente dentro da loja. O cliente compra o lámen instantâneo, prepara em 3 a 5 minutos e come nas mesinhas do lado de fora. É o passo seguinte à proposta das mesas e pode virar um módulo padrão da franquia.</p>
+  <span class="tag">Ilustração do cantinho · visual de referência</span>
+
+  <figure class="art">
+    <svg viewBox="0 0 1200 640" role="img" aria-label="Ilustração do Cantinho do Lámen: painel vermelho com o nome, quadro com o passo a passo, bancada de madeira com dispensador de água quente, copos de lámen, hashis, guardanapos e lixeira com tampa">
+      <defs>
+        <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#9AA1A8"/><stop offset=".35" stop-color="#E8ECEF"/><stop offset=".7" stop-color="#B7BEC4"/><stop offset="1" stop-color="#8C939A"/></linearGradient>
+        <linearGradient id="woodg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E2B88A"/><stop offset="1" stop-color="#C79461"/></linearGradient>
+        <pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#F4EFEC"/><path d="M40 0H0V40" fill="none" stroke="#E4DCD8" stroke-width="2"/></pattern>
+      </defs>
+      <!-- parede -->
+      <rect width="1200" height="640" fill="#F6F2F0"/>
+      <rect x="0" y="0" width="1200" height="420" fill="url(#tile)"/>
+      <!-- painel vermelho -->
+      <rect x="150" y="40" width="900" height="250" rx="18" fill="#E31B23"/>
+      <circle cx="1000" cy="90" r="34" fill="#FFFFFF" opacity=".18"/>
+      <text x="200" y="112" font-family="Dela Gothic One, Arial Black, sans-serif" font-size="54" fill="#FFFFFF">CANTINHO DO LÁMEN</text>
+      <text x="202" y="150" font-family="Zen Kaku Gothic New, sans-serif" font-size="24" font-weight="700" fill="#FFD54A">ラーメンコーナー · prepare aqui o seu lámen</text>
+      <!-- quadro passo a passo -->
+      <rect x="200" y="168" width="520" height="104" rx="12" fill="#FFFFFF"/>
+      <g font-family="Zen Kaku Gothic New, sans-serif" fill="#151214">
+        <circle cx="236" cy="194" r="13" fill="#151214"/><text x="236" y="199" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+        <text x="262" y="200" font-size="18" font-weight="700">Abra o copo até a linha</text>
+        <circle cx="236" cy="220" r="13" fill="#151214"/><text x="236" y="225" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+        <text x="262" y="226" font-size="18" font-weight="700">Água quente até a marca</text>
+        <circle cx="236" cy="246" r="13" fill="#151214"/><text x="236" y="251" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+        <text x="262" y="252" font-size="18" font-weight="700">Espere 3 a 5 min e leve à mesa</text>
+      </g>
+      <!-- aviso -->
+      <rect x="750" y="168" width="250" height="104" rx="12" fill="#FFD54A"/>
+      <path d="M800 186 l24 42 h-48 z" fill="none" stroke="#151214" stroke-width="5" stroke-linejoin="round"/>
+      <text x="800" y="224" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="22" font-weight="700" fill="#151214">!</text>
+      <text x="842" y="204" font-family="Zen Kaku Gothic New, sans-serif" font-size="19" font-weight="700" fill="#151214">ÁGUA</text>
+      <text x="842" y="226" font-family="Zen Kaku Gothic New, sans-serif" font-size="19" font-weight="700" fill="#151214">QUENTE</text>
+      <text x="775" y="258" font-family="Zen Kaku Gothic New, sans-serif" font-size="15" fill="#151214">Cuidado ao servir</text>
+      <!-- prateleira com copos -->
+      <rect x="760" y="372" width="290" height="10" fill="#151214"/>
+      <g>
+        <path d="M780 372 l6 -44 h40 l6 44 z" fill="#E31B23"/><rect x="784" y="324" width="44" height="7" rx="2" fill="#B5121A"/>
+        <path d="M842 372 l6 -44 h40 l6 44 z" fill="#FFD54A"/><rect x="846" y="324" width="44" height="7" rx="2" fill="#E0B22C"/>
+        <path d="M904 372 l6 -44 h40 l6 44 z" fill="#151214"/><rect x="908" y="324" width="44" height="7" rx="2" fill="#3A3336"/>
+        <path d="M966 372 l6 -44 h40 l6 44 z" fill="#FFFFFF" stroke="#E4DCD8"/><rect x="970" y="324" width="44" height="7" rx="2" fill="#E31B23"/>
+      </g>
+      <!-- bancada -->
+      <rect x="120" y="420" width="960" height="26" fill="url(#woodg)"/>
+      <rect x="140" y="446" width="920" height="194" fill="#151214"/>
+      <rect x="170" y="470" width="420" height="150" rx="8" fill="#2A2427"/>
+      <!-- dispensador -->
+      <g>
+        <rect x="230" y="300" width="150" height="120" rx="18" fill="url(#steel)"/>
+        <rect x="226" y="294" width="158" height="14" rx="7" fill="#6E757C"/>
+        <rect x="262" y="316" width="86" height="30" rx="6" fill="#151214"/>
+        <text x="305" y="338" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="18" font-weight="700" fill="#FF6B6B">95°C</text>
+        <rect x="292" y="364" width="26" height="22" rx="4" fill="#4A5056"/>
+        <rect x="282" y="356" width="46" height="13" rx="5" fill="#E31B23"/>
+        <text x="305" y="366" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">TRAVA</text>
+        <rect x="300" y="386" width="10" height="10" fill="#4A5056"/>
+        <rect x="270" y="410" width="70" height="10" rx="3" fill="#6E757C"/>
+      </g>
+      <!-- copo sendo servido -->
+      <path d="M402 420 l5 -40 h40 l5 40 z" fill="#E31B23"/><rect x="404" y="376" width="46" height="6" rx="2" fill="#FFFFFF"/>
+      <!-- hashis e guardanapos -->
+      <rect x="500" y="350" width="44" height="70" rx="6" fill="#B5121A"/>
+      <g stroke="#D6A877" stroke-width="5" stroke-linecap="round"><path d="M510 352 l-6 -46"/><path d="M520 352 l-2 -50"/><path d="M530 352 l4 -48"/><path d="M538 352 l9 -42"/></g>
+      <rect x="566" y="380" width="78" height="40" rx="6" fill="#FFFFFF" stroke="#E4DCD8" stroke-width="2"/>
+      <path d="M580 380 q25 -26 50 0" fill="#FFFFFF" stroke="#E4DCD8" stroke-width="2"/>
+      <!-- placa combo -->
+      <rect x="680" y="330" width="56" height="90" rx="6" fill="#151214"/>
+      <text x="708" y="356" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="12" font-weight="700" fill="#FFD54A">COMBO</text>
+      <text x="708" y="378" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="11" fill="#FFFFFF">lámen</text>
+      <text x="708" y="394" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="11" fill="#FFFFFF">+ bebida</text>
+      <text x="708" y="410" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="11" fill="#FFFFFF">+ onigiri</text>
+      <!-- lixeira -->
+      <rect x="860" y="500" width="130" height="140" rx="10" fill="#4A4448"/>
+      <rect x="850" y="486" width="150" height="20" rx="8" fill="#2A2427"/>
+      <rect x="900" y="478" width="50" height="10" rx="4" fill="#2A2427"/>
+      <text x="925" y="560" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">CALDO E</text>
+      <text x="925" y="580" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">EMBALAGEM</text>
+      <!-- seta para mesas -->
+      <g transform="translate(1090 520)"><path d="M0 0 h70 m-22 -20 l22 20 l-22 20" fill="none" stroke="#E31B23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="1125" y="575" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="16" font-weight="700" fill="#E31B23">mesas</text>
+      <text x="1125" y="594" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="16" font-weight="700" fill="#E31B23">lá fora</text>
+    </svg>
+  </figure>
+  <p class="cap">Ilustração de referência. Cores e sinalização seguem a identidade da Picnic; tamanho e posição dependem do espaço escolhido na loja.</p>
+</div>
+
+<section><div class="wrap two">
+  <div>
+    <p class="eyebrow">A ideia</p>
+    <h2>O lámen da fila, pronto em minutos</h2>
+    <div class="prose">
+      <p>Nas lojas de conveniência do Japão e da Coreia, preparar o lámen na hora, dentro da própria loja, é um hábito comum. O cliente compra o copo, coloca a água quente num ponto de autoatendimento e come ali mesmo. No Brasil, quase não se vê isso.</p>
+      <p>Na região do Paraíso existem restaurantes de lámen tradicional, e quase sempre há fila na porta. Muita gente quer comer lámen, mas não tem tempo para esperar. A Picnic já vende o produto. O que falta é o lugar para preparar e para comer, e as mesas resolvem a segunda parte.</p>
+    </div>
+  </div>
+  <figure class="photo"><img src="depois.jpg" alt="Simulação da fachada com as três mesas de bistrô ao lado do mural de cerejeira"><figcaption class="cap">O cantinho completa a proposta das mesas: prepara dentro, come lá fora.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Como funciona</p>
+  <h2>Tudo é autoatendimento</h2>
+  <ol class="steps">
+    <li><b>Escolhe</b><span>O cliente pega o lámen de copo na prateleira e paga no caixa.</span></li>
+    <li><b>Serve</b><span>No cantinho, abre a embalagem e coloca a água quente.</span></li>
+    <li><b>Espera</b><span>De 3 a 5 minutos, conforme a embalagem.</span></li>
+    <li><b>Come</b><span>Leva o copo até a mesa do lado de fora.</span></li>
+    <li><b>Descarta</b><span>Caldo e embalagem vão para a lixeira do cantinho.</span></li>
+  </ol>
+  <p class="foot">A equipe da loja só repõe a água, os hashis e os guardanapos, e faz a limpeza ao longo do dia.</p>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <p class="eyebrow">Onde fica</p>
+    <h2>Perto da saída para as mesas</h2>
+    <div class="prose">
+      <p>O cantinho precisa de pouco espaço: uma bancada de cerca de 1 metro, uma tomada e um ponto para a lixeira. O ideal é ficar perto da porta, para o cliente sair direto para as mesas, sem atravessar a loja com o copo quente.</p>
+      <p>Na foto, um exemplo: a bancada da entrada, ao lado da escada. O local final é da loja decidir, desde que não atrapalhe a fila do caixa.</p>
+    </div>
+  </div>
+  <figure class="photo"><img src="local.jpg" alt="Foto do térreo da loja com a bancada da entrada marcada como exemplo de local para o cantinho do lámen"><figcaption class="cap">Exemplo de local, a confirmar com a equipe da loja.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Equipamento</p>
+  <h2>Chaleira ou dispensador com trava</h2>
+  <div class="prose"><p>As duas opções resolvem a água quente. A diferença está na segurança e no trabalho da equipe, já que é o cliente quem serve.</p></div>
+  <div class="equip">
+    <div class="eq">
+      <div class="pic">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Chaleira elétrica sobre a base">
+          <rect width="300" height="220" fill="#F6F2F0"/>
+          <ellipse cx="150" cy="200" rx="80" ry="10" fill="#E4DCD8"/>
+          <rect x="85" y="176" width="130" height="20" rx="8" fill="#151214"/>
+          <path d="M100 176 L110 70 Q150 52 190 70 L200 176 Z" fill="url(#steel2)"/>
+          <defs><linearGradient id="steel2" x1="0" x2="1"><stop offset="0" stop-color="#9AA1A8"/><stop offset=".4" stop-color="#E8ECEF"/><stop offset="1" stop-color="#8C939A"/></linearGradient></defs>
+          <rect x="118" y="58" width="64" height="14" rx="6" fill="#151214"/>
+          <path d="M200 90 q40 10 30 60 q-5 20 -28 22" fill="none" stroke="#151214" stroke-width="12" stroke-linecap="round"/>
+          <path d="M104 92 l-30 -16 l4 14 z" fill="#8C939A"/>
+          <path d="M140 40 q-8 -12 0 -24 M158 42 q-8 -12 0 -24" fill="none" stroke="#B7BEC4" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="tx">
+        <span class="pill">Opção para o teste</span>
+        <h3>Chaleira elétrica</h3>
+        <ul>
+          <li>Custo baixo e fácil de achar.</li>
+          <li>O cliente manuseia uma jarra com água fervendo: mais risco de queimadura.</li>
+          <li>Desliga ao ferver e esfria; alguém precisa religar ao longo do dia.</li>
+          <li>Pouca capacidade (cerca de 1,7 L): reabastecer com frequência.</li>
+        </ul>
+        <p><b>Boa para começar:</b> serve para testar a procura antes de investir no dispensador. Durante o teste, vale deixar a chaleira presa na bancada e com aviso de água quente.</p>
+      </div>
+    </div>
+    <div class="eq rec">
+      <div class="pic">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Dispensador de água quente de bancada com torneira de trava">
+          <rect width="300" height="220" fill="#F6F2F0"/>
+          <ellipse cx="150" cy="204" rx="80" ry="10" fill="#E4DCD8"/>
+          <defs><linearGradient id="steel3" x1="0" x2="1"><stop offset="0" stop-color="#9AA1A8"/><stop offset=".4" stop-color="#E8ECEF"/><stop offset="1" stop-color="#8C939A"/></linearGradient></defs>
+          <rect x="88" y="22" width="124" height="176" rx="18" fill="url(#steel3)"/>
+          <rect x="84" y="14" width="132" height="16" rx="7" fill="#6E757C"/>
+          <rect x="112" y="50" width="76" height="34" rx="6" fill="#151214"/>
+          <text x="150" y="73" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="17" font-weight="700" fill="#FF6B6B">95°C</text>
+          <rect x="136" y="120" width="28" height="28" rx="4" fill="#4A5056"/>
+          <rect x="126" y="112" width="48" height="14" rx="5" fill="#E31B23"/>
+          <text x="150" y="123" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">TRAVA</text>
+          <rect x="145" y="148" width="10" height="14" fill="#4A5056"/>
+          <rect x="112" y="184" width="76" height="12" rx="3" fill="#6E757C"/>
+        </svg>
+      </div>
+      <div class="tx">
+        <span class="pill">Recomendado</span>
+        <h3>Dispensador de água quente com trava</h3>
+        <ul>
+          <li>Fica fixo na bancada: o cliente só aperta a torneira, sem pegar nada quente.</li>
+          <li>Trava de segurança: precisa destravar para sair água, o que evita acidentes, inclusive com crianças.</li>
+          <li>Mantém a água quente o dia todo, sem ninguém religar.</li>
+          <li>Capacidade maior (modelos de 5 a 20 L): reabastece poucas vezes por dia.</li>
+          <li>Pede uma tomada própria.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="callout"><b>Do teste ao definitivo.</b> O dispensador com trava é a melhor opção para o dia a dia. Mas a chaleira pode servir de teste: com ela, a loja confirma se os clientes usam o cantinho antes de fazer o investimento maior. Se a procura aparecer, troca pelo dispensador.</div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Quais lámens funcionam</p>
+  <h2>Só os de copo ou tigela</h2>
+  <div class="prose"><p>As versões de copo ou tigela vêm com o macarrão pré-cozido e ficam prontas apenas com água quente. As versões em pacote precisam ir ao fogo e ficam de fora. Alguns desses nomes já aparecem no que as pessoas buscam no Google perto da loja, como Shin Ramyun, Neoguri, Buldak e Donbei.</p></div>
+
+  <div class="cups" aria-label="Exemplos de lámens de copo">
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M16 20 h52 l-6 56 h-40 z" fill="#E31B23"/><rect x="12" y="14" width="60" height="9" rx="3" fill="#B5121A"/><rect x="22" y="40" width="40" height="14" rx="3" fill="#FFFFFF"/></svg><b>Shin Ramyun Cup</b><span>Coreia · ~4 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M16 20 h52 l-6 56 h-40 z" fill="#F08A24"/><rect x="12" y="14" width="60" height="9" rx="3" fill="#C9641A"/><rect x="22" y="40" width="40" height="14" rx="3" fill="#FFFFFF"/></svg><b>Neoguri Cup</b><span>Coreia · ~4 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M20 28 h44 l-5 48 h-34 z" fill="#C2272D"/><rect x="16" y="22" width="52" height="8" rx="3" fill="#8E1B20"/><rect x="26" y="44" width="32" height="12" rx="3" fill="#FFD54A"/></svg><b>Yukgaejang Cup</b><span>Coreia · ~3 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M16 20 h52 l-6 56 h-40 z" fill="#FFD54A"/><rect x="12" y="14" width="60" height="9" rx="3" fill="#E0B22C"/><rect x="22" y="40" width="40" height="14" rx="3" fill="#E31B23"/></svg><b>Jin Ramen Cup</b><span>Coreia · ~4 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M16 20 h52 l-6 56 h-40 z" fill="#2E7D4F"/><rect x="12" y="14" width="60" height="9" rx="3" fill="#1F5A38"/><rect x="22" y="40" width="40" height="14" rx="3" fill="#FFFFFF"/></svg><b>Kokomen Cup</b><span>Coreia · ~4 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M18 14 h48 l-4 62 h-40 z" fill="#FFFFFF" stroke="#E4DCD8" stroke-width="2"/><rect x="14" y="10" width="56" height="8" rx="3" fill="#E31B23"/><rect x="18" y="30" width="48" height="16" fill="#E31B23"/></svg><b>Cup Noodles</b><span>Japão · ~3 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M8 34 h68 l-10 40 h-48 z" fill="#E9D9B6"/><rect x="4" y="28" width="76" height="9" rx="4" fill="#B5121A"/><rect x="26" y="46" width="32" height="12" rx="3" fill="#151214"/></svg><b>Donbei Kitsune Udon</b><span>Japão · ~5 min</span><span class="ok">Só água quente</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M8 34 h68 l-10 40 h-48 z" fill="#151214"/><rect x="4" y="28" width="76" height="9" rx="4" fill="#E31B23"/><rect x="26" y="46" width="32" height="12" rx="3" fill="#FFD54A"/></svg><b>Buldak (copo/tigela)</b><span>Coreia · escorrer e misturar</span><span class="wait">Precisa escorrer</span></div>
+    <div class="cup"><svg viewBox="0 0 84 84" aria-hidden="true"><rect x="10" y="24" width="64" height="48" rx="6" fill="#5A3A22"/><rect x="6" y="20" width="72" height="9" rx="3" fill="#E9D9B6"/><rect x="24" y="40" width="36" height="12" rx="3" fill="#FFFFFF"/></svg><b>Yakisoba e jjajang</b><span>Japão e Coreia · escorrer</span><span class="wait">Precisa escorrer</span></div>
+  </div>
+  <p class="cap">Desenhos ilustrativos, sem as embalagens reais. Os tempos são aproximados: vale sempre o que está na embalagem. Conferir no estoque quais já são vendidos e quais vale incluir.</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Sem virar cozinha</p>
+  <h2>Dois níveis, começando pelo mais simples</h2>
+  <div class="callout"><b>O cantinho não é uma cozinha.</b> A loja continua sendo um konbini: o cliente só coloca água quente num produto que já comprou. A loja escolhe o nível que dá menos trabalho para a equipe.</div>
+  <div class="levels">
+    <div class="lv a">
+      <h3>Começo recomendado</h3>
+      <p>Só lámens de caldo. O caldo vai junto com o copo na lixeira.</p>
+      <ul><li>Dispensador de água quente</li><li>Bancada</li><li>Hashis e guardanapos</li><li>Lixeira com tampa</li><li>Sem pia e sem instalação nova</li></ul>
+    </div>
+    <div class="lv b">
+      <h3>Se fizer sentido depois</h3>
+      <p>Incluir os de escorrer, como Buldak e yakisoba. Só vale se a procura justificar.</p>
+      <ul><li>Cuba com tampa e peneira para descartar a água, esvaziada e lavada algumas vezes por dia</li><li>Ou uma pequena pia, se já houver ponto de água por perto</li></ul>
+    </div>
+  </div>
+  <p class="foot">Nos dois casos o atendimento é feito pelo próprio cliente, e a equipe só repõe e limpa, sem mudar o foco do negócio.</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Além do lámen vendido</p>
+  <h2>O que mais o cantinho traz</h2>
+  <ul class="bens">
+    <li><b>Diferencial na região</b>Ninguém por perto oferece lámen na hora com autoatendimento. É um motivo a mais para escolher a Picnic.</li>
+    <li><b>Mais venda do mesmo produto</b>O lámen que hoje sai para casa passa a ser comprado também para comer agora. Quem experimenta e gosta volta para levar mais.</li>
+    <li><b>Pedido maior</b>Junto com o lámen o cliente leva bebida, onigiri, ovo, kimchi ou um doce. Uma placa de sugestão de combo ajuda.</li>
+    <li><b>Conteúdo para redes sociais</b>Preparar o próprio lámen é um ritual que rende vídeo e foto, como nas lojas da Coreia. Isso divulga a loja de graça.</li>
+    <li><b>Público com pressa</b>Fica pronto em minutos e combina com quem trabalha ou estuda na região e não pode encarar fila.</li>
+    <li><b>Modelo para a franquia</b>O cantinho é simples, barato e fácil de padronizar. Pode ir para todas as unidades com o mesmo visual e o mesmo passo a passo.</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <p class="eyebrow">Promoção de lançamento</p>
+    <h2>Poste seu lámen, marque a Picnic e ganhe uma sobremesa</h2>
+    <div class="prose">
+      <p>Quem posta a foto ou o vídeo do lámen preparado no cantinho e marca a Picnic ganha uma sobremesa na hora. A propaganda é feita pelo próprio cliente, de graça, para quem já confia nele.</p>
+      <p>O efeito vai além do post. Amigos e família de quem postou veem, pedem para ele levar um lámen para casa, e o tíquete da mesma visita aumenta. Cada post também vira conteúdo que a loja pode repostar.</p>
+    </div>
+  </div>
+  <div class="lv a">
+    <h3>Como funciona</h3>
+    <ul>
+      <li>Placa no cantinho e nas mesas: “Poste seu lámen, marque @picnic e ganhe uma sobremesa”.</li>
+      <li>O cliente mostra o post no caixa e retira a sobremesa.</li>
+      <li>Uma sobremesa por pessoa por dia.</li>
+      <li>Escolher uma sobremesa de baixo custo para a loja, como um mochi ou um doce pequeno.</li>
+      <li>A loja reposta os melhores nos Stories.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Antes de montar</p>
+  <h2>Cuidados e pontos para confirmar</h2>
+  <ul class="checks">
+    <li><span><b>Segurança com água quente:</b> dispensador com trava, bancada firme na altura certa e aviso visível de água quente.</span></li>
+    <li><span><b>Sem trabalho extra:</b> placa com o passo a passo para o cliente se virar sozinho; a equipe só reabastece.</span></li>
+    <li><span><b>Descarte:</b> lixeira própria para o caldo e a embalagem, para não sujar a loja nem as mesas.</span></li>
+    <li><span><b>Vigilância Sanitária e alvará:</b> confirmar se a licença cobre o consumo no local, o mesmo ponto da proposta das mesas, e usar água filtrada.</span></li>
+    <li><span><b>Elétrica:</b> o dispensador pede uma tomada própria; vale checar a instalação.</span></li>
+    <li><span><b>Produtos:</b> quais lámens de copo já estão no estoque e quais vale incluir.</span></li>
+    <li><span><b>Local:</b> perto da saída para as mesas, sem atrapalhar o caixa.</span></li>
+    <li><span><b>Preço:</b> se o preparo fica incluso na compra ou se vale um combo com bebida.</span></li>
+  </ul>
+  <div class="pilot">
+    <h3>Teste junto com as mesas</h3>
+    <p>Para provar a ideia com pouco investimento: uma chaleira elétrica, uma bancada pequena e a sinalização, junto com o teste de 90 dias das mesas. Comparar as vendas de lámen e de bebidas antes e depois. Se der certo, entra o dispensador com trava.</p>
+  </div>
+</div></section>
+</main>
+
+<aside class="sig"><div class="wrap">
+  <div>
+    <p class="eyebrow">Estratégia e criação</p>
+    <h2>DNA The Ocean Blue</h2>
+  </div>
+  <div>
+    <p class="tx">Esta ideia nasceu da leitura do entorno da loja: as filas nos restaurantes de lámen da região, o público com pressa e um hábito comum nos konbinis do Japão e da Coreia que quase não existe no Brasil. Esse é o jeito The Ocean Blue de trabalhar: unir a leitura do território e do comportamento do consumidor à criação que transforma essa leitura em imagem, vídeo e conteúdo que o cliente quer ver e compartilhar.</p>
+    <div class="pil">
+      <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
+      <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam a ideia em experiência e divulgação.</span></div>
+    </div>
+    <p class="who"><b>Luiz Fernando</b> · estratégia e inteligência de mercado &nbsp;|&nbsp; <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p>
+  </div>
+</div></aside>
+
+<footer><div class="wrap f3"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+
+</body></html>

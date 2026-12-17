@@ -1,0 +1,366 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Oportunidades · Picnic Paraíso</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: relatório em uma coluna no visual das propostas Picnic. Hero com foto e resultado, números, estratégia, gráficos Meta e Google, funil, depois a fase 2 começando pela reposição de verba. Visual de marca único (claro). */
+:root{
+  --red:#E31B23; --red-dk:#B5121A; --ink:#151214; --paper:#FFFFFF; --wash:#F6F2F0; --line:#E4DCD8; --mute:#6B6064; --yel:#FFD54A; --cream:#FFF1C4; --pink:#FFE3E4;
+  --display:"Dela Gothic One","Arial Black",system-ui,sans-serif;
+  --body:"Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.num-f{font-variant-numeric:tabular-nums}
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.top img{height:38px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}
+.top span{font-size:.85rem;color:#D9CFCB}
+.hero{padding-block:48px 36px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center}
+.hero-grid>*{min-width:0}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);margin-top:10px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{margin-top:16px;font-size:1.1rem;color:#3B3337;max-width:58ch}
+.hero figure{margin:0}
+.board{position:relative;background:var(--wash);border:3px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 var(--red);padding:18px;display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start}
+.board>*{min-width:0}
+@media(max-width:480px){.board{grid-template-columns:120px 1fr;padding:12px;gap:10px}}
+.phone{background:var(--ink);border-radius:22px;padding:8px;grid-row:span 2}
+.phone .scr{background:#fff;border-radius:16px;overflow:hidden;display:grid}
+.phone .hd{display:flex;align-items:center;gap:6px;padding:7px 8px}
+.phone .av{width:18px;height:18px;border-radius:50%;background:var(--red);flex:none}
+.phone .nm{font-size:.62rem;font-weight:700;line-height:1.1}
+.phone .nm small{display:block;font-weight:400;color:var(--mute);font-size:.55rem}
+.phone img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:28% 50%}
+.phone .cta{background:var(--red);color:#fff;font-size:.6rem;font-weight:700;padding:6px 8px;display:flex;justify-content:space-between}
+.phone .ic{display:flex;gap:8px;padding:6px 8px 8px}
+.phone .ic i{width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;display:block}
+.serp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:3px}
+.serp .q{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:.72rem;color:var(--mute);margin-bottom:6px}
+.serp .ad{font-size:.66rem;font-weight:700}
+.serp .t{font-size:.86rem;color:#1A4FB4;font-weight:700;line-height:1.25}
+.serp .ds{font-size:.68rem;color:var(--mute);line-height:1.35}
+.serp .mp{font-size:.66rem;font-weight:700;color:var(--red)}
+.dash{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:8px}
+.dash .kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.dash .kp div{background:var(--wash);border-radius:8px;padding:6px 8px;display:grid}
+.dash .kp b{font-family:var(--display);font-weight:400;font-size:.95rem;font-variant-numeric:tabular-nums}
+.dash .kp span{font-size:.6rem;color:var(--mute);line-height:1.2}
+.dash svg{display:block;width:100%;height:auto}
+.dash .lg{display:flex;gap:12px;font-size:.62rem;color:var(--mute)}
+.dash .lg span::before{content:"";display:inline-block;width:10px;height:3px;margin-right:4px;vertical-align:middle;background:var(--red)}
+.dash .lg span.g::before{background:var(--ink)}
+.tag{display:inline-block;margin-top:18px;background:var(--yel);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
+section{padding-block:44px;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-top:8px}
+.prose{max-width:64ch;display:grid;gap:14px;margin-top:16px}
+.cap{font-size:.85rem;color:var(--mute);margin-top:12px}
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.kpis{grid-template-columns:1fr}}
+.kpi{border:2px solid var(--ink);border-radius:16px;padding:18px 20px;display:grid;gap:4px;align-content:start}
+.kpi .v{font-family:var(--display);font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:.92rem;color:var(--mute)}
+.kpi.red{background:var(--red);border-color:var(--red);color:#fff}.kpi.red .d{color:var(--pink)}
+.kpi.ink{background:var(--ink);border-color:var(--ink);color:#fff}.kpi.ink .v{color:var(--yel)}.kpi.ink .d{color:#D9CFCB}
+/* funil estratégia */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;counter-reset:f}
+@media(max-width:860px){.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}}
+.flow div{border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start;border:2px solid var(--ink)}
+.flow div:first-child{background:var(--red);border-color:var(--red);color:#fff}
+.flow div:last-child{background:var(--ink);color:#fff}
+.flow small{font-weight:700;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.flow div:first-child small,.flow div:last-child small{color:var(--yel)}
+.flow b{font-family:var(--display);font-weight:400;font-size:1.2rem}
+.flow span{font-size:.92rem}
+.gnote{margin-top:14px;background:var(--cream);border-radius:14px;padding:14px 18px;max-width:72ch}
+/* barras */
+.bars{display:grid;gap:14px;margin-top:22px}
+.bar{display:grid;grid-template-columns:170px 1fr 90px;gap:14px;align-items:center}
+.bar>*{min-width:0}
+.bar .lb{font-weight:700;font-size:.95rem;line-height:1.25}
+.bar .tr{height:34px;background:var(--wash);border-radius:8px;overflow:hidden}
+.bar .fl{height:100%;background:var(--ink);border-radius:8px}
+.bar .fl.hot{background:var(--red)}
+.bar .vl{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .sub{grid-column:2 / 4;font-size:.85rem;color:var(--mute);margin-top:-8px}
+@media(max-width:560px){.bar{grid-template-columns:1fr 80px}.bar .lb{grid-column:1 / 3}.bar .sub{grid-column:1 / 3}}
+/* funil resultado */
+.funnel{display:grid;gap:10px;margin-top:22px;justify-items:center}
+.funnel div{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:12px;padding:12px 20px;color:#fff;font-weight:700;max-width:100%}
+.funnel div span:last-child{font-family:var(--display);font-weight:400;font-size:1.4rem;font-variant-numeric:tabular-nums}
+.funnel .f1{width:100%;background:var(--red)}
+.funnel .f2{width:82%;background:var(--red-dk)}
+.funnel .f3{width:64%;background:var(--ink)}.funnel .f3 span:last-child{color:var(--yel)}
+.funnel .f4{width:46%;background:var(--yel);color:var(--ink)}
+@media(max-width:560px){.funnel div{width:100%!important}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;margin-top:22px}
+.two>*{min-width:0}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.panel{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--paper)}
+.panel h3{font-size:1.05rem}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:520px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.tot td{background:var(--cream);font-weight:700}
+/* fase 2 */
+.band{background:var(--ink);color:#fff}
+.band .wrap{padding-block:56px}
+.band h2{font-size:clamp(1.7rem,4vw,2.7rem);color:#fff;max-width:24ch}
+.band .eyebrow{color:var(--yel)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:#2E2629;color:#E9E2DF;border-radius:999px;padding:6px 14px;font-size:.9rem}
+.chips span.on{background:var(--red);color:#fff}
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+@media(max-width:760px){.acc{grid-template-columns:1fr}}
+.acct{border:2px solid var(--ink);border-radius:16px;padding:22px;display:grid;gap:10px;align-content:start}
+.acct h3{font-size:1.3rem}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.last{border-bottom:none}.row.last b{color:var(--red)}
+.alert{border-radius:10px;padding:10px 14px;font-size:.92rem}
+.alert.r{background:var(--pink)}.alert.y{background:var(--cream)}
+.fronts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:820px){.fronts{grid-template-columns:1fr}}
+.fronts div{border-radius:16px;padding:20px;display:grid;gap:8px;align-content:start}
+.fronts .a{background:var(--red);color:#fff}.fronts .a p{color:var(--pink)}
+.fronts .b{background:var(--ink);color:#fff}.fronts .b h3{color:var(--yel)}.fronts .b p{color:#E9E2DF}
+.fronts .c{border:2px solid var(--ink)}.fronts .c p{color:var(--mute)}
+.fronts h3{font-size:1.15rem}
+.msgs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.msgs span{background:var(--cream);border-radius:999px;padding:6px 14px;font-size:.92rem}
+.steps{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0;max-width:760px}
+.steps li{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li b{font-family:var(--display);font-weight:400;color:var(--red)}
+.steps li span{min-width:0}
+footer{background:var(--ink);color:#D9CFCB;font-size:.85rem}
+footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .wrap.f3{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+footer .wrap.f3>span:last-child{text-align:right}
+footer .f3 a{color:#FFFFFF;font-weight:700;text-decoration:none;border-bottom:1px solid var(--red)}
+footer .f3 a:hover,footer .f3 a:focus-visible{color:var(--yel)}
+@media(max-width:640px){footer .wrap.f3{grid-template-columns:1fr;text-align:center}footer .wrap.f3>span:last-child{text-align:center}}
+</style>
+<style>
+.pct{display:grid;gap:14px;margin-top:22px}
+.pct .bar{grid-template-columns:220px 1fr 70px}
+@media(max-width:560px){.pct .bar{grid-template-columns:1fr 64px}}
+.opps{display:grid;gap:22px;margin-top:22px}
+.opp{display:grid;grid-template-columns:64px 1fr;gap:18px;border:2px solid var(--ink);border-radius:18px;padding:22px}
+.opp>*{min-width:0}
+.opp .n{font-family:var(--display);font-size:2.4rem;color:var(--red);line-height:1}
+.opp h3{font-size:1.3rem}
+.opp p{margin-top:8px;max-width:68ch}
+.opp ul{margin:10px 0 0;padding-left:18px;display:grid;gap:4px}
+@media(max-width:520px){.opp{grid-template-columns:1fr}}
+.kits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+@media(max-width:760px){.kits{grid-template-columns:1fr}}
+.kits div{background:var(--wash);border-radius:14px;padding:16px;display:grid;gap:6px;align-content:start}
+.kits b{font-size:1rem}
+.kits span{font-size:.9rem;color:#3B3337}
+.map{background:var(--wash);border:3px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 var(--red);overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.warn{margin-top:14px;background:var(--pink);border-radius:12px;padding:12px 16px;font-size:.93rem;max-width:72ch}
+.next{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+@media(max-width:860px){.next{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.next{grid-template-columns:1fr}}
+.next div{border:2px solid var(--ink);border-radius:14px;padding:16px;display:grid;gap:4px;align-content:start}
+.next b{font-family:var(--display);font-weight:400;font-size:1.4rem;color:var(--red)}
+.next span{font-size:.92rem}
+.sig{background:var(--ink);color:#fff;border-top:6px solid var(--red)}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff}
+.sig .eyebrow{color:var(--yel)}
+.sig .tx{color:#E9E2DF;font-size:clamp(.98rem,1.6vw,1.1rem);line-height:1.65}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #3A3135;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:var(--yel);font-size:.95rem}
+.sig .pil span{color:#E9E2DF;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#B9AEB2}
+.sig .who b{color:#fff}
+.sig+footer .wrap{border-top:1px solid #2E2629}
+.src{font-size:.85rem;color:var(--mute);display:grid;gap:4px;margin-top:14px}
+.src a{color:var(--ink)}
+.kitwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;margin-top:14px;align-items:start}
+.kitwrap>*{min-width:0}
+@media(max-width:760px){.kitwrap{grid-template-columns:1fr}}
+.kitpic{margin:0;background:#fff;border:2px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--red)}
+.kitpic img{display:block;width:100%;height:auto}
+.kitpic figcaption{font-size:.78rem;color:var(--mute);padding:8px 12px;border-top:1px solid var(--line)}
+.kits-col{grid-template-columns:1fr!important;margin-top:0}
+</style>
+
+<header class="top"><div class="wrap"><img src="logo.png" alt="Picnic Konbini"><span>Relatório de oportunidades · Loja Paraíso</span></div></header>
+
+<main>
+<div class="wrap hero"><div class="hero-grid">
+  <div>
+    <p class="eyebrow">Sugestão sem compromisso · projetos futuros</p>
+    <h1>Quase <em>9 em cada 10</em> pessoas que trabalham no Paraíso não moram lá</h1>
+    <p class="lead">A região enche de segunda a sexta e esvazia depois do expediente e no fim de semana. Este relatório mostra o dado, o que ele significa para a loja e quatro oportunidades para vender mais quando o movimento cai.</p>
+    <span class="tag">Base: Pesquisa Origem e Destino do Metrô</span>
+  </div>
+  <figure class="map" role="img" aria-label="Esquema do entorno da loja: estação Paraíso do metrô, Hospital do Coração na mesma rua, Maternidade Santa Joana na Rua do Paraíso e Hospital Samaritano Paulista">
+    <svg viewBox="0 0 520 400">
+      <rect width="520" height="400" fill="#F6F2F0"/>
+      <path d="M0 120 H520 M0 300 H520 M150 0 V400 M380 0 V400" stroke="#FFFFFF" stroke-width="18"/>
+      <path d="M0 120 H520 M0 300 H520 M150 0 V400 M380 0 V400" stroke="#E4DCD8" stroke-width="1"/>
+      <circle cx="260" cy="210" r="120" fill="#E31B23" opacity=".07"/>
+      <g font-family="Zen Kaku Gothic New, sans-serif" font-weight="700">
+        <rect x="222" y="186" width="76" height="48" rx="10" fill="#E31B23"/>
+        <text x="260" y="208" text-anchor="middle" font-size="13" fill="#FFFFFF">PICNIC</text>
+        <text x="260" y="224" text-anchor="middle" font-size="10" fill="#FFE3E4">nº 53</text>
+        <rect x="318" y="186" width="96" height="48" rx="10" fill="#151214"/>
+        <text x="366" y="208" text-anchor="middle" font-size="12" fill="#FFD54A">HCor</text>
+        <text x="366" y="224" text-anchor="middle" font-size="10" fill="#E9E2DF">mesma rua · nº 147</text>
+        <circle cx="120" cy="96" r="22" fill="#151214"/>
+        <text x="120" y="101" text-anchor="middle" font-size="14" fill="#FFFFFF">M</text>
+        <text x="120" y="140" text-anchor="middle" font-size="12" fill="#151214">Metrô Paraíso</text>
+        <rect x="40" y="250" width="150" height="48" rx="10" fill="#FFFFFF" stroke="#151214" stroke-width="2"/>
+        <text x="115" y="271" text-anchor="middle" font-size="12" fill="#151214">Santa Joana</text>
+        <text x="115" y="287" text-anchor="middle" font-size="10" fill="#6B6064">maternidade · R. do Paraíso</text>
+        <rect x="330" y="40" width="160" height="48" rx="10" fill="#FFFFFF" stroke="#151214" stroke-width="2"/>
+        <text x="410" y="61" text-anchor="middle" font-size="12" fill="#151214">Samaritano Paulista</text>
+        <text x="410" y="77" text-anchor="middle" font-size="10" fill="#6B6064">hospital</text>
+        <text x="260" y="378" text-anchor="middle" font-size="11" fill="#6B6064" font-weight="500">Esquema sem escala, só para mostrar o que há no entorno</text>
+      </g>
+      <path d="M298 210 H318" stroke="#151214" stroke-width="2" stroke-dasharray="4 3"/>
+    </svg>
+  </figure>
+</div></div>
+
+<section><div class="wrap">
+  <p class="eyebrow">O dado</p>
+  <h2>Bairros comerciais vivem de quem vem de fora</h2>
+  <div class="prose"><p>A Pesquisa Origem e Destino do Metrô cruza onde as pessoas moram com onde trabalham. Nos distritos de escritórios, o número de empregos é duas a três vezes maior que o de moradores, e quase todos esses empregos são ocupados por gente que mora em outro lugar.</p></div>
+  <div class="pct" role="img" aria-label="Parte dos empregos ocupada por quem mora fora do distrito: Itaim Bibi 92%, Jardim Paulista 91%, Bela Vista 90%, Vila Mariana 88%">
+    <div class="bar"><span class="lb">Itaim Bibi (Vila Olímpia)</span><div class="tr"><div class="fl" style="width:92%"></div></div><span class="vl">92%</span></div>
+    <div class="bar"><span class="lb">Jardim Paulista</span><div class="tr"><div class="fl" style="width:91%"></div></div><span class="vl">91%</span></div>
+    <div class="bar"><span class="lb">Bela Vista (Paulista)</span><div class="tr"><div class="fl" style="width:90%"></div></div><span class="vl">90%</span></div>
+    <div class="bar"><span class="lb">Vila Mariana (Paraíso, onde fica a loja)</span><div class="tr"><div class="fl hot" style="width:88%"></div></div><span class="vl">88%</span></div>
+  </div>
+  <p class="cap">Parte dos empregos do distrito ocupada por quem mora fora dele.</p>
+  <div class="scroll" style="margin-top:18px"><table>
+    <thead><tr><th>Distrito</th><th class="n">Empregos</th><th class="n">Empregos por morador</th><th class="n">Vêm de fora</th></tr></thead>
+    <tbody>
+      <tr><td>Itaim Bibi (Vila Olímpia)</td><td class="n">237.737</td><td class="n">3,4</td><td class="n">92%</td></tr>
+      <tr><td>Jardim Paulista</td><td class="n">189.600</td><td class="n">2,7</td><td class="n">91%</td></tr>
+      <tr><td>Bela Vista (Paulista)</td><td class="n">142.272</td><td class="n">2,4</td><td class="n">90%</td></tr>
+      <tr class="tot"><td>Vila Mariana (Paraíso)</td><td class="n">182.645</td><td class="n">1,6</td><td class="n">88%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">Empregos e empregos por morador: Pesquisa Origem e Destino 2007 do Metrô, organizada pela AEAMESP. "Vêm de fora": cálculo nosso a partir da mesma tabela (empregos menos os moradores que trabalham no próprio distrito). São os dados públicos mais detalhados por distrito; a pesquisa de 2017 mostra o mesmo padrão de concentração de empregos no centro expandido.</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">O que isso significa para a loja</p>
+  <h2>Movimento forte de segunda a sexta, queda no fim de semana</h2>
+  <div class="prose">
+    <p>De segunda a sexta, a loja vive do público de escritório, de quem passa pela estação Paraíso e de quem vai aos hospitais. Na sexta, depois do expediente, a maior parte dessas pessoas volta para casa em outros bairros, e o consumo local cai.</p>
+    <p>A Picnic tem duas vantagens que um bairro só de escritórios não tem. O metrô mantém gente passando todos os dias. E os hospitais costumam receber mais visitas no fim de semana, quando as famílias têm tempo. A estratégia é compensar a saída de quem trabalha e aproveitar quem continua por perto.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Oportunidades</p>
+  <h2>Quatro frentes para vender mais quando a região esvazia</h2>
+  <div class="opps">
+    <div class="opp"><span class="n">1</span><div>
+      <h3>Delivery: levar a Picnic até a casa de quem trabalha aqui</h3>
+      <p>Se 9 em cada 10 clientes de semana moram em outro lugar, a forma de continuar vendendo para eles no fim de semana é chegar até a casa deles. O delivery alcança as mesmas pessoas onde elas estão.</p>
+      <ul>
+        <li>Reforçar a presença no iFood, com destaque para lámen, onigiri, doces e K-beauty.</li>
+        <li>Anúncios de delivery no fim de semana para o público de remarketing: as 22,6 mil pessoas que já conheceram a loja, onde quer que estejam.</li>
+        <li>Combos de fim de semana e frete especial para pedidos maiores.</li>
+      </ul>
+    </div></div>
+    <div class="opp"><span class="n">2</span><div>
+      <h3>Cestas para presentear quem está no hospital</h3>
+      <p>O Hospital do Coração fica na mesma rua, e a Maternidade Santa Joana a poucos minutos a pé. Quem vai visitar alguém costuma procurar um presente, e a Picnic tem produtos diferentes do que se encontra numa farmácia ou floricultura.</p>
+      <div class="kits">
+        <div><b>Kit mamãe</b><span>Autocuidado do andar de K-beauty: máscaras, hidratantes, itens de skincare. Para a maternidade.</span></div>
+        <div><b>Kit acompanhante</b><span>Para quem passa horas no hospital: lanches, bebidas, onigiri, doces e chá.</span></div>
+        <div><b>Kit visita</b><span>Cesta presenteável com doces e bebidas japonesas e coreanas, embalada com a identidade da Picnic.</span></div>
+      </div>
+      <p class="warn"><b>Cuidado:</b> hospitais têm regras para entrada de alimentos, e pacientes cardíacos seguem dieta. Os kits devem ser pensados para mães, acompanhantes e visitantes, e as regras do HCor e do Santa Joana precisam ser checadas antes.</p>
+    </div></div>
+    <div class="opp"><span class="n">3</span><div>
+      <h3>Quem passa e quem trabalha no fim de semana</h3>
+      <p>Mesmo com a queda, o fim de semana tem público: quem usa o metrô, as equipes de plantão dos hospitais e as famílias de visita. São pessoas com pouco tempo, que combinam com o consumo rápido da Picnic.</p>
+      <ul>
+        <li>Combos rápidos de fim de semana, junto com as mesas e o cantinho do lámen, se forem adiante.</li>
+        <li>Comunicação voltada para quem está a caminho do hospital ou do metrô.</li>
+      </ul>
+    </div></div>
+    <div class="opp"><span class="n">4</span><div>
+      <h3>Kits de fim de semana para quem mora no entorno</h3>
+      <p>Quem mora no Paraíso e na Vila Mariana continua no bairro no sábado e no domingo. Para esse público, a Picnic pode ser o lugar onde se encontra tudo para um fim de semana diferente em casa: o lámen da noite de dorama, o sushi feito em família, o docinho para dividir.</p>
+      <div class="kitwrap">
+        <figure class="kitpic"><img src="kit-sushi.jpg" alt="Exemplo de combinação de produtos japoneses para fazer sushi em casa: arroz, nori, shoyu, tarê, gengibre, wasabi, gergelim, hashi e esteira"><figcaption>Imagem ilustrativa: exemplo de combinação de produtos.</figcaption></figure>
+        <div class="kits kits-col">
+          <div><b>Kit sushi em casa</b><span>Arroz japonês, nori, tempero para sushi, shoyu, tarê, gengibre, wasabi e hashi.</span></div>
+          <div><b>Kit lámen de fim de semana</b><span>Um ou dois lámens, uma bebida e um docinho para maratonar o dorama.</span></div>
+          <div><b>Kit casal</b><span>Dois lámens de sabores diferentes, duas bebidas e um snack para dividir.</span></div>
+        </div>
+      </div>
+      <p>Os kits não precisam estar montados na loja. São <b>sugestões de combinação</b> com os produtos que já estão nas prateleiras, usadas na divulgação para estimular a compra por impulso.</p>
+      <ul>
+        <li>Campanhas de fim de semana para os moradores do raio da loja, com a mensagem "na Picnic você encontra tudo para o seu fim de semana".</li>
+        <li>Posts e stories mostrando as combinações, com os produtos reais da loja.</li>
+        <li>Medir o resultado pelas visitas e vendas de sábado e domingo.</li>
+      </ul>
+    </div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Como testar</p>
+  <h2>Começar pequeno e medir</h2>
+  <div class="next">
+    <div><b>1</b><span>Confirmar o horário da loja no fim de semana e as vendas atuais de sábado e domingo.</span></div>
+    <div><b>2</b><span>Rodar anúncios de delivery no fim de semana para o público de remarketing.</span></div>
+    <div><b>3</b><span>Testar por 30 dias as cestas de hospital (depois de checar as regras) e as campanhas de kits de fim de semana.</span></div>
+    <div><b>4</b><span>Comparar as vendas de fim de semana e do delivery antes e depois.</span></div>
+  </div>
+  <div class="src">
+    <span><b>Fontes</b></span>
+    <a href="https://www.aeamesp.org.br/biblioteca/stm/20smtf1410Tt11rl.pdf" target="_blank" rel="noopener">AEAMESP · Análise dos locais de residência e trabalho da população ocupada (Pesquisas OD 2007 e Mobilidade 2012, Metrô)</a>
+    <a href="https://cognatis.com.br/analise-de-oportunidades-comerciais-no-bairro-itaim-bibi/" target="_blank" rel="noopener">Cognatis · Análise de oportunidades comerciais no Itaim Bibi (2,5 trabalhadores diurnos por morador)</a>
+    <a href="https://comerciosaopaulo.com.br/?p=14011" target="_blank" rel="noopener">Comércio São Paulo · Hospitais do Paraíso (HCor, Santa Joana, Samaritano Paulista)</a>
+  </div>
+</div></section>
+
+</main>
+
+<aside class="sig"><div class="wrap">
+  <div>
+    <p class="eyebrow">Inteligência de localização</p>
+    <h2>DNA The Ocean Blue</h2>
+  </div>
+  <div>
+    <p class="tx">Esta análise segue a metodologia de geomarketing que faz parte da nossa trajetória: anos em estudos de expansão para grandes redes, cruzando dados públicos de população, renda e deslocamento para entender onde e como o consumo acontece. Trazemos esse olhar para cada cliente, porque boas decisões de marketing começam pelo território e pela análise do comportamento do consumidor.</p>
+    <div class="pil">
+      <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
+      <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que transformam o estudo em campanhas, experiência e divulgação.</span></div>
+    </div>
+    <p class="who"><b>Luiz Fernando</b> · estratégia e inteligência de mercado &nbsp;|&nbsp; <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p>
+  </div>
+</div></aside>
+
+<footer><div class="wrap f3"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+
+</body></html>
