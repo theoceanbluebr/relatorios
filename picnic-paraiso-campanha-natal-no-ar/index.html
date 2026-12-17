@@ -86,6 +86,8 @@ section{padding-block:clamp(32px,6vw,56px)}
 .fstep .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:6px}
 .fstep h3{font-size:1rem;margin-bottom:4px}
 .fstep p{margin:0;font-size:.88rem;color:#4a4440}
+.fstep.store{border-style:dashed;background:#FFFBF5}
+.fstep.store .n{background:var(--ink)}
 .fstep .src{display:inline-block;margin-top:8px;font-size:.75rem;font-weight:700;background:var(--off);border-radius:999px;padding:2px 8px}
 .formulas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
 @media(max-width:820px){.formulas{grid-template-columns:1fr}}
@@ -221,27 +223,17 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
   <div class="notes">
     <div class="note"><b>Botão "Ver detalhes"</b>Leva direto à rota da loja no Google Maps.</div>
     <div class="note"><b>Vertical em Stories e Reels</b>Cada anúncio tem a versão 9:16 própria, sem bordas.</div>
-    <div class="note"><b>Medição</b>O caixa anota cada uso do código: data, código, produto e valor total da compra.</div>
+    <div class="note"><b>Medição</b>A Meta mede alcance e cliques. O uso dos códigos no caixa é controle interno da loja.</div>
   </div>
 </div></section>
 
 <section id="medicao" style="padding-top:0"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Medição</span><h2>Como vamos medir os resultados</h2><p>A campanha tem objetivo de alcance: o primeiro trabalho é fazer a oferta ser vista por muitas pessoas perto da loja. O resultado real aparece quando cruzamos esse alcance com os códigos anotados no caixa.</p></div>
+  <div class="sec-head"><span class="eyebrow">Medição</span><h2>Como vamos medir os resultados</h2><p>A campanha tem objetivo de alcance: o primeiro trabalho é fazer a oferta ser vista por muitas pessoas perto da loja. Dividimos a medição em duas partes: o que a Meta mostra, acompanhado por nós, e o que acontece no caixa, controlado pela própria loja.</p></div>
   <div class="funnel">
-    <div class="fstep"><span class="n">1</span><h3>Alcance</h3><p>Quantas pessoas diferentes viram a oferta, e quantas vezes em média (frequência).</p><span class="src">Gerenciador da Meta</span></div>
-    <div class="fstep"><span class="n">2</span><h3>Interesse</h3><p>Cliques em "Ver detalhes" (rota no Google Maps) e quem assistiu aos vídeos até o fim.</p><span class="src">Gerenciador da Meta</span></div>
-    <div class="fstep"><span class="n">3</span><h3>Visita com compra</h3><p>Quantas vezes cada código foi falado no caixa, por dia e por produto.</p><span class="src">Anotação do caixa</span></div>
-    <div class="fstep"><span class="n">4</span><h3>Valor da compra</h3><p>O valor total de cada compra com código, para ver o que mais o cliente levou além da oferta.</p><span class="src">Anotação do caixa</span></div>
-  </div>
-  <div class="formulas">
-    <div class="fx"><b>Conversão do alcance</b><code>usos do código ÷ pessoas alcançadas</code><span>Quantas pessoas, entre as que viram o anúncio, foram até a loja e compraram.</span></div>
-    <div class="fx"><b>Custo por cliente trazido</b><code>verba investida ÷ usos do código</code><span>Quanto custou, em mídia, cada cliente que usou o código.</span></div>
-    <div class="fx"><b>Retorno sobre a mídia</b><code>soma das compras com código ÷ verba investida</code><span>Quanto entrou no caixa para cada real investido, considerando a compra inteira, não só o produto em oferta.</span></div>
-  </div>
-  <div class="notes compare">
-    <div class="note"><b>Comparação entre canais</b>Cada código indica a origem: NATAL NA PICNIC (anúncios Meta), PICNIC EM FESTA (Google e site), PICNIC59 e PICNIC19 (artes da Rita).</div>
-    <div class="note"><b>Remarketing x público novo</b>A Meta mostra alcance, cliques e vídeos assistidos de cada conjunto, o que permite comparar a reação de quem já conhecia a Picnic com a de quem nunca foi à loja.</div>
-    <div class="note"><b>Quando olhamos</b>Acompanhamento durante a ação e resumo final após 24/12, com alcance, cliques, usos de cada código, ticket médio e custo por cliente.</div>
+    <div class="fstep"><span class="n">1</span><h3>Alcance</h3><p>Quantas pessoas diferentes viram a oferta, e quantas vezes em média (frequência).</p><span class="src">The Ocean Blue · Meta</span></div>
+    <div class="fstep"><span class="n">2</span><h3>Interesse</h3><p>Cliques em "Ver detalhes" (rota no Google Maps) e quem assistiu aos vídeos até o fim.</p><span class="src">The Ocean Blue · Meta</span></div>
+    <div class="fstep store"><span class="n">3</span><h3>Visita com compra</h3><p>Quantas vezes cada código foi falado no caixa, por dia e por produto.</p><span class="src">Controle interno da loja</span></div>
+    <div class="fstep store"><span class="n">4</span><h3>Valor da compra</h3><p>O valor total de cada compra com código, para ver o que mais o cliente levou além da oferta.</p><span class="src">Controle interno da loja</span></div>
   </div>
 </div></section>
 
@@ -296,8 +288,8 @@ footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px so
 <section><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Próximos passos</span><h2>Acompanhamento até o fim da ação</h2></div>
   <div class="steps">
-    <div class="step"><span class="d">17 a 24/12</span><h3>Registro no caixa</h3><p>Anotar cada código usado, com data, produto e valor total da compra.</p></div>
-    <div class="step"><span class="d">Durante a ação</span><h3>Acompanhamento</h3><p>Nós acompanhamos alcance e cliques na Meta e cruzamos com as anotações do caixa.</p></div>
+    <div class="step"><span class="d">17 a 24/12 · loja</span><h3>Controle no caixa</h3><p>A loja registra internamente cada código usado, com data, produto e valor total da compra.</p></div>
+    <div class="step"><span class="d">Durante a ação</span><h3>Acompanhamento</h3><p>Nós acompanhamos alcance, cliques e vídeos na Meta e ajustamos a campanha se for preciso.</p></div>
     <div class="step"><span class="d">25/12</span><h3>Encerramento</h3><p>Saem os slides de oferta do site e os posts do Google, e preparamos o resumo de resultados.</p></div>
   </div>
   <p class="contact">💬 Qualquer dúvida, é só falar com a gente no grupo.</p>
