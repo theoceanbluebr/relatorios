@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Picnic Paraíso · Natal · Resultado parcial da campanha</title>
+<style>
+@font-face{font-family:Dela;src:url(f/dela-gothic-one-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Pop;font-weight:400;src:url(f/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Pop;font-weight:700;src:url(f/poppins-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Pop;font-weight:800;src:url(f/poppins-latin-800-normal.woff2) format('woff2')}
+:root{--red:#E31B23;--ink:#141414;--yel:#FFD54A;--off:#FFF6EE;--line:#EADFD4;--mute:#5d5650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Pop,system-ui,sans-serif;color:var(--ink);background:var(--off);line-height:1.55}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(16px,4vw)}
+h1,h2,h3{font-family:Dela,Pop,sans-serif;font-weight:400;line-height:1.12;margin:0}
+p{margin:0}
+.eb{font-weight:800;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.top{background:var(--ink);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.top img{height:34px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}.top span{font-size:.85rem;color:#ddd}
+.hero{background:var(--red);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;padding-block:clamp(32px,6vw,60px)}
+.hero .eb{color:var(--yel)}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);margin:10px 0 14px}.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p{font-size:1.05rem;max-width:52ch;color:#ffeaea}
+.pill{display:inline-block;margin-top:16px;background:var(--yel);color:var(--ink);font-weight:800;font-size:.85rem;border-radius:999px;padding:6px 14px}
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+.prod{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:14px;display:grid;gap:8px;justify-items:center;text-align:center}
+.prod img{height:clamp(150px,22vw,230px);width:auto;object-fit:contain}
+.prod b{font-size:.92rem;line-height:1.25}.prod .pr{background:var(--yel);border-radius:10px;padding:2px 10px;font-weight:800;font-size:1.05rem}
+.prod s{color:var(--mute);font-weight:400;font-size:.8rem;margin-right:4px}
+section{padding-block:clamp(34px,5vw,52px)}
+.sh{margin-bottom:22px}.sh h2{font-size:clamp(1.4rem,3vw,2rem);margin-top:6px}.sh p{margin-top:8px;max-width:70ch;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.k{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px 18px;display:grid;gap:2px;align-content:start}
+.k b{font-family:Dela,Pop,sans-serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1}
+.k span{font-size:.85rem;color:var(--mute)}
+.k.r{background:var(--red);border-color:var(--red);color:#fff}.k.r span{color:#ffe1e1}
+.k.d{background:var(--ink);color:#fff}.k.d b{color:var(--yel)}.k.d span{color:#ccc}
+.note{font-size:.8rem;color:var(--mute);margin-top:12px}
+.funnel{display:grid;gap:10px;justify-items:center}
+.funnel div{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:12px;padding:12px 20px;color:#fff;font-weight:700;max-width:100%;font-size:.95rem}
+.funnel div b{font-family:Dela,Pop,sans-serif;font-weight:400;font-size:1.35rem}
+.f1{width:100%;background:var(--red)}.f2{width:84%;background:#B5121A}.f3{width:66%;background:var(--ink)}.f3 b{color:var(--yel)}
+.f4{width:50%;background:#3a3a3a}.f5{width:36%;background:var(--yel);color:var(--ink)!important}
+@media(max-width:620px){.funnel div{width:100%!important}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:20px;display:grid;gap:12px;align-content:start}
+.card h3{font-size:1.2rem}
+.card .hd{display:flex;align-items:center;gap:12px}.card .hd img{height:64px;width:auto}
+.rw{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px;font-size:.93rem}.rw:last-child{border:0}
+.rw b{white-space:nowrap}
+.bars{display:grid;gap:12px;margin-top:6px}
+.bar{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center;font-size:.9rem}
+.bar i{height:24px;background:#eee4da;border-radius:6px;overflow:hidden;display:block}.bar em{display:block;height:100%;background:var(--ink);border-radius:6px}.bar.h em{background:var(--red)}
+.bar>b{text-align:right}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
+.gal a{display:grid;gap:6px;text-decoration:none;color:var(--mute);font-size:.8rem}
+.gal img{border-radius:12px;border:2px solid var(--ink);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.txt{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start}
+.box h3{font-size:1.15rem}
+.box.good{background:var(--ink);color:#fff}.box.good h3{color:var(--yel)}.box.good p{color:#e8e8e8}
+.box.imp{background:#fff;border:2px dashed var(--red)}.box.imp h3{color:var(--red)}
+.measure{background:var(--yel);border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:clamp(20px,3vw,30px);display:grid;gap:10px}
+.measure h3{font-size:clamp(1.2rem,2.6vw,1.6rem)}
+.measure p{max-width:80ch}
+.band{background:var(--red);color:var(--yel);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
+.band .wrap{padding-block:clamp(24px,4vw,36px);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.band h2{font-size:clamp(1.25rem,2.8vw,1.8rem);color:var(--yel)}
+.band p{color:var(--yel);font-weight:700;margin-top:6px}
+.band a{background:var(--yel);color:var(--ink);font-weight:800;text-decoration:none;border-radius:999px;padding:12px 22px;border:3px solid var(--ink);white-space:nowrap}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.lb.on{display:flex}.lb img{max-height:92vh;width:auto;border-radius:12px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.hero .wrap,.two,.txt{grid-template-columns:1fr}.bar{grid-template-columns:110px 1fr 60px}}
+/* DNA */
+.sig{background:#17324A;color:#fff;border-top:6px solid #669DCF}
+.sig .wrap{padding-block:clamp(32px,6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,48px);align-items:start}
+@media(max-width:760px){.sig .wrap{grid-template-columns:1fr}}
+.sig .brand img{width:min(220px,70%);height:auto;display:block;margin-bottom:14px}
+.sig h2{font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;margin:6px 0 0}
+.sig .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9CC3E8}
+.sig .tx{color:#DCE6F1;font-size:clamp(.98rem,1.6vw,1.1rem);line-height:1.65;margin:0}
+.sig .pil{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.sig .pil{grid-template-columns:1fr}}
+.sig .pil div{border:1px solid #2E4C68;border-radius:14px;padding:14px 16px;display:grid;gap:4px}
+.sig .pil b{color:#9CC3E8;font-size:.95rem}.sig .pil span{color:#DCE6F1;font-size:.9rem;line-height:1.5}
+.sig .who{margin-top:16px;font-size:.88rem;color:#A9BACB}.sig .who b{color:#fff}
+footer.ob{background:#17324A;color:#C9D6E3;font-size:.85rem}
+footer.ob .wrap{padding-block:22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid #2A4763}
+footer.ob span:last-child{text-align:right}
+footer.ob a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid #669DCF}
+@media(max-width:640px){footer.ob .wrap{grid-template-columns:1fr;text-align:center}footer.ob span:last-child{text-align:center}}
+</style></head><body>
+
+<header class="top"><div class="wrap"><img src="picnic-logo.png" alt="Picnic Konbini"><span>Resultado parcial · Campanha de Natal · 17 a 21/12</span></div></header>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eb">Campanha de Natal · Picnic Paraíso</p>
+    <h1>Até <em>186 mil</em> pessoas viram as ofertas em 5 dias</h1>
+    <p>Os anúncios do Arroz Mirokumai e do Panetone colocaram as ofertas da loja na frente da região, no Instagram e no Facebook, com um dos menores custos que já tivemos nas campanhas da Picnic Paraíso.</p>
+    <span class="pill">R$ 309 investidos de R$ 480 · campanha vai até 24/12, 22h</span>
+  </div>
+  <div class="prods">
+    <div class="prod"><img src="arroz.webp" alt="Arroz Mirokumai 5 kg"><b>Arroz Mirokumai 5 kg</b><span class="pr"><s>R$ 68,00</s>R$ 59,99</span></div>
+    <div class="prod"><img src="panetone.webp" alt="Panetone 400 g, frutas ou chocolate"><b>Panetone 400 g · Frutas ou Chocolate</b><span class="pr"><s>R$ 24,99</s>R$ 19,99</span></div>
+  </div>
+</div></div>
+
+<main>
+<section><div class="wrap">
+  <div class="sh"><p class="eb">Alcance</p><h2>Os números da campanha até 21/12</h2></div>
+  <div class="kpis">
+    <div class="k r"><b>219,5 mil</b><span>vezes que os anúncios apareceram</span></div>
+    <div class="k"><b>186 mil</b><span>pessoas alcançadas (soma dos anúncios)</span></div>
+    <div class="k d"><b>R$ 1,41</b><span>para cada mil exibições · em novembro era R$ 4,97</span></div>
+    <div class="k"><b>321</b><span>cliques nos anúncios, 172 deles no link</span></div>
+  </div>
+  <p class="note">Fonte: Gerenciador de Anúncios da Meta, 17 a 21/12/2026. O alcance soma os 8 anúncios: a mesma pessoa pode ter visto mais de um, então o número de pessoas diferentes é um pouco menor.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><p class="eb">Funil</p><h2>Do anúncio até o caixa</h2><p>A campanha foi montada para alcance: fazer o maior número de pessoas da região saber das ofertas. A última etapa acontece na loja, quando o cliente fala o código no caixa.</p></div>
+  <div class="funnel">
+    <div class="f1"><span>Viram os anúncios</span><b>219.517</b></div>
+    <div class="f2"><span>Pessoas alcançadas</span><b>~186 mil</b></div>
+    <div class="f3"><span>Clicaram no anúncio</span><b>321</b></div>
+    <div class="f4"><span>Clicaram no link</span><b>172</b></div>
+    <div class="f5"><span>Usaram o código no caixa</span><b>loja</b></div>
+  </div>
+  <p class="note">A última etapa é medida pela loja, pelo código NATAL NA PICNIC no caixa.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><p class="eb">Por produto</p><h2>Arroz e panetone, lado a lado</h2></div>
+  <div class="two">
+    <div class="card"><div class="hd"><img src="arroz.webp" alt=""><h3>Arroz Mirokumai 5 kg</h3></div>
+      <div class="rw"><span>Investido</span><b>R$ 203,90</b></div>
+      <div class="rw"><span>Exibições</span><b>144.060</b></div>
+      <div class="rw"><span>Pessoas alcançadas</span><b>124.019</b></div>
+      <div class="rw"><span>Cliques no link</span><b>96</b></div>
+      <div class="rw"><span>Visitas ao perfil do Instagram</span><b>19</b></div>
+    </div>
+    <div class="card"><div class="hd"><img src="panetone.webp" alt=""><h3>Panetone 400 g</h3></div>
+      <div class="rw"><span>Investido</span><b>R$ 105,38</b></div>
+      <div class="rw"><span>Exibições</span><b>75.457</b></div>
+      <div class="rw"><span>Pessoas alcançadas</span><b>61.968</b></div>
+      <div class="rw"><span>Cliques no link</span><b>76</b></div>
+      <div class="rw"><span>Visitas ao perfil do Instagram</span><b>6</b></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3>Onde cada anúncio chegou</h3>
+    <div class="bars" role="img" aria-label="Exibições por formato">
+      <div class="bar h"><span>Arroz · imagem</span><i><em style="width:100%"></em></i><b>77,8 mil</b></div>
+      <div class="bar h"><span>Panetone · imagem</span><i><em style="width:80%"></em></i><b>62,5 mil</b></div>
+      <div class="bar"><span>Arroz · vídeo</span><i><em style="width:68%"></em></i><b>53,3 mil</b></div>
+      <div class="bar"><span>Remarketing</span><i><em style="width:28%"></em></i><b>22,2 mil</b></div>
+      <div class="bar"><span>Panetone · vídeo</span><i><em style="width:5%"></em></i><b>3,7 mil</b></div>
+    </div>
+    <p class="note">Exibições de 17 a 21/12. O remarketing fala com quem já conhece a Picnic e teve a melhor taxa de cliques da campanha.</p>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><p class="eb">Artes no ar</p><h2>O que o público viu</h2><p>Toque em uma arte para ampliar.</p></div>
+  <div class="gal">
+    <a class="zoom" href="arroz-feed-instagram.webp"><img src="arroz-feed-instagram.webp" alt="Arte do arroz para o feed">Arroz · feed</a>
+    <a class="zoom" href="arroz-story-instagram.webp"><img src="arroz-story-instagram.webp" alt="Arte do arroz para os stories">Arroz · stories e reels</a>
+    <a class="zoom" href="panetone-feed-instagram.webp"><img src="panetone-feed-instagram.webp" alt="Arte do panetone para o feed">Panetone · feed</a>
+    <a class="zoom" href="panetone-story-instagram.webp"><img src="panetone-story-instagram.webp" alt="Arte do panetone para os stories">Panetone · stories e reels</a>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><p class="eb">Leitura</p><h2>O que deu certo e o que ajustar</h2></div>
+  <div class="txt">
+    <div class="box good"><h3>Resultado positivo</h3>
+      <p>Em 5 dias, as ofertas apareceram 219 mil vezes para o público da região, com custo de R$ 1,41 por mil exibições, 72% mais barato que em novembro. Quase todos os anúncios receberam do Meta a classificação de qualidade "Acima da média", e o arroz levou três vezes mais pessoas ao perfil da loja que o panetone.</p></div>
+    <div class="box imp"><h3>O que pode melhorar</h3>
+      <p>Como o objetivo foi alcance, o Meta priorizou mostrar a oferta para muita gente, e não para quem tende a clicar: a taxa de cliques ficou baixa, perto de 0,08%. Os vídeos, principalmente o do panetone, também foram pouco entregues em comparação com as imagens. Nas próximas promoções, vale separar uma parte do investimento para um objetivo de visitas, sabendo que ele tem custo maior por pessoa alcançada, e priorizar imagens ou vídeos mais curtos.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="measure">
+    <p class="eb" style="color:var(--ink)">Como medir uma campanha de oferta</p>
+    <h3>Promoção de produto do dia a dia é mais difícil de medir</h3>
+    <p>Panetone é um produto que o cliente encontra em qualquer mercado: ele vê o anúncio, compra na loja e raramente interage com o post. Por isso esse tipo de campanha gera menos curtidas e cliques e é mais difícil de medir. O arroz japonês, que é um diferencial da Picnic, foi o produto que mais levou pessoas ao perfil. O retorno real dessas ofertas aparece no caixa, pelo uso do código NATAL NA PICNIC, que é acompanhado pela loja.</p>
+  </div>
+</div></section>
+</main>
+
+<div class="band"><div class="wrap">
+  <div><h2>Ficou com dúvida sobre as outras ações?</h2><p>Mesinhas no recuo, Cantinho do Lámen, Grupo VIP no WhatsApp, delivery e mais: está tudo no plano de ações da loja.</p></div>
+  <a href="https://relatorio.theoceanblue.com.br/picnic-paraiso-plano-de-acoes/" target="_blank" rel="noopener">Ver o plano de ações →</a>
+</div></div>
+
+<aside class="sig"><div class="wrap">
+  <div class="brand"><img src="logo-branco.png" alt="The Ocean Blue"><p class="eyebrow">Estratégia e criação</p><h2>DNA The Ocean Blue</h2></div>
+  <div>
+    <p class="tx">Este relatório resume a campanha que desenhamos para as ofertas de Natal da Picnic Paraíso: anúncios pensados para o público do entorno da loja, acompanhados de perto em cada dia. <b style="color:#fff">Esse é o jeito The Ocean Blue de trabalhar:</b> ler o território e o comportamento de quem compra na região e transformar os números em decisões simples sobre a próxima oferta.</p>
+    <div class="pil">
+      <div><b>Inteligência de mercado</b><span>Metodologia de geomarketing da nossa trajetória em estudos de expansão para grandes redes.</span></div>
+      <div><b>Criação e audiovisual</b><span>Direção criativa, vídeo e redes sociais que dão cara, voz e movimento aos anúncios.</span></div>
+    </div>
+    <p class="who"><b>Luiz Fernando</b> · estratégia e inteligência de mercado  |  <b>Elaine Lazari</b> · criação, audiovisual e mídias sociais</p>
+  </div>
+</div></aside>
+<footer class="ob"><div class="wrap"><span>Picnic Konbini · Paraíso</span><a href="https://theoceanblue.com.br" target="_blank" rel="noopener">theoceanblue.com.br</a><span>The Ocean Blue · estratégia, dados e criação</span></div></footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();li.src=a.getAttribute('href');lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+</script>
+</body></html>
